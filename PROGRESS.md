@@ -1,7 +1,7 @@
 # Translation Progress & Resume Checkpoint
 
 - **Game Queue Order:** `SMT20XX` -> `LastBibleTestament` -> `LastBibleTestament2` -> `LastBibleTestament3`
-- **Patch Architecture:** BepInEx 5 + HarmonyX with JP->EN `.tsv` lookup tables (modeled on `shin-megami-tensei-tokyo-requiem-english-patch` and `dds-avatar-tuner-english-patch`)
+- **Patch Architecture:** Direct **Mono.Cecil** `Assembly-CSharp.dll` patch (`LBEN_Direct.dll` / `SMT20XXEN_Direct.dll`, **zero BepInEx / zero `winhttp.dll` needed** — runs in GameNative/Winlator without `WINEDLLOVERRIDES=winhttp=n,b`!). Original DLLs backed up in `backup/orig_dlls/`. BepInEx plugin source kept in `games/*/plugin/`.
 - **Email Notification on Game Completion:** Pending (Gmail plugin not yet installed; install `antigravity-plugins-official/plugin/gmail` to enable)
 - **GitHub Remote:** Connected (`https://github.com/linh0610/SMT20XX-AI-Private.git`) — pushing every step!
 - **Private Repo `game_files/` Upload:** Enabled in `.gitignore` per user request (largest file is 31.8 MB; total ~616 MB)
