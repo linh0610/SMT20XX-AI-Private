@@ -201,10 +201,7 @@ namespace LB1EN
             var norm = Normalize(cleaned);
             if (normalized.TryGetValue(norm, out en)) return en;
 
-            var typed = TryTypewriterPrefix(norm);
-            if (typed != null) return typed;
-
-            if (ContainsJapanese(cleaned))
+            if (ContainsJapanese(cleaned) && cleaned.Length >= 2)
                 LogUntranslated(cleaned);
 
             return input;
