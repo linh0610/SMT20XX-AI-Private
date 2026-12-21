@@ -1,0 +1,39 @@
+# Last Bible: New Testament (LB1) remaining DLL UI, keyboard, error, and SCB variant strings: ID<TAB>JP<TAB>EN
+0	「{0}」で宜しいですか？	Use "{0}"?
+1	削除	Del
+2	漢字	Kanji
+3	ひら	Hira
+4	カナ	Kana
+5	英数	ABC
+6	数字	123
+7	チャレンジモード/カフェ	Challenge Mode / Cafe
+8	チャレンジモード/モーニング	Challenge Mode / Morning
+9	チャレンジモード/バー	Challenge Mode / Bar
+10	フルスクリーン	Fullscreen
+11	から	from
+12	魔獣召喚中…	Summoning beast...
+13	召喚完了	Summon complete
+14	通信の確認	Connection Check
+15	バージョンチェック中...	Checking version...
+16	起動エラー	Startup Error
+17	ダウンロードエラー	Download Error
+18	アプリを起動する為、通信を行う必要がありますが宜しいですか？	A network connection is required to start the app. Proceed?
+19	アプリの起動に失敗しました。アプリを終了します。	Failed to start the app. Closing.
+20	アプリの実行に必要なデータのダウンロードに失敗しました。アプリを終了します。	Failed to download required app data. Closing.
+21	アプリケーションの実行中に、ゲームに必要なデータが削除された可能性があります。アプリを再起動してください。	Required game data may have been deleted while running. Please restart the app.
+22	その戦闘中の前回の行動を繰り返します	Repeats your previous action in this battle
+23	不思議な力の影響で詠唱できない	Cannot cast due to a mysterious force
+24	スコア送信処理で負の値が送信されています。負の値のランキングが使用できるようRankingSettingsの設定を変更して下さい。	A negative score was submitted. Update RankingSettings to allow negative ranking values.
+25	找不到 Button.	Button not found.
+26	找不到 Toggle.	Toggle not found.
+27	こんにちは日本チルドレンchildren	Hello Japan children
+28	抽選ができませんでした	Draw failed
+29	引数'start'は1以上でなければなりません。	Argument 'start' must be at least 1.
+30	引数'len'は0以上でなければなりません。	Argument 'len' must be at least 0.
+31	"が不正	Invalid "
+32	<color="yellow">StFontで描画できない文字が渡されました。必要に応じて置き換えをして下さい。</color> パラメータ文字列=[	<color="yellow">StFont received an unrenderable character. Replace as needed.</color> param=[
+33	], 対象文字=[	], char=[
+34	], 文字コード=	], code=
+35	アーカイブスタイトル	Archives Title
+36	リリース：20XX年XX月\nジャンル：XXXXXXXゲーム\nXXXXXXXXXXXXXXXXXXXXXXXXX	Release: XX/20XX\nGenre: XXXXXXX Game\nXXXXXXXXXXXXXXXXXXXXXXXXX
+37	百年に一度の魔獣との戦いに	in the once-a-century battle with the beasts

@@ -1,0 +1,64 @@
+# Last Bible: New Testament II (LB2) remaining debug menu strings: ID<TAB>JP<TAB>EN
+0	[デバッグメニュー]	[Debug Menu]
+1	処理変更	Settings
+2	仲魔変更	Edit Demons
+3	パラメータ変更	Edit Stats
+4	パーティ変更	Edit Party
+5	アイテム操作	Edit Items
+6	フラグ操作	Edit Flags
+7	サウンド再生	Sound Test
+8	魔獣図鑑情報	Beastiary Info
+9	[処理変更]	[Settings]
+10	処理速度         :	Speed            :
+11	エンカウント     :	Encounters       :
+12	壁当たり判定     :	Wall Collision   :
+13	マッカ           :	Macca            :
+14	コンバック発生率 :	Comback Rate     :
+15	打倒ツァトゥグァ :	Defeat Tsathoggua:
+16	通常(13フレーム)	Normal (13 frames)
+17	高速(20フレーム)	Fast (20 frames)
+18	最速(ノーウェイト)	Fastest (No Wait)
+19	最低( 2フレーム)	Lowest (2 frames)
+20	低速(10フレーム)	Slow (10 frames)
+21	[仲魔変更]	[Edit Demons]
+22	[パラメータ変更] IDとCLASSは変更不可	[Edit Stats] ID & CLASS locked
+23	痺	PAR
+24	乱	CON
+25	死	DTH
+26	[パーティ変更]	[Edit Party]
+27	パーティは積めて編成すること！	Keep the party packed front-to-back!
+28	歯抜け・同キャラ　イクナイ	No gaps or duplicate characters!
+29	[アイテム操作] 1-3:所持,4-9:預かり所	[Edit Items] 1-3:Inv, 4-9:Storage
+30	[フラグ管理]	[Flag Manager]
+31	[汎用]	[General]
+32	[宝箱]	[Chests]
+33	[イベントスイッチ]	[Event Switches]
+34	[サウンド再生]	[Sound Test]
+35	[魔獣図鑑情報]	[Beastiary Info]
+36	1:味無敵 :	1:Ally Invinc :
+37	2:敵無敵 :	2:Enemy Invinc:
+38	3:味強行動 :	3:Ally Force  :
+39	4:敵強行動 :	4:Enemy Force :
+40	>> 0:無 1:攻 2:魔 3:特 4:飛	>> 0:No 1:Atk 2:Mag 3:Skl 4:Gun
+41	5:強魔 :	5:Force Mag :
+42	6:強特 :	6:Force Skl :
+43	7:味 : ←全快 →瀕死	7:Ally : L=Full R=Crit
+44	8:敵 : 同	8:Enemy: Same
+45	9:逃 0:無 1:○ 2:× :	9:Flee 0:No 1:O 2:X :
+46	10:敵置 : OK(0:乱 1:任):	10:Spawn: OK(0:Rnd 1:Set):
+47	0:RESET ← →+ OK:数	0:RESET L/R+ OK:Count
+48	連番厳 : 最大5	Seq only: Max 5
+49	人混乱 : OFF	Human CON: OFF
+50	人混乱 : 攻	Human CON: Atk
+51	人混乱 : 魔	Human CON: Mag
+52	人混乱 : 道	Human CON: Item
+53	人混乱 : 防	Human CON: Guard
+54	敵CPU  左右+-1 OK +10 0:OFF :	Enemy CPU L/R+-1 OK+10 0:OFF:
+55	0:無	0:None
+56	1:攻	1:Atk
+57	2:魔	2:Mag
+58	3:特	3:Skl
+59	4:飛	4:Gun
+60	仮データ仮データ	Dummy Data
+61	仮データ仮データ1	Dummy Data 1
+62	仮データ仮データ2	Dummy Data 2

@@ -1,0 +1,33 @@
+# Last Bible: New Testament II (LB2) remaining DLL UI, keyboard, and error strings: ID<TAB>JP<TAB>EN
+0	「{0}」で宜しいですか？	Use "{0}"?
+1	削除	Del
+2	漢字	Kanji
+3	ひら	Hira
+4	カナ	Kana
+5	英数	ABC
+6	半ｶﾅ	H-Kana
+7	数字	123
+8	チャレンジモード/カフェ	Challenge Mode / Cafe
+9	チャレンジモード/モーニング	Challenge Mode / Morning
+10	チャレンジモード/バー	Challenge Mode / Bar
+11	フルスクリーン	Fullscreen
+12	から	from
+13	魔獣召喚中…	Summoning beast...
+14	召喚完了	Summon complete
+15	起動エラー	Startup Error
+16	ダウンロードエラー	Download Error
+17	アプリの実行に必要なデータのダウンロードに失敗しました。アプリを終了します。	Failed to download required app data. Closing.
+18	アプリケーションの実行中に、ゲームに必要なデータが削除された可能性があります。アプリを再起動してください。	Required game data may have been deleted while running. Please restart the app.
+19	スコア送信処理で負の値が送信されています。負の値のランキングが使用できるようRankingSettingsの設定を変更して下さい。	A negative score was submitted. Update RankingSettings to allow negative ranking values.
+20	找不到 Button.	Button not found.
+21	找不到 Toggle.	Toggle not found.
+22	こんにちは日本チルドレンchildren	Hello Japan children
+23	抽選ができませんでした	Draw failed
+24	引数'start'は1以上でなければなりません。	Argument 'start' must be at least 1.
+25	引数'len'は0以上でなければなりません。	Argument 'len' must be at least 0.
+26	"が不正	Invalid "
+27	<color="yellow">StFontで描画できない文字が渡されました。必要に応じて置き換えをして下さい。</color> パラメータ文字列=[	<color="yellow">StFont received an unrenderable character. Replace as needed.</color> param=[
+28	], 対象文字=[	], char=[
+29	], 文字コード=	], code=
+30	アーカイブスタイトル	Archives Title
+31	リリース：20XX年XX月\nジャンル：XXXXXXXゲーム\nXXXXXXXXXXXXXXXXXXXXXXXXX	Release: XX/20XX\nGenre: XXXXXXX Game\nXXXXXXXXXXXXXXXXXXXXXXXXX
