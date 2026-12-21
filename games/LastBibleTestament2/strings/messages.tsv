@@ -1,0 +1,83 @@
+# Last Bible: New Testament II 4.jar/5.dat messages (84 entries): ID<TAB>JP<TAB>EN
+0	ようこそ宿屋へ！[n]お一人様[m][%000]になりますが[n]どうなされますか？	Welcome to the inn!\nIt's [m][%000] per guest.\nWould you like to stay?
+1	魔獣と戦うのであれば[n]是非うちの武器を見ていって下さい！	If you're fighting demon beasts,\ncome check out our weapons!
+2	魔獣と戦うのであれば[n]身を守る防具は欠かせませんよ！	If you're fighting demon beasts,\ngood armor is a must!
+3	道具屋へようこそ！[n]旅の助けとなる便利な道具を[n]多数取り揃えております	Welcome to the item shop!\nWe stock plenty of handy goods\nfor your journey!
+4	ここは治療センター受付です[n]どなたかお怪我をなさっている方は…	This is the Healing Center desk.\nIs anyone injured today...?
+5	ここは預かり所です[n]どのようなご用件で？	This is the storage vault.\nHow may I help you?
+6	おはようございます[n]昨晩はよくお休みになれましたか？[n]それではいってらっしゃいませ！	Good morning!\nDid you sleep well last night?\nSafe travels ahead!
+7	ありがとうございました！[n]当店の武器でホルスの魔獣を[n]少しでも減らしてくだされば本望です	Thank you very much!\nWe'd be honored if our weapons\nhelp clear Horus of demon beasts!
+8	ありがとうございました！[n]魔獣を減らすための戦いに[n]当店の防具をどうかお役立てください	Thank you very much!\nPlease put our armor to good use\nin the fight against the beasts!
+9	またのご来店をお待ちしております	We look forward to seeing you again!
+10	くれぐれもお体にはお気をつけて[n]お怪我をなされた時はお早めにどうぞ	Please take good care of yourself.\nVisit us early if you get hurt.
+11	またのご利用をお待ちしております	Thank you! Please come again.
+12	あまりご無理をなされぬよう…[n]またのお越しをお待ちしております	Please don't push yourself too hard...\nWe await your next visit.
+13	誰が泊まりますか？	Who will be staying?
+14	ごゆっくりお休みください	Please rest well.
+15	申し訳ありませんが[m]が足りません…	I'm sorry, you don't have enough [m]...
+16	買う	Buy
+17	売る	Sell
+18	いかがなさいますか？	What would you like to do?
+19	他にご用はございますか？	Need anything else?
+20	まいどありッ	Thanks for your business!
+21	に[n]するかい？	Take\nthis?
+22	お客さん　[m]が足りませんよ	Friend, you're short on [m].
+23	お客さん　荷物がいっぱいですよ	Friend, your bag is full.
+24	でしたら[n][m][%002]で引き取れますよ？	Then I can buy it\nfor [m][%002]. Deal?
+25	お客さん　何も持ってないじゃないすか	Friend, you don't have anything to sell!
+26	売るなら　装備から外してくださいよ	Unequip it first if you want to sell it!
+27	これはどこの骨董品ですか[n]うちでは扱えませんよ	Where'd you dig up this antique?\nWe can't deal in that!
+28	フゥ…　治療の必要な方は[n]どうやらいらっしゃらないようですね[n]ですが　怪我をした際は[n]どうか早めにいらしてくださいね	Whew... Looks like nobody here\nneeds treatment right now.\nStill, please come see us early\nif anyone gets injured.
+29	誰を治療しますか？	Who needs healing?
+30	しばらくお待ちください	Please wait a moment.
+32	お金	Money
+33	道具	Items
+34	預ける	Deposit
+35	引き出す	Withdraw
+37	何をお預けになられますか？	What would you like to deposit?
+38	もう金庫に納まりません！	The vault is completely full!
+39	お預けになるほど[n][m]をお持ちでないですね…	You don't have enough [m]\nto make a deposit...
+40	入金額は[m]1000単位となっております[n]いくらお預かりいたしましょう？	Deposits are in units of 1000 [m].\nHow much would you like to deposit?
+41	お客さん　欲張っちゃいけませんよ	Now, now—don't get greedy!
+42	[m][%009][n]確かにお預かりいたしました	[m][%009]\nhas been safely deposited.
+43	おっと…　倉庫が一杯ですね…[n]何か引き取っていただかないと…	Oops... storage is full...\nPlease withdraw something first...
+44	何もお持ちでないようですが…	You don't seem to be carrying anything...
+45	装備中のアイテムですが[n]お預かりしていいですか？	That item is equipped.\nDeposit it anyway?
+46	を[n]確かにお預かりいたしました	has been\nsafely deposited.
+47	何をお引き出しいたしましょうか？	What would you like to withdraw?
+48	何もお預かりしておりませんよ？	We aren't holding anything for you!
+49	それ以上お金は持てませんよ！	You can't carry any more money!
+50	いくら引出されますか？	How much will you withdraw?
+51	…そのような大金は[n]お預かりしておりませんが	...We aren't holding\nnearly that much...
+52	[m][%009][n]確かにお渡しいたしました	[m][%009]\nhas been withdrawn.
+53	荷物が一杯ですよ[n]何か減らしてからまたお越しください	Your bag is full!\nMake some room and come back.
+54	を[n]確かにお渡しいたしました	has been\nhanded back to you.
+55	所持	Held
+56	合計	Total
+57	決定	OK
+58	所持金額	Money Held
+59	預ける金額	Deposit Amt
+60	引き出す金額	Withdraw Amt
+61	預けている金額	Vault Balance
+62	価格	Price
+63	やあ[*name0]くん[n]冒険は順調かい？[n]魔獣の強化か売却をするかい？	Hey there, [*name0]!\nJourney going well?\nWant to enhance or sell a beast?
+64	…仲魔が一人もいないようだね	...Looks like you have no beasts.
+65	エイボン：[*name0]くん[n]その魔獣はパーティに参加しているよ	Eibon: [*name0],\nthat beast is in your active party!
+66	エイボン：申し訳ないが[n]引き取る価値が見出せないな	Eibon: I'm sorry, I can't\nfind any value in buying that.
+67	強化する魔獣を選択してください	Choose a beast to enhance.
+68	引き取ってもらう魔獣を[n]選択してください	Choose a beast\nto sell.
+69	その魔獣は既に限界まで[n]秘めた力を引き出しているよ	That beast has already unlocked\nall of its hidden power.
+70	強化を行うには[n][m][%010]必要になるが払えるかい？	Enhancement will cost\n[m][%010]. Can you pay?
+71	[m][%010]で引き取らせてもらうが[n]良いかね？	I'll buy it for [m][%010].\nIs that okay?
+72	確かに受け取ったよ[n]それでは強化の儀を執り行おう…ぬん！	Payment received!\nNow let's begin the rite... Hngh!
+73	では確かに引き取ったよ	Consider it bought!
+74	おお図鑑の魔獣登録数が	Oh! Your Beastiary count has
+75	[%009]体に達したようだね！	reached [%009] entries!
+76	では今回はこれをプレゼントしよう！	Here's a reward for your hard work!
+77	次は登録数が[%009]に達した時	Next, when your count hits [%009],
+78	をプレゼントするよ	I'll give you this!
+79	図鑑コンプリートおめでとう！	Congrats on completing the Beastiary!
+80	残念ながら君にプレゼントできそうな[n]ものはもう全て与えてしまったよ	Sadly, I've already given you\nevery reward I had left.
+81	まったくつくづく凄いんだなきみは…	You really are something else...
+82	もうこれ以上[m]持てませんよ！	You can't carry any more [m]!
+83	アクセサリ屋へようこそ！[n]ガイアの篭ったアクセサリーは[n]必ずや旅の助けになりますよ！	Welcome to the accessory shop!\nOur Gaia-infused charms are sure\nto help you on your journey!
