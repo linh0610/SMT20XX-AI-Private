@@ -48,6 +48,25 @@ namespace LB1EN
                 try { harmony.CreateClassProcessor(typeof(DrawString2Patch)).Patch(); ok++; }
                 catch (Exception e) { failed++; Log.LogError($"Patch DrawString2Patch failed: {e.InnerException?.Message ?? e.Message}"); }
             }
+            // Full-line dialogue / battle / shop / menu funnel BEFORE 1-char splitting!
+            var gtWndText = GtWndTextPatch.TargetMethod();
+            if (gtWndText != null)
+            {
+                try { harmony.CreateClassProcessor(typeof(GtWndTextPatch)).Patch(); ok++; }
+                catch (Exception e) { failed++; Log.LogError($"Patch GtWndTextPatch failed: {e.InnerException?.Message ?? e.Message}"); }
+            }
+            var gtWndSelect = GtWndSelectPatch.TargetMethod();
+            if (gtWndSelect != null)
+            {
+                try { harmony.CreateClassProcessor(typeof(GtWndSelectPatch)).Patch(); ok++; }
+                catch (Exception e) { failed++; Log.LogError($"Patch GtWndSelectPatch failed: {e.InnerException?.Message ?? e.Message}"); }
+            }
+            var mapGetStr = Map2DGetStringPatch.TargetMethod();
+            if (mapGetStr != null)
+            {
+                try { harmony.CreateClassProcessor(typeof(Map2DGetStringPatch)).Patch(); ok++; }
+                catch (Exception e) { failed++; Log.LogError($"Patch Map2DGetStringPatch failed: {e.InnerException?.Message ?? e.Message}"); }
+            }
             try { harmony.CreateClassProcessor(typeof(XInputDpadAxisPatch)).Patch(); ok++; }
             catch (Exception e) { failed++; Log.LogError($"Patch XInputDpadAxisPatch failed: {e.InnerException?.Message ?? e.Message}"); }
             try { harmony.CreateClassProcessor(typeof(XInputDpadKeyPatch)).Patch(); ok++; }
@@ -196,6 +215,48 @@ namespace LB1EN
 
         private static string Normalize(string s) => MultiSpaceRegex.Replace(CleanRaw(s), " ");
 
+        public static string TranslateWindowText(string input)
+        {
+            if (string.IsNullOrEmpty(input)) return input;
+            var cleaned = CleanRaw(input);
+            if (cleaned.Length == 0) return input;
+
+            // 1. Try whole-block exact match (e.g. messages.tsv with [n] preserved)
+            if (exact.TryGetValue(cleaned, out var en)) return en;
+            var norm = Normalize(cleaned);
+            if (normalized.TryGetValue(norm, out en)) return en;
+
+            // 2. Translate line-by-line preserving [n] and \n delimiters!
+            string sep = cleaned.Contains("[n]") ? "[n]" : "\n";
+            var parts = cleaned.Split(new[] { sep }, StringSplitOptions.None);
+            bool anyChanged = false;
+            for (int i = 0; i < parts.Length; i++)
+            {
+                var p = parts[i].Trim();
+                if (p.Length == 0) continue;
+                var tr = TranslateExactOrLine(p);
+                if (tr != p)
+                {
+                    parts[i] = tr;
+                    anyChanged = true;
+                }
+                else if (ContainsJapanese(p) && p.Length >= 2)
+                {
+                    LogUntranslated(p);
+                }
+            }
+            return anyChanged ? string.Join(sep, parts) : input;
+        }
+
+        private static string TranslateExactOrLine(string cleaned)
+        {
+            if (exact.TryGetValue(cleaned, out var en)) return en;
+            if (lines.TryGetValue(cleaned, out en)) return en;
+            var norm = Normalize(cleaned);
+            if (normalized.TryGetValue(norm, out en)) return en;
+            return cleaned;
+        }
+
         public static string Translate(string input)
         {
             if (string.IsNullOrEmpty(input)) return input;
@@ -304,6 +365,66 @@ namespace LB1EN
         }
 
         static void Prefix(ref string str) => str = TranslationTable.Translate(str);
+    }
+
+    // PRIMARY HOOK: GT_Wnd.Text(string textDat, int[] localTbl)
+    // Intercepts ALL dialogue, battle logs, shop/inn text, and menu boxes BEFORE
+    // Expand_text / DrawChar splits them into 1-character StGraphics.DrawString calls!
+    [HarmonyPatch]
+    internal static class GtWndTextPatch
+    {
+        internal static System.Reflection.MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("GT_Wnd");
+            if (type == null) return null;
+            return AccessTools.Method(type, "Text", new[] { typeof(string), typeof(int[]) });
+        }
+
+        static void Prefix(ref string textDat)
+        {
+            if (!string.IsNullOrEmpty(textDat))
+                textDat = TranslationTable.TranslateWindowText(textDat);
+        }
+    }
+
+    // Intercepts GT_Wnd.Select choice menus before drawing
+    [HarmonyPatch]
+    internal static class GtWndSelectPatch
+    {
+        internal static System.Reflection.MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("GT_Wnd");
+            if (type == null) return null;
+            return AccessTools.Method(type, "Select", new[] { typeof(int), typeof(int), typeof(string[]) });
+        }
+
+        static void Prefix(string[] selText)
+        {
+            if (selText == null) return;
+            for (int i = 0; i < selText.Length; i++)
+            {
+                if (!string.IsNullOrEmpty(selText[i]))
+                    selText[i] = TranslationTable.TranslateWindowText(selText[i]);
+            }
+        }
+    }
+
+    // Intercepts Map2D.Get_string() Shift-JIS script strings right as they're decoded
+    [HarmonyPatch]
+    internal static class Map2DGetStringPatch
+    {
+        internal static System.Reflection.MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("Map2D");
+            if (type == null) return null;
+            return AccessTools.Method(type, "Get_string", Type.EmptyTypes);
+        }
+
+        static void Postfix(ref string __result)
+        {
+            if (!string.IsNullOrEmpty(__result))
+                __result = TranslationTable.TranslateWindowText(__result);
+        }
     }
 
     // Native XInput D-pad fix: LastBibleTestament's legacy InputManager lacks D-pad axes,
