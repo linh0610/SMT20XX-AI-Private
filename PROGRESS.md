@@ -10,7 +10,7 @@
 
 | # | Game | Status | Current Phase | Next Resume Pointer | Email Sent |
 |---|---|---|---|---|---|
-| 1 | `SMT20XX` | `in_progress` | All 23 TSV tables (2,814 entries) + BepInEx/Harmony `SMT20XXEN` plugin scaffolded & pushed | Install BepInEx 5 in `game_files/SMT20XX`, build & deploy `SMT20XXEN.dll`, verify in-game, then start `LastBibleTestament` | No |
+| 1 | `SMT20XX` | `done` | **Built & deployed!** BepInEx 5.4.23.2 + `SMT20XXEN.dll` + all 23 `.tsv` tables (2,814 entries) installed next to `megaten_20XX.exe` (`0 warnings, 0 errors`). Launcher: `Launch_SMT20XX_EN.bat` | Optional in-game playtest / polish; next game: `LastBibleTestament` | No |
 | 2 | `LastBibleTestament` | `pending` | Extracted raw `0.jar`–`6.jar` | Unpack `0.jar`–`4.jar` and locate text tables | No |
 | 3 | `LastBibleTestament2` | `pending` | Extracted raw `0.jar`, `2.jar`, `4.jar`–`6.jar` | Unpack `0.jar`, `2.jar`, `4.jar` and locate text tables | No |
 | 4 | `LastBibleTestament3` | `pending` | Extracted 167 raw `TextAsset`s (`scr*.scb`, `*.dat`, `m*.dat`) | Disassemble `SCB001` script bytecode (`scr000.scb`+) | No |
