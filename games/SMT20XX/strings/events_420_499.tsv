@@ -1,0 +1,79 @@
+# SMT 20XX txtres.bin entries 420-499 (battle actions, stat boosts, talk prompts): ID<TAB>JP<TAB>EN
+420	<FFDA>は\n炎を吐いた	<FFDA> breathed\nflames!
+421	<FFDA>は\n凍える息を吐いた	<FFDA> breathed\nfreezing air!
+422	<FFDA>は\n毒ガスを吐いた	<FFDA> breathed\npoison gas!
+423	<FFDA>は\n電撃を放った	<FFDA> unleashed\nlightning!
+424	<FFDA>は\n声を張上げた	<FFDA> raised\nits voice!
+425	<FFDA>は\nきりをあつめた	<FFDA> gathered\na thick mist!
+426	<FFDA>は\n白く輝き始めた	<FFDA> began to\nglow bright white!
+427	<FFDA>は\nくちづけをした	<FFDA> blew\na kiss!
+428	<FFDA>は\n微笑んだ	<FFDA>\nsmiled!
+429	<FFDA>は\n息を吐いた	<FFDA> exhaled\na deep breath!
+430	<FFDA>は\n水の壁を張った	<FFDA> raised\na Wall of Water!
+431	<FFDA>は\n炎の壁を張った	<FFDA> raised\na Wall of Fire!
+432	<FFDA>は\n祈り始めた	<FFDA> began\nto pray!
+433	<FFDA>は\n体を触った	<FFDA> brushed\nagainst you!
+434	<FFDA>は\n両手を合わせた	<FFDA> clasped\nits hands!
+435	<FFDA>は\n口から糸を吐いた	<FFDA> spat\nsilk threads!
+436	<FFDA>は\n辺りの光を集めた	<FFDA> gathered\nsurrounding light!
+437	<FFDA>は牙で\nおそいかかった	<FFDA> lunged\nwith fangs!
+438	<FFDA>は爪で\nおそいかかった	<FFDA> swiped\nwith claws!
+439	<FFDA>は\n針を飛ばした	<FFDA> fired\na needle!
+440	<FFDA>は\n巻き付き　締上げた	<FFDA> coiled\nand squeezed!
+441	<FFDA>は\n内なる力を放出した	<FFDA> unleashed\ninner power!
+442	<FFDA>は\n羽根を羽ばたかせた	<FFDA> flapped\nits wings!
+443	<FFDA>は\n無数の針を飛ばした	<FFDA> fired\ncountless needles!
+444	<FFDA>は\n体当たりをかけた	<FFDA> tackled\nhead-on!
+445	<FFDA>は\nムチャクチャ暴れまくった	<FFDA> went\non a rampage!
+446	<FFDA>は\n飛び乗った	<FFDA> leapt\non top!
+447	<FFDA>は\n薙ぎ払った	<FFDA> swept\nwide!
+448	<FFDA>は\n熱い液体を吐いた	<FFDA> spat\nscalding acid!
+449	<FFDA>は\n必殺の拳を繰出した	<FFDA> threw a\ndeadly punch!
+450	<FFDA>は\n衝撃波を撃った	<FFDA> fired a\nshockwave!
+451	<FFDA>は\n必殺の蹴りを繰出した	<FFDA> unleashed a\ndeadly kick!
+452	<FFDA>は\n銃を撃った	<FFDA> fired\na gun!
+453	<FFDA>の剣が\n必殺の気を放った	<FFDA>'s sword\nglowed with lethal force!
+454	<FFDA>は\n飛び掛った	<FFDA>\npounced!
+455	<FFDA>は\n無数の糸を飛ばした	<FFDA> shot\ncountless threads!
+456	<FFDA>は\n毒針を刺した	<FFDA> stung with\na poison needle!
+457	<FFDA>は\n飛び乗ってきた	<FFDA> jumped\non top!
+458	<FFDA>は\n拳を振り上げた	<FFDA> raised\nits fist!
+459	<FFDA>は\nマグネタイトを取った	<FFDA> stole\nMagnetite!
+460	<FFDA>は\nマッカを取った	<FFDA> stole\nMacca!
+461	<FFDA>は\n爆発した	<FFDA>\nexploded!
+462	<FFDA>は\n吸付いた	<FFDA> latched\nonto you!
+463	<FFDA>は\nちょっと休んだ	<FFDA> took a\nshort rest.
+464	<FFDA>は\n腕を振りかざした	<FFDA> swung\nits arm!
+465	<FFDA>のきばが\nおそってきた	<FFDA>'s fangs\nstruck!
+466	<FFDA>のこえが\n響き渡った	<FFDA>'s howl\nechoed!
+467	<FFDA>は\n身構えた	<FFDA> braced\nitself!
+468	<FFDA>は\n逃げ出した	<FFDA> ran\naway!
+469	<FFDA>は\n仲間を呼んだ	<FFDA> called\nfor help!
+470	<FFDA>の\n防御属性が対火炎に変化した	<FFDA>'s defense\nshifted to vs Fire!
+471	<FFDA>の\n防御属性が対氷結に変化した	<FFDA>'s defense\nshifted to vs Ice!
+472	<FFDA>の\n防御属性が対電撃に変化した	<FFDA>'s defense\nshifted to vs Elec!
+473	<FFDA>の\n防御属性が対衝撃に変化した	<FFDA>'s defense\nshifted to vs Force!
+474	<FFDA>の\n防御属性が対サイコに変化した	<FFDA>'s defense\nshifted to vs Mind!
+475	<FFDA>の\n防御属性が対物理に変化した	<FFDA>'s defense\nshifted to vs Phys!
+476	<FFDA>の\nＨＰとＭＰは回復した	<FFDA>'s HP & MP\nwere restored!
+477	<FFDA>は\n元気が出てきた	<FFDA> feels\nrejuvenated!
+478	<FFDA>は\n全快した	<FFDA> fully\nrecovered!
+479	<FFDA>の\n運が上がった	<FFDA>'s Luck\nincreased!
+480	<FFDA>の\n体力が上がった	<FFDA>'s Vitality\nincreased!
+481	<FFDA>の\n知恵が上がった	<FFDA>'s Intelligence\nincreased!
+482	<FFDA>の\n力が上がった	<FFDA>'s Strength\nincreased!
+483	<FFDA>の\n速さが上がった	<FFDA>'s Agility\nincreased!
+484	<FFDA>の\n魔力が上がった	<FFDA>'s Magic\nincreased!
+485	<FFD4>に\n守られている	Protected by\n<FFD4>!
+486	<FFD4>が\nシールドを張った	<FFD4> raised\na shield!
+487	箱から\n{DEMON}が出た	{DEMON} popped\nout of the box!
+488	<FFDA>は\nＭＰを回復した	<FFDA> recovered\nMP!
+489	<FFDA>は\nパワーアップした	<FFDA>\npowered up!
+490	{HERO}は話しかけた	{HERO} spoke up.
+491	どんな態度で接しますか？	What approach will you take?
+493	話せる状態ではない	It's in no state to talk.
+494	駄目だ　話にならない！	No good, it won't listen!
+495	{DEMON}はいきなり\n飛びかかってきた！	{DEMON} suddenly\nlunged at you!
+496	<FFD4>でいいですか？	Is <FFD4> okay?
+498	買いとれる品物がありません！\n	Nothing here to buy!
+499	買える物を\n持って無いではないか	You don't have anything I'd buy.

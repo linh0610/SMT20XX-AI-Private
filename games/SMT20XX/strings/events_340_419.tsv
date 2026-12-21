@@ -1,0 +1,64 @@
+# SMT 20XX txtres.bin entries 340-419 (battle ailments, buffs, actions): ID<TAB>JP<TAB>EN
+340	<FFDA>は\n幸せにつつまれた	<FFDA> is filled\nwith happiness!
+341	<FFDA>を\n幸せにしてあげた	Made <FFDA>\nhappy!
+342	<FFDA>は\n毒に　おかされた	<FFDA> was\npoisoned!
+343	<FFDA>を\n毒で　弱らせた	Poisoned\n<FFDA>!
+344	<FFDA>は\n魔法を封じられた	<FFDA>'s magic\nwas sealed!
+345	<FFDA>の魔法を封じた	Sealed <FFDA>'s magic!
+348	<FFDA>は\nちからが　ぬけていった	<FFDA>'s strength\ndrained away!
+350	{DEMON}は　去っていった	{DEMON} left.
+351	{DEMON}は　逃げていった	{DEMON} fled!
+352	しかし　誰も来なかった	But nobody came.
+353	{DEMON}が一体増えた	Another {DEMON} joined!
+354	{DEMON}はやる気だ	{DEMON} is fired up!
+367	<FFDA>は;;魔法を唱えた	<FFDA> cast a spell!
+368	<FFDA>達の\n能力が下がった	<FFDA>'s party's\nstats fell!
+369	<FFD8>達は\nパワーアップした	<FFD8>'s party\npowered up!
+370	{DEMON}達は\nパワーアップした	{DEMON}'s group\npowered up!
+371	{DEMON}達の\n攻撃力が下がった	{DEMON}'s group's\nAttack fell!
+372	<FFD8>達の\n攻撃力が下がった	<FFD8>'s party's\nAttack fell!
+373	{DEMON}達の\n防御力が下がった	{DEMON}'s group's\nDefense fell!
+374	<FFD8>達の\n防御力が下がった	<FFD8>'s party's\nDefense fell!
+375	{DEMON}達の\n命中力が下がった	{DEMON}'s group's\nHit rate fell!
+376	<FFD8>達の\n命中力が下がった	<FFD8>'s party's\nHit rate fell!
+377	{DEMON}達の\n能力を消した	Cancelled {DEMON}'s\ngroup's buffs!
+378	<FFD8>達の\n能力が消された	<FFD8>'s party's\nbuffs were cancelled!
+379	<FFD8>達は\n能力を回復した	<FFD8>'s party's\nstats were restored!
+380	{DEMON}達は\n能力を回復した	{DEMON}'s group's\nstats were restored!
+381	<FFD8>達の\n攻撃力が上がった	<FFD8>'s party's\nAttack rose!
+382	{DEMON}達の\n攻撃力が上がった	{DEMON}'s group's\nAttack rose!
+383	<FFD8>達の\n防御力が上がった	<FFD8>'s party's\nDefense rose!
+384	{DEMON}達の\n防御力が上がった	{DEMON}'s group's\nDefense rose!
+385	<FFD8>達の\n命中力が上がった	<FFD8>'s party's\nHit rate rose!
+386	{DEMON}達の\n命中力が上がった	{DEMON}'s group's\nHit rate rose!
+387	<FFD8>達の\n魔法力が上がった	<FFD8>'s party's\nMagic rose!
+388	{DEMON}達の\n魔法力が上がった	{DEMON}'s group's\nMagic rose!
+390	<FFD8>達に\n結界を張った	Raised a ward around\n<FFD8>'s party!
+391	<FFD8>達に\n魔法壁を張った	Raised a magic wall\non <FFD8>'s party!
+392	{DEMON}達は\n魔法壁を張った	{DEMON}'s group\nraised a magic wall!
+393	<FFD8>達に\nバリアを張った	Raised a barrier\non <FFD8>'s party!
+394	{DEMON}達は\nバリアを張った	{DEMON}'s group\nraised a barrier!
+395	<FFDA>は\n回復した	<FFDA>\nrecovered!
+396	<FFD8>達は\n回復した	<FFD8>'s party\nrecovered!
+397	<FFDA>達は\n回復した	<FFDA>'s group\nrecovered!
+398	<FFDA>は\n我に返った	<FFDA> came\nto its senses!
+400	<FFD8>は\n我に返った	<FFD8> came\nto their senses!
+401	<FFDA>達は\n我に返った	<FFDA>'s group\ncame to their senses!
+402	<FFDA>から\n毒が消えた	Poison faded\nfrom <FFDA>!
+403	<FFDA>の\n麻痺が治った	<FFDA>'s paralysis\nwas cured!
+404	<FFDA>の\n石化が解けた	<FFDA> was freed\nfrom stone!
+405	<FFDA>は\n正気になった	<FFDA> regained\ntheir sanity!
+406	<FFDA>は\n生き返った	<FFDA> came\nback to life!
+407	<FFDA>は\n復活した	<FFDA> was\nrevived!
+408	<FFDA>は\nその場に倒れた	<FFDA> collapsed\non the spot!
+409	<FFDA>を\n召喚した	Summoned\n<FFDA>!
+410	<FFDA>は\nよみがえった	<FFDA> was\nreborn!
+411	<FFD8>の体は\nシールドに守られた	<FFD8>'s body is\nprotected by a shield!
+412	<FFDA>は\n睨んだ	<FFDA>\nglared!
+413	<FFDA>は\n呪いをかけた	<FFDA> cast\na curse!
+414	<FFDA>は\n踊りだした	<FFDA> began\nto dance!
+415	<FFDA>は\nステップを踏んだ	<FFDA> cut\na rug!
+416	<FFDA>は\n幸福の歌を歌った	<FFDA> sang a\nhappy song!
+417	<FFDA>は\n子守歌を歌った	<FFDA> sang a\nlullaby!
+418	<FFDA>は\n叫んだ	<FFDA>\nscreamed!
+419	<FFDA>は\nかみついた	<FFDA>\nbit!

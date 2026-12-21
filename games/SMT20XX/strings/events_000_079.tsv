@@ -1,0 +1,72 @@
+# SMT 20XX txtres.bin entries 000-079: ID<TAB>JP<TAB>EN
+000	登り階段があります\n登りますか？	There are stairs going up.\nClimb them?
+001	降り階段があります\n降りますか？	There are stairs going down.\nDescend them?
+002	落とし穴だ！	A pitfall!
+003	ワープゾーンだ！	A warp zone!
+005	ＣＯＭＰを使える状態ではない	You can't use the COMP right now.
+006	ここではＣＯＭＰを使えない	You can't use the COMP here.
+007	ＣＯＭＰを持っていません	You don't have a COMP.
+008	{DEMON}を召喚した	Summoned {DEMON}.
+009	呼び出せる仲魔はいません	No demons can be summoned.
+010	マッカがたりません	Not enough Macca.
+011	パーティーがいっぱいです	The party is full.
+012	{DEMON}は\nＣＯＭＰに戻った	{DEMON} returned\nto the COMP.
+013	戻せる仲魔はいません	No demons to return.
+014	{DEMON}と別れます\nよろしいですか？	Part ways with {DEMON}?\nAre you sure?
+016	{DEMON}と別れました\n	Parted ways with {DEMON}.\n
+017	外せる仲魔はいません	No demons to dismiss.
+018	アナライズできる悪魔がいません	No demons to analyze.
+019	アナライズできません！	Cannot analyze!
+020	＞これでよろしいですか？	>Is this okay?
+022	＞セーブしますか？	>Save the game?
+024	＞セーブデータがあります\n＞上書きセーブしますか？	>Save data already exists.\n>Overwrite it?
+025	＞セーブしました	>Game saved.
+026	＞セーブに失敗しました	>Failed to save.
+027	＞ロードに失敗しました	>Failed to load.
+028	＞セーブデータが壊れています	>Save data is corrupted.
+029	＞ロードしますか？	>Load this save?
+030	＞サーバーにあるデータを調べます\n通信してもよろしいですか？	>Checking server save data.\nOkay to connect?
+030b	＞通信中・・・・・	>Connecting...
+031	＞通信でエラーが発生しました\n通信設定が許可に\nなっているのを確認ください	>Connection error occurred.\nPlease check your network\nsettings and try again.
+032	＞サーバーにセーブするため\n通信します\nよろしいですか？	>Connecting to save data\nto the server.\nIs this okay?
+033	＞サーバーには\nセーブデータはありません	>No save data found\non the server.
+034	＞ゲームを終了して\nタイトル画面に戻ります\n（セーブはされません）	>Quit the game and return\nto the title screen?\n(Unsaved progress will be lost.)
+036	みんな元気になった！！	Everyone feels much better!!
+037	しかし　効果は無かった	But it had no effect.
+038	使える魔法がありません	No usable spells.
+039	アイテムがありません	No items.
+040	整頓終了	Sorted!
+041	<FFD4>を破棄しますか？	Discard <FFD4>?
+043	あたりを見渡すことができた	You surveyed your surroundings.
+044	マッパーの効果がなくなった	Mapper wore off.
+045	エストマの効果がなくなった	Estoma wore off.
+046	リフトマの効果がなくなった	Liftoma wore off.
+047	コアシールドの効果がなくなった	Core Shield wore off.
+048	罠だ！\nダメージを受けてしまった	It's a trap!\nYou took damage!
+049	<FFDA>を召喚した	Summoned <FFDA>.
+050	{HERO}は\n<FFDA>を召喚した	{HERO} summoned\n<FFDA>.
+051	ＣＯＭＰ作動	COMP Activated
+052	戦闘設定を行います	Battle Settings
+053	魔法を使える状態ではありません	Cannot use magic right now.
+054	<FFDA>はＣＯＭＰに戻った	<FFDA> returned to the COMP.
+055	属性が違うので呼び出せない	Can't summon: wrong alignment.
+056	呪いで装備が外れない！	It's cursed! You can't unequip it!
+057	アイテムを買う	Buy Items
+058	アイテムを売る	Sell Items
+059	ＡＬＬ回復	Heal All
+060	ＨＰ・ＭＰの回復	Restore HP/MP
+061	ステータス回復	Cure Ailments
+062	復活	Revive
+063	呪いを解く	Lift Curse
+064	ＳＴ異常	Ailments
+065	回復	Heal
+066	解呪	Uncurse
+067	回復の泉について	About the Spring
+068	アイテムと交換	Trade for Item
+069	精霊と交換	Trade for Element
+070	宝石	Gems
+071	精霊	Elements
+072	メシア教会	Messian Church
+073	ガイア神殿	Gaean Temple
+074	装備品を買う	Buy Gear
+077	店を出る	Leave Shop

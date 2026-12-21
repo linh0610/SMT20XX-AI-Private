@@ -1,0 +1,67 @@
+# SMT 20XX txtres.bin entries 270-339 (battle messages): ID<TAB>JP<TAB>EN
+270	<FFDA>は\n<FFD5>のダメージを受けた	<FFDA> took\n<FFD5> damage!
+271	会心の一撃！！	Critical hit!!
+272	<FFDA>に\n<FFD5>のダメージを与えた	Dealt <FFD5> damage\nto <FFDA>!
+273	しかし　魔法は封じ込まれている	But magic is sealed!
+274	ぜんぜん　効いていない	It had no effect at all.
+275	<FFDA>には　効かない	It doesn't affect <FFDA>!
+276	<FFDA>は　ちからつきた	<FFDA> collapsed.
+277	<FFDA>を倒した	Defeated <FFDA>!
+278	<FFD9>　{DEMON}を倒した	Defeated <FFD9> {DEMON}!
+279	{HERO}は\n<FFD5>ＥＸＰを得た	{HERO} gained\n<FFD5> EXP!
+280	{ALLY}は\n<FFD5>ＥＸＰを得た	{ALLY} gained\n<FFD5> EXP!
+281	￡<FFD5>を手に入れた	Obtained Macca <FFD5>!
+282	<FFDC>ＭＡＧを得た	Obtained <FFDC> MAG!
+283	“<FFD4>”を<FFD5>個拾った	Picked up <FFD5> "<FFD4>"!
+284	“魔石”を手にいれた	Obtained a "Life Stone"!
+285	“<FFD4>”を拾った	Picked up "<FFD4>"!
+286	<FFDA>の\nレベルが上がった！	<FFDA>\nleveled up!
+287	<FFDA>の\nレベルが下がった！	<FFDA>'s\nlevel dropped!
+288	<FFD6>を覚えた	Learned <FFD6>!
+290	戦闘状態で　それどころではない	Not in the middle of battle!
+291	攻撃は　とどかない	The attack doesn't reach!
+292	<FFDA>は特技を\n持っていない	<FFDA> has no\nskills.
+293	<FFD8>は\n悪魔の不意をついた！	<FFD8>\nambushed the demons!
+294	悪魔が　突然おそいかかってきた！	The demons attacked by surprise!
+295	<FFDA>は　はね返した	<FFDA> reflected it!
+296	しまった　はね返された	Oh no! It was reflected!
+297	<FFDA>は\n攻撃を吸収した	<FFDA>\nabsorbed the attack!
+298	しまった　攻撃を吸収された	Oh no! It was absorbed!
+299	<FFDA>は　幸せだ	<FFDA> is happy.
+300	<FFDA>は身を守っている	<FFDA> is guarding.
+301	使えるアイテムは　持っていない	No usable items.
+302	<FFDA>は\n<FFD4>を使った	<FFDA> used\n<FFD4>!
+303	しかし　効果がなかった	But it had no effect.
+304	<FFDA>は\n<FFD6>を　唱えた	<FFDA> cast\n<FFD6>!
+305	誰も　悪くない	No one needs healing.
+306	<FFDA>は　回復した	<FFDA> recovered!
+307	失敗して　しまった！！	It failed!!
+308	すでに　効いている	Already in effect.
+309	ＭＰが　たりない	Not enough MP.
+310	しまった　ＭＰが　ない	Oh no! Out of MP!
+311	ＨＰが　たりない	Not enough HP.
+312	しまった　ＨＰが　ない	Oh no! Out of HP!
+313	<FFDA>は　力つきた	<FFDA> collapsed.
+314	<FFD8>達は　逃げのびた	<FFD8>'s party got away.
+315	<FFDA>は　成仏した	<FFDA> was banished!
+316	<FFDA>は　倒された	<FFDA> was defeated!
+317	<FFDA>を　倒した	Defeated <FFDA>!
+319	<FFDA>は\nアンデッドに　された	<FFDA> turned\nundead!
+320	<FFDA>は　石に　された	<FFDA> was petrified!
+321	<FFDA>を　石に　した	Petrified <FFDA>!
+322	<FFDA>は\n体が　麻痺した	<FFDA> was\nparalyzed!
+323	<FFDA>を　麻痺させた	Paralyzed <FFDA>!
+325	<FFDA>は　ハエにされた	<FFDA> turned into a fly!
+327	<FFDA>は\nこうもりになった	<FFDA> turned\ninto a bat!
+328	<FFDA>は　魅了された	<FFDA> was charmed!
+329	<FFDA>を　魅了した	Charmed <FFDA>!
+330	<FFDA>は　凍りついた	<FFDA> froze solid!
+331	<FFDA>を　凍りつかせた	Froze <FFDA>!
+332	<FFDA>は　感電した	<FFDA> was shocked!
+333	<FFDA>を　感電させた	Shocked <FFDA>!
+334	<FFDA>は\n眠ってしまった	<FFDA> fell\nasleep!
+335	<FFDA>を　眠らせた	Put <FFDA> to sleep!
+336	<FFDA>は\n金縛りになった	<FFDA> was bound!
+337	<FFDA>を　金縛りにした	Bound <FFDA>!
+338	<FFDA>は\nおかしくなった	<FFDA> panicked!
+339	<FFDA>を　狂わせた	Panicked <FFDA>!

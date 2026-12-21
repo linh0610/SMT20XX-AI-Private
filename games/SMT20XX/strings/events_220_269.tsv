@@ -1,0 +1,44 @@
+# SMT 20XX txtres.bin entries 220-269 (Cathedral, chests, recruitment, battle): ID<TAB>JP<TAB>EN
+223	残念だが…お前のレベルでは\nあつかえん	Sorry, but your level is too low\nto handle this demon.
+224	同じ仲魔がおるようだな	It seems you already have that demon.
+225	これでよいのだな？	Is this acceptable?
+227	どうやら属性が違うようだな\n呼び出せないがそれでもよいか？	Your alignment doesn't match.\nYou can't summon it. Still okay?
+229	マッカが足りないぞ	You don't have enough Macca.
+230	合体させるのに\n￡<FFD5>かかるが\nよろしいか？	This fusion will cost\nMAG <FFD5>.\nProceed?
+232	さあ　持って行くがよい…	Go on, take it with you...
+233	宝箱があります\n開けますか？	There's a treasure chest.\nOpen it?
+233b	<FFD8>は\n<FFD4>をみつけた	<FFD8> found\n<FFD4>!
+234	<FFD8>は\n￡<FFD5>を手に入れた	<FFD8> obtained\nMacca <FFD5>!
+235	<FFD8>は\n<FFD5>ＭＡＧを得た	<FFD8> obtained\n<FFD5> MAG!
+236	中身はからっぽだ	It's empty.
+237	<FFD8>は\n宝箱をあきらめた	<FFD8> left\nthe chest alone.
+238	すでに中身はからっぽだ	It's already empty.
+239	魔法の箱がある\n開けますか？	There's a magic box.\nOpen it?
+241	箱の中に宝石は無かった	There were no gems inside.
+242	<FFD8>は\n魔法の箱をあきらめた	<FFD8> left\nthe magic box alone.
+243	私は<FFD9>　{DEMON}\n今後ともよろしく！	I am <FFD9> {DEMON}.\nPleased to meet you!
+244	ワシは<FFD9>　{DEMON}\n今後ともよろしく	I am <FFD9> {DEMON}.\nNice to work with you.
+245	俺は<FFD9>　{DEMON}だ\nま　今後ともよろしく頼む	I'm <FFD9> {DEMON}.\nWell, I'll be countin' on ya.
+246	オイラ<FFD9>　\n{DEMON}だホー！\n今後ともよろぴーー！	I'm <FFD9>\n{DEMON}, ho!\nNice to meet you, ho-!
+247	ワレハ<FFD9>　{DEMON}\nコンゴトモ　ヨロシク	I AM <FFD9> {DEMON}.\nPLEASED TO MEET YOU.
+248	私は<FFD9>　{DEMON}\n貴方に忠誠を誓い\n守護を担いましょう	I am <FFD9> {DEMON}.\nI pledge my loyalty and\nwill protect you.
+249	私は<FFD9>　{DEMON}\n貴殿に忠誠を誓おう！	I am <FFD9> {DEMON}.\nI swear my loyalty to you!
+250	我は{DEMON}\n<FFD9>　なり\n今後ともよろしく	I am {DEMON}\nof the <FFD9>.\nPleased to meet you.
+251	わらわは<FFD9>\n{DEMON}\n今後ともよろしく頼むぞよ	I am <FFD9>\n{DEMON}.\nTreat me well, mortal.
+252	私は<FFD9>　{DEMON}\n今後ともよろしく頼むわ	I am <FFD9> {DEMON}.\nLet's get along, okay?
+253	あたし<FFD9>\n{DEMON}！\n優しくしてね	I'm <FFD9>\n{DEMON}!\nBe gentle with me!
+254	オッオレ……<FFD9>…\n{DEMON}\nオッオレ…なかま　よっよろひく…	M-me... <FFD9>...\n{DEMON}.\nM-me... ally... p-pleased to...
+255	しまった！　事故が起こった！	Oh no! A fusion accident!
+256	<FFD9>　{DEMON}が\n<FFD5>体出た！	<FFD5> <FFD9> {DEMON}\nappeared!
+257	どうしますか？	What will you do?
+258	<FFDA>はどうしますか？	What will <FFDA> do?
+259	<FFD8>は　逃げ出した\n……逃げのびた	<FFD8> tried to flee...\n...and got away!
+260	<FFD8>は　逃げ出した\n……こけた	<FFD8> tried to flee...\n...and tripped!
+261	しまった！！\n後ろが　壁で　逃げられない	Oh no!!\nYour back is against a wall!
+262	これで　よろしいですか？	Is this okay?
+264	<FFDA>の銃が火をふいた	<FFDA>'s gun blazed!
+265	<FFDA>は切りかかった	<FFDA> slashed!
+266	<FFDA>の攻撃	<FFDA> attacks!
+267	しまった！　かわされた	Darn! It dodged!
+268	<FFDA>は　かわした	<FFDA> dodged!
+269	痛恨の一撃！！	A devastating blow!!
