@@ -1,0 +1,132 @@
+# SMT 20XX story segments 0540-0679 (Healing Springs, Madam, childhood oath, MAG Dealer): ID<TAB>JP<TAB>EN
+540	何をしますかー？	What would you like to do?
+541	また　いらしてくださーい	Please come again!
+542	でも　属性ＣＨＡＯＳの方は\n入れませーん	Sorry, CHAOS folks aren't\nallowed in!
+544	うさぎちゃん：\nこちら回復の泉でーす\n効能は　属性ＣＨＡＯＳの方の\n回復・復活・解呪などでーす	Bunny Girl:\nWelcome to the Healing Spring!\nWe heal, revive, and uncurse\nall CHAOS-aligned folks!
+545	何をしますかー？	What would you like to do?
+546	属性ＬＡＷの方が　入る場合は\n￡１０００　いただきまーす	LAW folks pay Macca 1000\nto come inside!
+547	＞￡１０００　はらいますか？	>Pay Macca 1000?
+548	うさぎちゃん：\nでは　ごゆっくりどーぞ	Bunny Girl:\nThen take your time!
+549	うさぎちゃん：\n￡が　なきゃダメでーす	Bunny Girl:\nNo Macca, no entry!
+551	うさぎちゃん：\nこちら回復の泉でーす\n効能は\n回復・復活・解呪などでーす	Bunny Girl:\nWelcome to the Healing Spring!\nWe heal, revive, and uncurse!
+552	{DEMON}：	{DEMON}:
+553	ダレダッ！	WHO GOES THERE?!
+554	ワレハ　魔獣　{DEMON}\nシュジンヲ　ウシナイ\nキュウソク　シテイル……	I AM BEAST {DEMON}.\nHAVING LOST MY MASTER,\nI REST HERE...
+555	ヨウガ　ナイナラ　タチサレ……	IF YOU HAVE NO BUSINESS, BEGONE...
+556	門番：	Gatekeeper:
+557	ここから先は　マダムの館\n用の無い者は　入れんぞ	Madam's manor lies ahead.\nNo entry without business.
+558	“{ITEM}”を持っているな……	You have the "{ITEM}"...
+559	あ　あなたが　新チャンピオンの\n{HERO}様！	Y-you're the new champion,\nLord {HERO}!
+560	どうぞ　お通りください	Please, right this way.
+561	これは　{HERO}様\nどうぞ　お通りください	Ah, Lord {HERO}!\nPlease go right through.
+563	アルフレッド：\nこれは　新チャンピオン様\nよく　いらしゃいました\nマダムがお待ちかねです	Alfred:\nAh, our new champion.\nWelcome. Madam has been\neagerly awaiting you.
+564	マダム　ただいま\n新チャンピオンが\nいらっしゃいました	Madam, the new champion\nhas arrived.
+565	マダム：\n私は　このヴァルハラを治める者\nみなは　私を“マダム”と\n呼びますわ	Madam:\nI govern this city of Valhalla.\nEveryone calls me "Madam."
+566	私は　ヴァルハラのこと\n全てをセンターから\nまかされていますのよ	The Center entrusts all of\nValhalla's affairs to me.
+567	あなたが　新チャンピオンの\n{HERO}ですのね\n優勝おめでとう	So you are the new champion,\n{HERO}. Congratulations.
+568	コロシアムの優勝者には\n何か賞品を差し上げる事に\nなっていますの	We grant a reward to the\nwinner of the Coliseum.
+569	ご褒美は　何がよろしいかしら？	What prize would you like?
+570	マダム：\n……\nよろしいんですの？	Madam:\n...\nAre you certain?
+571	あなたは……\n本当は　もっと他のものを\n欲しているのでは　ありません？	Isn't there something else\nyou truly desire?
+572	あら……\n黙ってしまいましたね	Oh...\nYou've gone quiet.
+573	私は　ヴァルハラの管理者です\n色々知ってますのよ	I am Valhalla's administrator.\nI know many things.
+574	……あちこちの情報とか……	...Bits of intel from here and there...
+575	その顔は図星の様ですわね	Judging by your face,\nI hit the mark.
+576	名誉　お金　権力……\nこれまでの　チャンピオンの\nほとんどが　これらを\n欲しがりましたわ	Fame, wealth, power...\nMost past champions wanted\nall of those.
+577	そして喜んで　センター市民に\nなっていきましたが……	And they gladly became\nCenter citizens...
+578	あなたは　そんなものを\nもらって　終わりにしようなどと\n思ってはいないようですわね	Yet you don't seem content\nto stop with such trifles.
+579	センター市民にも　なりたくは無い	Nor do you wish to become\na Center citizen.
+580	人間の深い業を　センターは\n利用していますわ	The Center exploits mankind's\ndeepest karma.
+581	あなたには　それは無いようですが\nその純粋さを　逆にセンターに\n利用されるかもしれませんわね	You seem free of that—though\nthe Center might twist that very\npurity to its own ends.
+582	私は　このヴァルハラの自由を\n守るためにセンターと取り引きを\nしています	I strike bargains with the Center\nto protect Valhalla's freedom.
+583	できるだけ　ヴァルハラを\n自由の街として留めたいのです	I wish to keep Valhalla a free\ncity for as long as possible.
+584	私は　センターがヴァルハラを\n直接支配しないように\n気を配っています	I take care to keep the Center\nfrom ruling Valhalla directly.
+585	その為の……\n私の武器は　情報です	My weapon for that...\nis information.
+586	センターに起こる…\nそしてヴァルハラに起こる\n出来るだけ多くの事柄を\n調査し研究して……	I investigate and study everything\nI can about the Center\nand Valhalla...
+587	あなたの事も　無論\n調べてありますわよ	Naturally, I looked into\nyou as well.
+588	もっとも　あなたの事は\n『強くなりたいと思っている』\nとしか分かりませんでしたけど…	Though all I learned was that\n"you want to become strong"...
+589	＞マダムは　にっこりと微笑んだ	>Madam gave a gentle smile.
+590	優勝の褒美として『強くなりたい』\nと言われたらどうしようかと\n思っていましたわ	I did wonder what I'd do if you\nasked to "become strong" as your\ntournament prize.
+591	……少し話し過ぎたかも\nしれませんね	...Perhaps I've said a bit\ntoo much.
+592	では　今のあなたが\n一番知りたいことを\nお話しましょうか	Now, shall I tell you what\nyou want to know most?
+593	{ALLY}のことを\n調べましたわ	I looked into {ALLY}.
+594	実は　事が余りにも重大なので\nどうしようかと思っていたのです	To be honest, it's so grave\nI hesitated over what to do.
+595	{ALLY}は\nガイア教がセンターに対して\n起こそうとした\nあるプロジェクトの産物です……	{ALLY} is the product of a\nproject the Gaeans planned\nagainst the Center...
+596	複数の悪魔と合体させ\n能力を極限まで引き出す……	Fusing a human with multiple\ndemons to push their power\nto the absolute limit...
+597	単に強く　凶暴化さえさせれば\nよかったのでしょう	All they cared about was making\nher strong and feral.
+598	そして　それを多数作り出して\nセンターに対してテロ攻撃を\n行うつもりだったようです	It seems they meant to mass-produce\nthem for terror attacks on the Center.
+599	なんと恐ろしい…\nおぞましい話なのでしょう……	How terrifying...\nHow utterly abhorrent...
+600	彼女は……	And she...
+601	{ALLY}は\nセンターに対する異端者として\n力を調べられ……	{ALLY} will have her power\nexamined as a heretic...
+602	処分されてしまうでしょう……	and then she'll be disposed of...
+603	そして…\n囚われているのは……\nセンター管理の異端者収容所に\n間違いないですわ	She is surely being held\nat the Center-run heretic\ndetention camp.
+604	私が話せる情報は　ここまでです\nあとの判断は　あなたに\nお任せしましょう	That is all I can tell you.\nWhat you do next is entirely\nup to you.
+605	ここから先は\nあなたの「自由」の問題ですから…	From here on, it is a matter\nof your own "freedom"...
+606	アルフレッド：\n只今マダムにお話ししてきます	Alfred:\nI will inform Madam right away.
+607	しばらくお待ちを	Please wait a moment.
+608	マダム：\nやはり……	Madam:\nJust as I thought...
+609	あなたなら　行くのではないかと\n思っていましたが……	I had a feeling someone like\nyou would go...
+610	かなり危険な事を　したのですね	That was a terribly dangerous\nthing you did.
+611	センターは　不穏分子を消す為に\n悪魔を　町に解き放ちました	To purge troublemakers, the Center\nunleashed demons upon the city.
+612	ダウンタウンは　あちらこちらが\n破壊されてしまったようですわ	Downtown has been wrecked\nin places all over.
+613	私はヴァルハラを預かる者として\nできる限りのことをしますが\nどこまで出来るのか	As Valhalla's caretaker, I'll do\nall I can, though I don't know\nhow far it will go.
+614	…あなたがたは\n今や追われる身です	...You are fugitives now.
+615	ですが　それは弱いからでなく\nセンターが　あなた方の力に\n恐れを抱き始めているからこそ	Not because you are weak—\nbut because the Center is starting\nto fear your strength.
+616	あなた方は　無力な\n存在ではありません	You are far from powerless.
+617	もし立ち向かう気持ちがあるのなら\n自分の力を信じて行動を起こす\nべきなのかも……	If you mean to fight back,\nperhaps you should trust your\nstrength and act...
+618	{ALLY}：\n行動……	{ALLY}:\nAct...
+619	信じる……	Believe...
+620	わたしは……\n昔のわたしと今のわたしを\n結びつけてくれる\nこのお守りが……	I have...\nthis charm that connects\nwho I was to who I am now...
+621	記憶を失っても……\nこれを信じていれば……	Even without my memories...\nas long as I believe in this...
+622	わたし　信じたい！	I want to believe!
+623	＞{HERO}は\n{ALLY}のお守りを見て\n頭を抱え　叫びながら\n床に倒れこんだ……	>{HERO} stared at {ALLY}'s charm,\nclutched his head screaming,\nand collapsed to the floor...
+625	マダム：\n{HERO}は\n……記憶がロックされてるのかも	Madam:\n{HERO}'s memories...\nmight be locked away.
+626	これで……どうにか……	If only this can somehow...
+627	女の子：\n…いえにあったの　もってきた\nこれで　ずっと　なかよしの\nおまじないができるよ	Little Girl:\n...I brought this from home.\nWith it, we can cast a spell\nto be best friends forever.
+628	この　おまもりを　にぎって……\nおなじように　いってね	Hold onto this charm...\nand repeat after me.
+629	「ここに　ふたりは\n　とこしえの　ちぎりを　むすばん	"Here we two bind\n an eternal vow.
+630	　{ALLY}の\n　くなんに　あるとき	 Whenever {ALLY}\n falls into peril,
+631	　{HERO}は\n　けものの　ちからで\n　これを　たすけ	 {HERO} shall save her\n with the strength of a beast.
+632	　{HERO}の\n　くなんに　あるとき	 Whenever {HERO}\n falls into peril,
+633	　{ALLY}は\n　まじょの　さけびで\n　これを　ささえん	 {ALLY} shall uphold him\n with the cry of a witch.
+634	　いかなる　じごくに　ありても\n　いかなる　のろいを　うけても	 Through any hell,\n under any curse,
+635	　いだいなる　だいまおう\n　ルシファーさまに　ちかって」	 we swear by the great\n Demon King Lucifer."
+636	女の子：\nいや！\n助けて{HERO}！！	Little Girl:\nNo! Help me, {HERO}!!
+637	＞男の子は\n女の子を　助けようとした！！	>The boy tried to save the girl!!
+638	ガイア教徒：\n邪魔だ　小僧！	Gaean:\nOut of the way, brat!
+639	ガイア教徒：\n撤収するぞ……	Gaean:\nPull out...!
+640	男の子は\n目を覚ましたようだ	The boy seemed to wake up.
+641	＞男の子は\n記憶を　失っている……	>The boy has lost\nhis memories...
+642	{ALLY}：\n{HERO}！！\n大丈夫？	{ALLY}:\n{HERO}!!\nAre you okay?
+643	マダム：\n……もう　大丈夫なようですね\n心配しましたわ	Madam:\n...You seem to be alright now.\nYou had me worried.
+644	助けになるか　わかりませんが\nこれを持って行きなさい	I'm not sure if this will help,\nbut please take it with you.
+645	マダム：\nそれを使えば旧地下街北地区の\nターミナルからセンターと\n旧ウエノにいけるようになります	Madam:\nWith that, you can use the terminal\nin the Old Underground North Sector\nto reach the Center and Old Ueno.
+646	旧ウエノには　ガイア教の\nあのプロジェクトのリーダーが\nいるでしょう	The leader of the Gaeans' project\nis likely in Old Ueno.
+647	センターの特別区には\n今回の追跡隊のリーダーが\nいるはずです	The leader of this pursuit squad\nshould be in the Center's Special Zone.
+648	あなたがどうするつもりなのか\nそれはあなた自身の行動により\nもう決まっているでしょう	What you intend to do next\nis surely already decided\nby your own actions.
+649	私は　このヴァルハラを守らねば\nなりません	I must remain here to\nprotect Valhalla.
+650	あなた方を　送り出した後\n私は　すべてを忘れることにします	Once I see you both off,\nI shall forget everything.
+651	あなた方も……行きなさい	Now go... both of you.
+652	すべてを終わらせるために	To put an end to all of this.
+653	アルフレッド：\nマダムは　ただいま\n大変いそがしくて\nお会いできません	Alfred:\nMadam is terribly busy right now\nand cannot receive visitors.
+654	あしからず	My apologies.
+655	＞部屋の中から　物音が聞こえる	>Sounds are coming from inside.
+656	＞中に入りますか？	>Go inside?
+657	ＭＡＧディーラー：\n明るい悪魔計画をサポートする\n皆様のＭＡＧ屋で御座います	MAG Dealer:\nYour friendly MAG shop,\nsupporting bright demon plans!
+658	いかが致しましょうか？	How may I assist you?
+660	いかほど交換いたしましょう？	How much would you like to trade?
+661	￡１０００００を\n１００００ＭＡＧにいたします\nよろしいですか？	Trade Macca 100000\nfor 10000 MAG?
+663	￡１００００を\n１０００ＭＡＧにいたします\nよろしいですか？	Trade Macca 10000\nfor 1000 MAG?
+664	￡１０００を\n１００ＭＡＧにいたします\nよろしいですか？	Trade Macca 1000\nfor 100 MAG?
+666	￡が足りませんよ	You don't have enough Macca.
+667	皆様にＭＡＧをお分けするのが\n私の商いで御座います\n￡とＭＡＧを交換致します	My trade is selling MAG to all.\nI exchange Macca for MAG.
+668	交換レートのほうですが\n１ＭＡＧあたり￡１０と\nなっております	The exchange rate is\nMacca 10 per 1 MAG.
+669	交換のほうは\n￡１０００００コース\n￡１００００コース\n￡１０００コース	We offer three tiers:\n100000 Macca, 10000 Macca,\nand 1000 Macca.
+670	以上の３コースが御座います	Those are our three options.
+671	またのご利用お待ちしております	We look forward to your next visit!
+673	＞とてつもなく恐ろしい\n悪魔の気配がする……	>You sense a terrifyingly\npowerful demonic presence...
+674	ここに　とどまりますか？	Stay here?
+675	本当に　とどまりますか？	Are you sure you want to stay?
+677	神父：\nメシア教会にようこそ	Priest:\nWelcome to the Messian Church.
+678	何をなさいますか？	How may I help you?
+679	何を聞きたいですか？	What would you like to know?

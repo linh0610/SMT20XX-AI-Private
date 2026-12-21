@@ -1,0 +1,123 @@
+# SMT 20XX story segments 0250-0419 (status guide, Gaean founder, gym, Temple Knights, Alfred): ID<TAB>JP<TAB>EN
+250	・ＣＬＯＳＥ\n一切の魔法が使用できなくなる\n回復しない限りこの状態は戦闘後\nも継続する	- CLOSE\nPrevents all magic use.\nPersists after battle until cured.
+251	・ＳＨＯＣＫ\nジオ系魔法などによる感電状態\n回復するまで行動不能になる\n次のターンになると自動回復する	- SHOCK\nElectrocuted by Zio spells.\nImmobilized until next turn.
+252	・ＦＲＥＥＺＥ\nブフ系魔法による凍結状態\n回復するまで行動不能になる\n数ターン経過で自動回復する	- FREEZE\nFrozen by Bufu spells.\nImmobilized for several turns.
+253	・ＢＩＮＤ\n金縛状態　毎ターン一定の確率で\n自動回復する	- BIND\nImmobilized by paralysis bind.\nChance to fade each turn.
+254	あなたが金縛りになると悪魔との\n会話やＣＯＭＰの使用ができなく\nなるので気を付けるように	If you are BOUND, you cannot talk\nto demons or use the COMP.\nBe careful.
+255	・ＳＬＥＥＰ\n眠ってしまい行動不能になる\n毎ターン一定の確率で自動回復\nする	- SLEEP\nFast asleep and unable to act.\nChance to wake each turn.
+256	・ＣＨＡＲＭ\n魅了状態になり味方を攻撃する\nようになる　毎ターン一定の確率\nで自動回復する	- CHARM\nCharmed into attacking allies.\nChance to fade each turn.
+257	・ＣＵＲＳＥ\n呪い状態　４歩移動するごとに\n１ダメージを受けるようになる	- CURSE\nCursed! Take 1 damage every\n4 steps you walk.
+258	回復施設以外では解除できない\nので非常に危険である	Can only be cured at healing\nfacilities, making it dangerous.
+259	・ＢＡＴ\n肉体がコウモリになった状態\n１歩移動するごとに味方の\nＨＰを１ずつ吸収する	- BAT\nTurned into a bat! Drains 1 HP\nfrom an ally every step.
+260	回復施設以外では解除できない	Can only be cured at a facility.
+261	・ＰＯＩＳＯＮ\n毒状態　４歩移動するごとに\n１ダメージを受けるようになる\nまた　自動回復はしない	- POISON\nTake 1 damage every 4 steps.\nDoes not heal on its own.
+262	毒状態になると敵に与える\nダメージが半減する	Also halves the damage you deal\nto enemies.
+263	・ＰＡＬＹＺＥ\n麻痺状態となり一切の行動が\n取れない　２歩移動するごとに\n１ダメージを受ける	- PALYZE\nParalyzed and unable to act.\nTake 1 damage every 2 steps.
+264	あなたが麻痺状態になると悪魔と\nの会話やＣＯＭＰの使用ができな\nくなるので気を付けるように	If you are PARALYZED, you cannot\ntalk to demons or use the COMP.
+265	また　自動回復はしない	Does not heal on its own.
+266	・ＳＴＯＮＥ\n体が石化し一切の行動ができなく\nなる	- STONE\nPetrified and completely\nunable to act.
+267	悪魔以外の仲間全員がこの状態に\nなるとすべてが終了してしまう	If all human allies are turned\nto stone, it's game over.
+268	・ＵＮＤＥＡＤ\nＤＥＡＤの仲魔がネクロマの\n魔法により操られている状態\n戦闘が終了するとＤＥＡＤに戻る	- UNDEAD\nA DEAD demon animated by Necroma.\nReturns to DEAD after battle.
+269	・ＤＹＩＮＧ\n瀕死の状態\n攻撃を受けた人間キャラクターの\nＨＰが０になった状態	- DYING\nCritically wounded: a human\ncharacter whose HP reached 0.
+270	戦闘に参加できず\nまた　自動回復はしない	Cannot fight and does not\nrecover on their own.
+271	・ＤＥＡＤ\n死亡している状態　仲魔のＨＰが\n０になるとこの状態になり\n即座にＣＯＭＰ内に戻る	- DEAD\nSlain: when a demon's HP hits 0,\nit returns straight to the COMP.
+272	ＨＰとＭＰが全て回復する	All HP and MP are restored.
+273	回復に必要な金額は回復の総量で\n変化する	The fee depends on the total\namount restored.
+274	ステータス異常のうちＣＵＲＳＥ\nＢＡＴの状態は回復魔法\nやアイテムでは治せぬのだ	CURSE and BAT cannot be cured\nby healing magic or items.
+275	この３種類から健康状態に戻す\nことを解呪と言う	Removing those conditions is\ncalled Uncursing.
+276	これは回復のための施設でしか\n行えぬのだ	It can only be done at a\nhealing facility.
+277	ステータス異常のうちＤＥＡＤと\nＤＹＩＮＧから健康状態に戻すの\nが復活だ	Restoring DEAD and DYING allies\nis called Revival.
+278	これらの状態は完全に戦闘不能\nなので先に進むことも難しい\nはずだ	Since they can't fight at all,\npressing onward will be tough.
+279	またこれらの状態になった仲魔も\n復活させれば再び召喚できるよう\nになる	Once revived, fallen demons can\nbe summoned again.
+280	この世に　混沌をもたらさん	May Chaos reign over this world.
+281	司祭：\nＬＡＷサイドの使徒　神の手先よ\n早々に　立ち去れい！	Priest:\nApostle of Law, pawn of God!\nBegone at once!
+282	……と　言いたい所だが\nそれなりの物をおさめれば\n入れてやらん事もないぞ	...Or so I'd like to say, but\nif you pay a proper offering,\nI might let you inside.
+283	＞ガイア神殿に　￡１０００\nはらいますか？	>Pay Macca 1000 to the\nGaean Temple?
+285	おさめる気が無ければ\n早々に　立ち去れい！	If you won't pay up,\nthen get out of here!
+286	司祭：\n教主様\n{HERO}が　参りました	Priest:\nMaster Founder,\n{HERO} has arrived.
+287	謎の男：\nおお！　{HERO}よ\n首尾はどうであった？	Mysterious Man:\nOh! {HERO}!\nHow did it go?
+288	うむ？\n……そうだな　私の本当の姿を\n伝えては　いなかったな	Hmm?\n...Ah, right. I never did reveal\nmy true identity to you.
+289	私は　ガイア教の教主なのだよ\n強くなる前の　お主には\n明かせなかったがな	I am the Founder of the Gaean Cult.\nI couldn't tell you before you\ngrew strong enough.
+290	それで　首尾の程は？	So, how went your mission?
+291	……なに？！　モニター越し……	...What?! Through a monitor...
+292	そ　そうであったか……	I-is that so...
+293	しかし　これで\n諦めるわけにはいかん	Even so, we cannot give up\nbecause of this.
+294	マダムの館には　いずれ入る機会が\n訪れるはず\nいや　なければ機会を作ってでも……	A chance to enter Madam's manor\nwill come—and if it doesn't,\nwe will make one ourselves...
+295	そして　その時こそは！	And when that moment arrives!
+296	…お主が　そこまで強くなれたのは\n我らの助けがあったから……\nそのことを　忘れぬようにな……	...Never forget that you only grew\nthis strong because of our help...
+297	＞{HERO}は\nプロジェクトの事を聞いてみた	>{HERO} asked about\nthe project.
+298	教主：\nど　どこでそのことを！？	Founder:\nWh-where did you hear about that?!
+299	……それに関して詳しく\n語る事は出来ぬ	...I cannot speak of the details\nregarding that.
+300	お主は　誤解しているかもしれぬ\nだが　全ては皆の自由と力の解放の\nためだ	You may misunderstand, but it is all\nfor the sake of freeing everyone\nand unleashing true power.
+301	センター…メシア教を止めるため\n混乱する大地の申し子を\n生み出す必要があるのだ……	To stop the Center—the Messians—\nwe must bring forth the child\nof this chaotic earth...
+302	{HERO}よ……\n考え　鍛え　そして待っているのだ\nマダムを……	{HERO}...\nThink, train, and wait...\nfor Madam...
+349	体のキレは　いいようだな	You're looking sharp today.
+350	実戦を　つむことを　忘れるな	Don't forget to rack up\nreal combat experience.
+351	実戦で身に付けた力を\nヴァーチャルバトルで　試すんだ	Test the skills you earned in real\nfights inside Virtual Battle.
+352	そのヴァーチャルバトルで試した\n技を実戦で生かす	Then take what you tested in\nVirtual Battle into real fights.
+353	この相互のバランスを　上手く取る\n事が強くなる近道だぞ	Balancing both is the fastest\nway to grow stronger.
+354	そろそろ試合に出てくるヤツは\n名のあるヤツばかりになるぜ	From here on, everyone you face\nin the ring will be a big name.
+355	自分の不得意の部分を\n強化しておく事を忘れるなよ	Don't forget to shore up\nyour weak spots.
+356	いいか	Listen up.
+357	試合は　一発でカタが付く事がある\nしかし　ラッキーパンチには\n頼るな！	One punch can end a match,\nbut never rely on a lucky shot!
+358	頭を使う事も　忘れるなよ！	Don't forget to use your head too!
+359	まさか本当にやっちまうとはな\nお前は大したヤツだぜ	Can't believe you actually pulled\nit off. You're something else.
+360	ついこないだここに来た時は\nまだヒヨッコだと思ったんだがなぁ	When you first walked in here,\nI thought you were just a rookie.
+361	モス：\nやったなオイ！	Moss:\nYou did it, man!
+362	今日は　お祝いだからオレも入れて\n貰えたぜ！！	Since it's a celebration, they\neven let me inside today!
+363	お前ならやってくれると\n思ってたぜ！	I knew you'd pull it off!
+364	これで{HERO}も\nセンター市民だな！	So now {HERO} is a\nCenter citizen, huh!
+365	たまには　ここに遊びに\n来てくれよな	Come hang out here once in\na while, okay?
+366	でも　変なんだぜ	Still, it's kinda weird...
+367	歴代のチャンピオンは\nみんなセンター市民になると\nヴァルハラに来なくなっちまう\nらしいんだ	I hear every past champion\nstopped visiting Valhalla once\nthey became a Center citizen.
+368	でも　{HERO}は\n違うよな？	You're different though,\nright, {HERO}?
+369	練習生：\nダメダメ\n紹介の無いヤツは　お断りだよ	Trainee:\nNo way, no way.\nNo entry without a referral!
+371	練習生：\nン？　そういや新人が来るって\n言ってたな	Trainee:\nHm? Oh right, they said a\nnew guy was coming.
+372	お前がそうか？\nよし　入んな	That you? Alright, head on in.
+373	練習生：\n祝賀会は　まだ終わってないぞ\n主役がどこに行くんだ？	Trainee:\nThe party's not over yet!\nWhere's the guest of honor going?
+374	ジムオーナー：	Gym Owner:
+375	きみが　{HERO}かね	So you're {HERO}?
+376	連絡は　受けてるよ\nすぐに　トレーニングを\n受けてみるかね？　おおい！	I got word about you.\nWant to start training right away?\nHey, over here!
+377	トレーナー：\n……	Trainer:\n...
+378	ジムオーナー：\n彼がトレーナーだよ\nきみの担当だ	Gym Owner:\nHe's your trainer.\nHe'll be in charge of you.
+379	今後は　彼の指示を受けてくれ	Follow his instructions from now on.
+380	チャンピオンを目指して\n貰うんだからな\nハッハッハッ…	We're counting on you to aim\nfor the championship! Ha ha ha...
+381	トレーナー：\n……ふんっ	Trainer:\n...Hmph.
+382	体つきは　まぁまぁだが\n……余計な肉も一緒に\n付いてるようだな	Your build's decent, I guess...\nthough you're carrying some\nextra weight with it.
+383	どっかの金持ちの道楽かなんか\n知らんが……	Don't know if you're some rich\nguy's hobby project, but...
+384	まぁいい\nまず　ヴァーチャルバトルを\nやってみるか	Whatever. Let's start with\na Virtual Battle.
+385	良い調子だね\n頑張ってくれたまえ	Looking good!\nKeep it up.
+386	いいね　いいね　思った以上だよ\n次も頼むよ	Nice, nice! Better than expected!\nKeep it coming next match too.
+387	そろそろ　きみのことが\nヴァルハラでも\n噂になってきてるよ	People around Valhalla are\nstarting to talk about you.
+388	ジムの評判も　上がるし\n良い事だらけだね！！	It's great for the gym's rep too!\nWin-win all around!
+389	いやー\nきみは　本当に期待以上だねぇ	Man, you've really blown past\nall our expectations!
+390	ここまで来たら　もう優勝だよ！	Come this far, you've practically\nalready got the title!
+391	このジムの名誉のために\n頑張ってくれよ！！	Fight hard for the honor\nof this gym!
+392	いやー　よくやってくれた！！	Man, you really did it!!
+393	きみは　本当にすばらしい\nいやすばらしい\nうれしいねぇ	You are truly amazing!\nTruly, truly amazing!\nI'm so happy!
+394	{ALLY}：\nおめでとう	{ALLY}:\nCongratulations!
+395	とうとう　やったわね	You finally did it!
+396	＞テンプルナイト数人が\nジムに乱入してきた	>Several Temple Knights burst\ninto the gym!
+397	テンプルナイト：\nおい　いたぞ　あの女だ！	Temple Knight:\nHey, there she is! That's the woman!
+398	＞無理矢理{ALLY}を\n連れて行こうとしている	>They try to drag {ALLY} away\nby force!
+399	トレーナー：\nおい　どういうことだ？	Trainer:\nHey! What's the meaning of this?
+400	テンプルナイト：\nこの者は　センターへの\n反逆者との疑いがある\n少し取り調べを受けて貰う	Temple Knight:\nThis woman is suspected of treason\nagainst the Center. She's coming\nwith us for questioning.
+401	{ALLY}：\nいやっ！　助けて！	{ALLY}:\nNo! Help me!
+402	＞急に頭の奥の方で激痛が走る	>A sudden, stabbing pain shoots\nthrough your head!
+403	＞{ALLY}を助けますか	>Help {ALLY}?
+404	テンプルナイト：\n取り調べを　受けて貰うだけだ\n反逆者で無ければ　すぐに帰す	Temple Knight:\nIt's just routine questioning.\nIf she's innocent, we'll release her.
+405	＞{HERO}は\n突然の激痛に何もできなかった	>Overwhelmed by the sudden pain,\n{HERO} couldn't do a thing.
+406	トレーナー：\n……こいつは　ワケがあるな\n町に行けば　何か判るかもしれんぞ\nおい　あちこち聞き回ってこい	Trainer:\n...Something's fishy here.\nGo ask around town—you might\nturn up a lead.
+407	トレーナー：\nおい！　何か判ったか？	Trainer:\nHey! Find anything out?
+408	全然じゃねーか！\nしっかりしろ！\n彼女を助けたくねーのか？	Nothing at all?!\nPull yourself together!\nDon't you want to save her?
+409	うーん……\n何か裏があるってことだなぁ……	Hmm...\nThere's definitely something\nshady going on here...
+410	アルフレッド：\nあなたが　新チャンピオンの\n{HERO}様ですね？	Alfred:\nYou are the new champion,\nLord {HERO}, I presume?
+411	わたしは　マダムの執事をしている\nアルフレッドと　申します	I am Alfred, butler to\nMadam.
+412	今日は　マダムの館への\n招待状を　持ってまいりました	Today I have brought an invitation\nto Madam's manor.
+413	コロシアム優勝者の方は\nマダムに謁見できるように\nなります	Champions of the Coliseum are\ngranted an audience with Madam.
+414	なにか問題がありましたら\nこちらを持って\nぜひおたずね下さい	Should you ever need assistance,\nplease bring this and visit us.
+415	＞{HERO}は\n{ITEM}を手に入れた	>{HERO} obtained\n{ITEM}!
+416	では　訪問をお待ちしております	We await your visit, then.
+417	よくやったな　{HERO}\nお主は　私が期待した通りの\n者だった……	Well done, {HERO}.\nYou turned out to be just\nwhat I expected...
+418	お主はチャンピオンになったが\nそれが　私の頼みではない\n覚えておるな？	You became champion, but that\nisn't what I asked of you.\nYou remember, don't you?
+419	そう　とうとう来たのだ……\nお主に約束を　守ってもらう日がな	Yes... the day has finally come\nfor you to keep your promise.
