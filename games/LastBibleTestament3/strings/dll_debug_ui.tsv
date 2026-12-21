@@ -1,0 +1,78 @@
+# Last Bible: New Testament III debug menu and DLL UI strings: ID	JP	EN
+0	処理変更	Process Settings
+1	仲魔変更	Edit Demons
+2	パラメータ変更	Edit Parameters
+3	パーティ変更	Edit Party
+4	アイテム操作	Item Manager
+5	フラグ操作	Flag Manager
+6	サウンド再生	Sound Test
+7	魔獣図鑑情報	Beast Compendium Info
+8	[処理変更]	[Process Settings]
+9	処理速度         :	Process Speed    :
+10	エンカウント     :	Encounters       :
+11	壁当たり判定     :	Wall Collision   :
+12	マッカ           :	Macca            :
+13	コンバック発生率 :	Comeback Rate    :
+14	通常(20フレーム)	Normal (20 frames)
+15	高速(40フレーム)	Fast (40 frames)
+16	最速(ノーウェイト)	Max (No Wait)
+17	最低( 2フレーム)	Min ( 2 frames)
+18	低速(10フレーム)	Slow (10 frames)
+19	[仲魔変更]	[Edit Demons]
+20	[パラメータ変更] IDとCLASSは変更不可	[Edit Parameters] ID and CLASS cannot be changed
+21	種族   :	Race   :
+22	レベル :	Level  :
+23	状異   :	Status :
+24	体力   :	VIT    :
+25	知力   :	INT    :
+26	腕力   :	STR    :
+27	敏捷   :	AGI    :
+28	運     :	LCK    :
+29	痺	PAR
+30	乱	CNF
+31	死	KO
+32	[パーティ変更]	[Edit Party]
+33	パーティは積めて編成すること！	Pack the party without gaps!
+34	歯抜け・同キャラ　イクナイ	No gaps or duplicate characters!
+35	[アイテム操作] 1-3:所持,4-9:預かり所	[Item Manager] 1-3:Held, 4-9:Storage
+36	[フラグ管理]	[Flag Manager]
+37	[汎用]	[General]
+38	[宝箱]	[Chests]
+39	[イベントスイッチ]	[Event Switches]
+40	[サウンド再生]	[Sound Test]
+41	[魔獣図鑑情報]	[Beast Compendium Info]
+42	1:味無敵 :	1:Ally Invinc. :
+43	2:敵無敵 :	2:Enemy Invinc.:
+44	3:味方強制行動 :	3:Force Ally Action  :
+45	4:敵方強制強行動 :	4:Force Enemy Action :
+46	>> 0:無 1:攻 2:魔 3:特 4:飛	>> 0:None 1:Atk 2:Mag 3:Spc 4:Skip
+47	「{0}」で宜しいですか？	Is "{0}" OK?
+48	削除	Delete
+49	漢字	Kanji
+50	ひら	Hira
+51	カナ	Kana
+52	英数	AlphaNum
+53	半ｶﾅ	HalfKana
+54	数字	Num
+55	チャレンジモード/カフェ	Challenge Mode/Cafe
+56	チャレンジモード/モーニング	Challenge Mode/Morning
+57	チャレンジモード/バー	Challenge Mode/Bar
+58	フルスクリーン	Fullscreen
+59	から	from
+60	起動エラー	Startup Error
+61	ダウンロードエラー	Download Error
+62	アプリの実行に必要なデータのダウンロードに失敗しました。アプリを終了します。	Failed to download data required to run the app. Closing the app.
+63	アプリケーションの実行中に、ゲームに必要なデータが削除された可能性があります。アプリを再起動してください。	Data required for the game may have been deleted while the app was running. Please restart the app.
+64	スコア送信処理で負の値が送信されています。負の値のランキングが使用できるようRankingSettingsの設定を変更して下さい。	A negative value is being submitted for the score. Please change RankingSettings to allow negative value rankings.
+65	找不到 Button.	Button not found.
+66	找不到 Toggle.	Toggle not found.
+67	こんにちは日本チルドレンchildren	Hello Japan Children children
+68	抽選ができませんでした	Could not perform the draw
+69	引数'start'は1以上でなければなりません。	Argument 'start' must be 1 or greater.
+70	引数'len'は0以上でなければなりません。	Argument 'len' must be 0 or greater.
+71	"が不正	" is invalid
+72	<color="yellow">StFontで描画できない文字が渡されました。必要に応じて置き換えをして下さい。</color> パラメータ文字列=[	<color="yellow">A character that cannot be rendered with StFont was passed. Please replace it as needed.</color> Param string=[
+73	], 対象文字=[	], Target char=[
+74	], 文字コード=	], Char code=
+75	アーカイブスタイトル	Archives Title
+76	リリース：20XX年XX月\nジャンル：XXXXXXXゲーム\nXXXXXXXXXXXXXXXXXXXXXXXXX	Release: 20XX/XX\nGenre: XXXXXXX Game\nXXXXXXXXXXXXXXXXXXXXXXXXX
