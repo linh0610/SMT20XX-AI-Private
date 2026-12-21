@@ -10,10 +10,10 @@
 
 | # | Game | Status | Current Phase | Next Resume Pointer | Email Sent |
 |---|---|---|---|---|---|
-| 1 | `SMT20XX` | `done` | **Built & deployed!** BepInEx 5.4.23.2 + `SMT20XXEN.dll` + all 23 `.tsv` tables (2,814 entries) installed next to `megaten_20XX.exe` (`0 warnings, 0 errors`). Launcher: `Launch_SMT20XX_EN.bat` | Optional in-game playtest / polish; next game: `LastBibleTestament` | No |
-| 2 | `LastBibleTestament` | `pending` | Extracted raw `0.jar`–`6.jar` | Unpack `0.jar`–`4.jar` and locate text tables | No |
-| 3 | `LastBibleTestament2` | `pending` | Extracted raw `0.jar`, `2.jar`, `4.jar`–`6.jar` | Unpack `0.jar`, `2.jar`, `4.jar` and locate text tables | No |
-| 4 | `LastBibleTestament3` | `pending` | Extracted 167 raw `TextAsset`s (`scr*.scb`, `*.dat`, `m*.dat`) | Disassemble `SCB001` script bytecode (`scr000.scb`+) | No |
+| 1 | `SMT20XX` | `done` | **Complete (`v0.3.0`)!** Null-byte padding + typewriter fix verified (`190/190` playtest lines matched); 2,814 rows / 3,980 keys deployed & pushed (`082463f`). | Ready to play via `Launch_SMT20XX_EN.bat` | No |
+| 2 | `LastBibleTestament` | `in_progress` | Extracted all **124 `SCB001` scripts (4,287 unique lines)** + `4.jar/1.dat` (116 names) + `4.jar/5.dat` (104 unique messages) | Translate `names_demon.tsv`, `messages.tsv`, and `scb` story batches; scaffold `LB1EN` BepInEx plugin | No |
+| 3 | `LastBibleTestament2` | `extracted` | Extracted all **136 `SCB001` scripts (10,695 unique lines)** from `5.jar/data.ggz` | Start after `LastBibleTestament` | No |
+| 4 | `LastBibleTestament3` | `extracted` | Extracted all **67 `SCB001` scripts (5,824 unique lines)** from `file/scr*.scb` | Start after `LastBibleTestament2` | No |
 
 ## Checkpoints Log
 
