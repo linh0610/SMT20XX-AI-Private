@@ -1,0 +1,173 @@
+# Last Bible: New Testament II monster/demon names: ID<TAB>JP<TAB>EN
+0	ツチグモ	Tsuchigumo
+1	スライム	Slime
+2	ワーウルフ	Werewolf
+3	リッチ	Lich
+4	ヘケット	Heqet
+5	ゴースト	Ghost
+6	ラルン	Larun
+7	バク	Baku
+8	ハーピー	Harpy
+9	ブロブ	Blob
+10	デスリンク	Deathlink
+11	タムズ	Tammuz
+12	グール	Ghoul
+13	コボルト	Kobold
+14	タンキ	Tanki
+15	人面犬	Human-Faced Dog
+16	チョンチョン	Chonchon
+17	キマリス	Kimaris
+18	コカクチョウ	Kokakuchou
+19	キラービー	Killer Bee
+20	ストーンカ	Stoneka
+21	ジャイアント	Giant
+22	ラールン	Lahun
+23	ハンババ	Humbaba
+24	ケルピー	Kelpie
+25	ティアマット	Tiamat
+26	マンティコア	Manticore
+27	バンシー	Banshee
+28	マンドレイク	Mandrake
+29	ゴズキ	Gozuki
+30	メズキ	Mezuki
+31	グリフォン	Griffin
+32	コカトライス	Cockatrice
+33	アルケニー	Arachne
+34	ピクシー	Pixie
+35	アトラス	Atlas
+36	スケルトン	Skeleton
+37	猪八戒	Zhu Bajie
+38	イクスオウル	Ix Owl
+39	ヤタガラス	Yatagarasu
+40	ウイングス	Wings
+41	ヴェパル	Vepar
+42	キャンサー	Cancer
+43	ニクシー	Nixie
+44	ゴーレム	Golem
+45	レムルース	Remulus
+46	シルフ	Sylph
+47	クリーチャー	Creature
+48	ドリアド	Dryad
+49	リリム	Lilim
+50	ガルム	Garm
+51	ラフレシア	Rafflesia
+52	ユニコーン	Unicorn
+53	トレント	Treant
+54	狂王兵Ａ	Mad King Guard A
+55	狂王兵Ｂ	Mad King Guard B
+56	狂王兵Ｃ	Mad King Guard C
+57	ラクシュミ	Lakshmi
+58	クーフーリン	Cu Chulainn
+59	シルフィー	Sylphie
+60	ウイプリ	Uipri
+61	キマイラ	Chimera
+62	フェンリル	Fenrir
+63	レグバ	Legba
+64	ガルーダ	Garuda
+65	サスカッチ	Sasquatch
+66	フリズベルク	Hresvelgr
+67	ラドン	Ladon
+68	メデューサ	Medusa
+69	ヌエ	Nue
+70	聖王兵Ａ	Holy King Guard A
+71	聖王兵Ｂ	Holy King Guard B
+72	聖王兵Ｃ	Holy King Guard C
+73	サソリおとこ	Scorpion Man
+74	スフィンクス	Sphinx
+75	ニンフ	Nymph
+76	ティフォン	Typhon
+77	ヘビオンナ	Snake Woman
+78	ケルベロス	Cerberus
+79	オルトロス	Orthrus
+80	ケツアルカトル	Quetzalcoatl
+81	サラマンダー	Salamander
+82	ボーンズ	Bones
+83	ナイトメア	Nightmare
+84	ゴーゴン	Gorgon
+85	ラケー	Lache
+86	マンイーター	Man-Eater
+87	バラム	Balam
+88	スコルピオン	Scorpion
+89	ゴモラ	Gomorrah
+90	シヴァ	Shiva
+91	ゼノン	Zenon
+92	イフリート	Ifrit
+93	ペガサス	Pegasus
+94	ワイバーン	Wyvern
+95	ジン	Djinn
+96	スゥ	Sue
+97	フウジン	Fujin
+98	ライジン	Raijin
+99	ディーバ	Diva
+100	ニケー	Nike
+101	アヌビス	Anubis
+102	フルーレティ	Fleurety
+103	ワイアーム	Wyrm
+104	ドラゴンゾンビ	Dragon Zombie
+105	キリンゾンビ	Kirin Zombie
+106	デーモンゾンビ	Demon Zombie
+107	クロノス	Chronos
+108	ガネーシャ	Ganesha
+109	デュラハン	Dullahan
+110	ヴィシュヌ	Vishnu
+111	スザク	Suzaku
+112	ラクシャーサ	Rakshasa
+113	死神	Reaper
+114	アグニ	Agni
+115	ドラゴン	Dragon
+116	キリン	Kirin
+117	デーモン	Demon
+118	ソルレオン	Sol Leon
+119	ゴルドチョン	Gold Chon
+120	メタルチョン	Metal Chon
+121	パズス	Pazuzu
+122	アシュラ	Asura
+123	ロキ	Loki
+124	オーディン	Odin
+125	アモン	Amon
+126	カクタン	Hakutaku
+127	ハイペリオン	Hyperion
+128	テング	Tengu
+129	ファフニール	Fafnir
+130	スレイプニル	Sleipnir
+131	バルキリー	Valkyrie
+132	ラカン	Arhat
+133	アスタロト	Astaroth
+134	ホイニクス	Phoenix
+135	アレス	Ares
+136	ゲル	Gel
+137	ゲマ	Gema
+138	ゲロ	Gero
+139	ミストラ	Mistra
+140	戦神アレス	War God Ares
+141	ガーゴイル	Gargoyle
+142	ミノタウロス	Minotaur
+143	サド	Sado
+144	リン	Lin
+145	アイン	Ein
+146	カイン	Cain
+147	カミュ	Camus
+148	笛吹き	Piper
+149	メフィスト	Mephisto
+150	ベリアル	Belial
+151	バアル	Baal
+152	サタン	Satan
+153	レビヤタン	Leviathan
+154	ガブリエル	Gabriel
+155	ウリエル	Uriel
+156	ラファエル	Raphael
+157	ルシファー	Lucifer
+158	伐折羅	Vajra
+159	死を呼ぶ仮面	Mask of Death
+160	義理の父	Stepfather
+161	義理の母	Stepmother
+162	義理の妹	Stepsister
+163	ミカエル	Michael
+164	メタトロン	Metatron
+165	四苦	Four Sufferings
+166	八苦	Eight Sufferings
+167	ルイン	Ruin
+168	ツァトゥグァ	Tsathoggua
+169	ウムル	Umr
+170	ヨグ	Yog
+171	エイボン	Eibon
