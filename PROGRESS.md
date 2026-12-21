@@ -11,9 +11,9 @@
 | # | Game | Status | Current Phase | Next Resume Pointer | Email Sent |
 |---|---|---|---|---|---|
 | 1 | `SMT20XX` | `done` | **Complete (`v0.3.0`)!** Null-byte padding + typewriter fix verified (`190/190` playtest lines matched); 2,814 rows / 3,980 keys deployed & pushed (`082463f`). | Ready to play via `Launch_SMT20XX_EN.bat` | No |
-| 2 | `LastBibleTestament` | `in_progress` | Extracted all **124 `SCB001` scripts (4,287 unique lines)** + `4.jar/1.dat` (116 names) + `4.jar/5.dat` (104 unique messages) | Translate `names_demon.tsv`, `messages.tsv`, and `scb` story batches; scaffold `LB1EN` BepInEx plugin | No |
-| 3 | `LastBibleTestament2` | `extracted` | Extracted all **136 `SCB001` scripts (10,695 unique lines)** from `5.jar/data.ggz` | Start after `LastBibleTestament` | No |
-| 4 | `LastBibleTestament3` | `extracted` | Extracted all **67 `SCB001` scripts (5,824 unique lines)** from `file/scr*.scb` | Start after `LastBibleTestament2` | No |
+| 2 | `LastBibleTestament` | `in_progress` | **`LB1EN.dll` built & deployed (`0 warnings, 0 errors`)** + `Launch_LB1_EN.bat`; `names_demon.tsv` (116) & `messages.tsv` (104) DONE; 4,287 `SCB001` story lines extracted | Translate `scb_strings.json` (4,287 lines) in batches & deploy | No |
+| 3 | `LastBibleTestament2` | `in_progress` | **`LB2EN.dll` built & deployed (`0 warnings, 0 errors`)** + `Launch_LB2_EN.bat`; 10,695 `SCB001` story lines extracted | Translate `4.jar` tables + `scb_strings.json` after LB1 | No |
+| 4 | `LastBibleTestament3` | `in_progress` | **`LB3EN.dll` built & deployed (`0 warnings, 0 errors`)** + `Launch_LB3_EN.bat`; 5,824 `SCB001` story lines extracted | Translate `*.dat` tables + `scb_strings.json` after LB2 | No |
 
 ## Checkpoints Log
 
