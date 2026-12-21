@@ -1,0 +1,502 @@
+# Last Bible: New Testament III (LB3) menu, battle, negotiation, speaker strings: ID<TAB>JP<TAB>EN
+0	LV	LV
+1	HP	HP
+2	MP	MP
+3	ST	ST
+4	誰の	Whose 
+5	を見ますか？	 will you view?
+6	経験値	EXP
+7	次のレベルまで	To Next LV
+8	<武器>	<Weapon>
+9	<防具>	<Armor>
+10	<飾り>	<Accessory>
+11	潜在能力	Potential
+12	強化ポイント	Enh. Pts
+13	倒した数	Defeated
+14	[パラメータ]	[Parameters]
+15	[装備・性能]	[Equip/Stats]
+16	[魔法・技耐性]	[Magic/Skill Res.]
+17	[状態異常防御率]	[Ailment Res.]
+18	[魔法・技]	[Magic/Skills]
+19	[能力値]	[Stats]
+20	[獲得アイテム]	[Items Gained]
+21	体力	VIT
+22	知力	INT
+23	力	STR
+24	の能力を	's stats:
+25	残り	Left: 
+26	ポイント	 pts
+27	振り分けてください	Assign points
+28	これで	With this, 
+29	を覚えた！	 learned!
+30	良好	Normal
+31	毒	Poison
+32	麻痺	Paralyze
+33	混乱	Confuse
+34	催眠	Sleep
+35	魔封	Seal
+36	気絶	Faint
+37	完成度	Completion
+38	属性	Element
+39	特質	Trait
+40	異常	Ailment
+41	毒・混	Psn/Cnf
+42	能・麻	Abl/Prl
+43	封	Seal
+44	眠	Slp
+45	全て	All
+46	特技	Skills
+47	攻撃力	ATK
+48	ヒット	Hits
+49	命中率	ACC
+50	防御力	DEF
+51	耐性	Resist
+52	無効	Null
+53	[E]	[E]
+54	---	---
+55	なし	None
+56	効果	Effect
+57	【アクセ】	[Acc.]
+58	「きぃぃいいいいいいんッ！」[n][#1]ヨグは光の速さで部屋を走り始めた！[#1]	"Kiiiiiiiiiin!"[n][#1]Yog began racing around the room at lightspeed![#1]
+59	の口内の全エナジーが[n]凄まじい咆哮と共に放たれる！	 unleashes all the energy in its mouth[n]with a thunderous roar!
+60	は疾風の速さを得た！	 gained gale-force speed!
+61	の全能力が	's all stats 
+62	の防御力が	's DEF 
+63	の知力が	's INT 
+64	の攻撃力が	's ATK 
+65	の素早さが	's AGI 
+66	の運が	's LUK 
+67	の速さが常人に戻った！	's speed returned to normal!
+68	魔神龍の力に耐えかね	Unable to bear the Dragon God's power, 
+69	の体が砕けた！	's body shattered!
+70	魔神龍と	Dragon God and 
+71	のHPとMPが	's HP and MP 
+72	戦いに勝たないと登録されない！	It won't be registered unless you win!
+73	は火をふいた！	 breathed fire!
+74	は業火を放った！	 unleashed hellfire!
+75	は冷気をふいた！	 breathed icy air!
+76	は吹雪を放った！	 unleashed a blizzard!
+77	の催眠攻撃！	's Hypno Attack!
+78	の混乱攻撃！	's Confuse Attack!
+79	の細菌ブレス！	's Plague Breath!
+80	の麻酔ブレス！	's Numb Breath!
+81	は手を高くかざした！	 raised a hand high!
+82	は助けを呼んだ！	 called for help!
+83	のエンジェルダスト！	's Angel Dust!
+84	マスターブレイドを振りぬいた！	 swung the Master Blade!
+85	はメギドの火を放った！	 unleashed Megido's fire!
+86	天から業火が降り注ぐ！	Hellfire rains down from the heavens!
+87	インドラの矢を放った！	 loosed Indra's Arrow!
+88	フォースの剣を振り払った！	 swung the Force Blade!
+89	の光あれ！	's light shine forth!
+90	は神曲を奏でた！	 played a divine hymn!
+91	はマルカジリした！	 bit clean through!
+92	は丸飲みにした！	 swallowed it whole!
+93	は臭ーいゲップをした！	 let out a stinky burp!
+94	は全身が麻痺した！	's whole body is paralyzed!
+95	自らがここに来た理由を	The reason for coming here...
+96	強く強く念じた！	 focused intensely on that thought!
+97	その魔獣はすでに登録済です！	That beast is already registered!
+98	元に戻った	Returned to normal
+99	の防御力はもう裸同然だ！	's DEF is as good as naked!
+100	敵を殲滅した！	All enemies defeated!
+101	たちは	 and party 
+102	の経験値	 EXP 
+103	を手に入れた！	 obtained!
+104	はＬＶが	's LV 
+105	最大ＨＰが	Max HP 
+106	最大ＭＰが	Max MP 
+107	ポイントアップ！	 pts up!
+108	全滅…	Wiped out...
+109	逃げ出した	 fled!
+110	を手に入れた	 obtained!
+111	逃げのびた！	Escaped safely!
+112	追いつかれてしまった！	Caught up!
+113	ヤハウェがかつての姿を取り戻す…！	Yahweh regains his former form...!
+114	のＨＰＭＰが全快した！	's HP & MP fully restored!
+115	の一念が	's resolve 
+116	仲間たちの魂を呼び覚ます！	awakens the souls of fallen allies!
+117	上がった！	rose!
+118	は誰を攻撃しますか？	 will attack whom?
+119	何を使用しますか？	Use what?
+120	誰に使いますか？	Use on whom?
+121	は何を使いますか？	 will use what?
+122	ガードを固めている！	is bracing for impact!
+123	は戦線を離脱した！	 left the battle!
+124	誰が話しますか？	Who will talk?
+125	どれと話しますか？	Talk to which one?
+126	に話しかけた！	 spoke up!
+127	交渉中	Negotiating
+128	交渉に成功した！	Negotiation succeeded!
+129	交渉は失敗した！	Negotiation failed!
+130	は仲魔になった！	 joined as a beast!
+131	たちは去っていった	 and company left.
+132	聞く耳をもたなかった！	Refused to listen!
+133	有無を言わさず襲いかかってきた！	Attacked without a word!
+134	会話中…………	Talking............
+135	ワタシか…いいだろう	Me...? Very well.
+136	ワタシの同胞を今後ともヨロシク	Take good care of my kin.
+137	は去っていった	 left.
+138	ガイア弱き者め！[ln]	Weak Gaia-dweller![ln]
+139	人間など我々魔獣の餌に過ぎぬ	Humans are mere prey to us beasts.
+140	生きたままワタシに食われるがいい！[ln]	Let me devour you alive![ln]
+141	幼げなその顔つきとその燃えるような	That youthful face, and that
+142	紅きマントッ！	blazing crimson cape!
+143	まさか！？　貴様なのか？　出会う	No way! Is it you? The human who
+144	魔獣を殺め続けている人間は！[ln]	keeps slaughtering every beast you meet![ln]
+145	！　ほうアイアンハートってわけか	! Ho, got an iron heart, eh?
+146	退嬰なヒューマン風情めが…	You decadent little human...
+147	ならばこちらからクエッションだ	Then here's a question for you:
+148	このワタシも貴様に殺されるのかな？[ln]	Will I be slain by you too?[ln]
+149	フォッフォッフォ！　いいねいいね	Foh-foh-foh! Good, very good!
+150	こいつは傑作だ人間…	What a masterpiece of a human...
+151	そのピュアアイ　ここまでのロードで	Those pure eyes tell me you've
+152	存分に魔獣殺しを楽しんだと見える[ln]	relished slaying beasts all the way here.[ln]
+153	オーケーオーケーユーアヒューマンッ	Okay, okay, you are human!
+154	忠告にも限らずハラを見せぬ卑怯ぶり	Even warned, you hide your gutless core.
+155	さすがは人間…	How very human...
+156	？　恥じる必要はない　それが人間だ[ln]	? No need for shame. That's what humans are.[ln]
+157	それが当たり前のような顔で頷くとは	To nod as if that were only natural...
+158	なんと恐ろしい人間なんだ…	What a terrifying human you are...
+159	さては貴様自分の持つその力に	You must hold absolute confidence
+160	絶対の自信を持っているだろ！？[ln]	in that power of yours, don't you?![ln]
+161	？　どうした人間アンサーを変えるとは	? Changing your answer now, human?
+162	ふふ　まさか初めから本心で喋って	Heh, don't spout nonsense about
+163	いない等という戯言を言い出すんじゃ	not speaking your true mind
+164	ないだろうなヒューマン[ln]	from the start, human.[ln]
+165	ガイア強き者こそ正義！　そうだな人間	On Gaia, might makes right! Yes, human,
+166	力ある種族にこそ世界の秩序を統べ	the strong have the right to rule
+167	そして全ての生命を食らう権利があると	the world's order and devour all life.
+168	そう貴様は考えているんだろ？[ln]	That's what you believe, isn't it?[ln]
+169	よく見ると凛々しき貴様のフェイス	Looking closer, your face is resolute.
+170	ワタシの知る弱い人間ではないな	You're no weakling like the humans I know.
+171	確信したぞ　人間どもが噂しあっている	I'm sure of it! You're the hero
+172	勇者に違いないな人間！！[ln]	the humans have been whispering about![ln]
+173	謙虚な面も持ち合せているのか	So you have a humble side, too?
+174	ではワタシも正直に言ってやろう	Then I'll be honest with you.
+175	今ワタシは貴様に興味が湧いた	I've taken an interest in you.
+176	貴様のフェイス近くで見せてくれ[ln]	Let me see your face up close.[ln]
+177	トークで我々魔獣を欺こうとはね	Trying to deceive us beasts with talk?
+178	貴様というやつは…フォッフォッフォ	Oh, what a piece of work... Foh-foh-foh!
+179	気に入ったぞ人間！	I like you, human!
+180	ではそろそろ行くとするかね[ln]	Well, I'll be off for now.[ln]
+181	少しタイムロスしたが理解したぞ…	Cost me a bit of time, but I get it...
+182	つまり貴様は魔獣であるワタシを仲魔に	So you were trying to pitch me
+183	したいとそうアピールしたかったのだな[ln]	on joining you as a beast, eh?[ln]
+184	濁さずハッキリしろヒューマンッ！	Speak clearly, human!
+185	ワタシの生命に終止符を打つのか	If you can't decide whether to put
+186	打たないのか決め兼ねているなら	a period on my life or not,
+187	ワタシがアンサーしてやろう[ln]	I'll give you the answer myself.[ln]
+188	…なんというコトだ	...How absurd.
+189	魔獣からすれば人間などとるに足らぬ	Humans should be nothing more than
+190	下等生物に過ぎぬはずが何故だ	inferior creatures to us beasts, yet...
+191	貴様の魅力に惹き込まれそうだ[ln]	I feel drawn to your charm.[ln]
+192	オイオイ興味が湧いた所なのに	Hey, hey, I just got interested,
+193	つれない回答じゃないかヒューマン	and you give me that cold answer, human?
+194	それではこちらから傍に行くよ	Then I'll come to your side instead.
+195	フフフフフ[ln]	Heh-heh-heh-heh-heh.[ln]
+196	丁度良い所に来たヒューマン	Good timing, human.
+197	魔獣という存在についてなのだが	About the existence of us beasts...
+198	ワタシは不思議でならないのだ…	I can't help but wonder about it.
+199	そういう疑念を抱いたコトはないか？[ln]	Haven't you ever had doubts?[ln]
+200	我々魔獣はある日突然この星の地上に	We beasts suddenly appeared on the
+201	突如現れた…これは立派な怪奇だ！	surface of this planet one day...
+202	そんなおかしなことがあっていいわけが	How could something so bizarre
+203	ない　お前ならわかるだろ？[ln]	be real? You get it, right?[ln]
+204	OKOK！　やはりそう答えたか！	OK, OK! Just as I thought you'd say!
+205	だがよく考えれば当たり前のコトだが	Well, when you think about it,
+206	突如未知の生物が前触れも無く	if unknown creatures suddenly appeared
+207	現れたら不思議に思わぬはずもないか[ln]	without warning, who wouldn't wonder?[ln]
+208	…話にならぬ！　話にならぬぞ貴様！	...Unbelievable! Hopeless, you fool!
+209	…ん！？　ちょっと待て貴様…わざと	...Hm? Wait a second... Are you
+210	クレイジーな振りをしているのか！？[ln]	pretending to be crazy on purpose?![ln]
+211	よしよし　いいことを教えてやろう	Alright, alright, I'll tell you a secret.
+212	我々魔獣の中には極まれにだが	Even among us beasts, there are rare
+213	世界の行く末を憂う変種がいる…	oddballs who worry for the world's fate.
+214	どうだ興味深くないか？[ln]	Interesting, don't you think?[ln]
+215	？　…ああそうか	? ...Oh, I see.
+216	お前はサタンというヤツが	So you believe the theory that
+217	我々魔獣を生み出したという説を	a being called Satan created
+218	信じているというわけだな？[ln]	all of us beasts, do you?[ln]
+219	聞け…突如現れた我々魔獣だが	Listen... We appeared out of nowhere,
+220	あらゆる生物の頂点と考えてはいる	yet we see ourselves atop all life.
+221	だが我々も正直魔獣について良く知らぬ	Honestly, even we don't know ourselves.
+222	この意味貴様は理解デキルか？[ln]	Can you grasp what that means?[ln]
+223	お前たち人間の中にも	Not a few beasts believe that
+224	世界の行く末を憂う変種が存在すると	even among you humans, there exist
+225	そう考える魔獣も少なくない	oddballs who worry for the world's fate.
+226	どうだお前は少しでも信じられるか？[ln]	Can you believe that even a little?[ln]
+227	まあ　そう答えるのも良かろう	Well, that's a fair enough answer.
+228	だがよく聞け人間よ	But listen well, human:
+229	我々魔獣も自分が生み出された理由を	Even among us beasts, there are those
+230	求める者が居るというコトを…[ln]	who seek the reason they were created...[ln]
+231	フム　だがワタシは我々魔獣を生んだ	Hmm. Still, I think someone other
+232	のは悪魔の王サタン以外に居ると	than the Demon King Satan created us.
+233	考えているんだ　今も大きな力を感じて	I can feel a huge power even now...
+234	…ハハ　ワタシの直感だ笑ってくれ！[ln]	...Haha, just a hunch. Laugh away![ln]
+235	先程は馬鹿などと言って悪かった	Sorry for calling you a fool earlier.
+236	しかし今日からお前とは竹馬の友だ	Starting today, we're old pals!
+237	さあワタシたちの時代へ飛び立とう	Come, let's fly into our new era!
+238	レッツビギン！[ln]	Let's begin![ln]
+239	魔獣の言葉を信じられるはずもないか…	Guess you can't trust a beast's words...
+240	だがありがとう　お前のお陰で	Still, thank you. Thanks to you,
+241	胸の支えが軽くなったよ	a weight feels lifted off my chest.
+242	敵対してる我々魔獣の話を	You nod so easily at the words
+243	やけに気楽に頷いてくれるじゃないか	of your enemy, a beast...
+244	フン　結果的にお前は聖者なのか	Hmph. In the end, are you a saint
+245	はたまた愚者なのか…[ln]	or a fool...?[ln]
+246	お前からも不可思議な波動を感じるぞ	I sense a strange aura from you too.
+247	ワタシの直感が確かなものならば	If my intuition is right, a grand
+248	この先お前には大きな運命が待ち受けて	destiny awaits you ahead...
+249	いる　そう…世界を変える程のな[ln]	Yes... big enough to change the world.[ln]
+250	ぐっ！　笑うんじゃなぁぁぁぁい	Grr! Don't laugh at meeeee!
+251	フッ…まさか人間のお前がワタシの	Heh... Who'd have thought a human
+252	悩みを吹き飛ばせる程の存在とはな[ln]	could blow away all my worries?[ln]
+253	気安く寄るでない！　汚らわしい！	Don't come so close! Filthy thing!
+254	全く！ディナーを楽しんでいる時に	Honestly! Imagine how I feel
+255	餌から話しかけられたワタシの気分	when my dinner starts talking to me
+256	貴様も想像してみろシンキンッ！[ln]	while I'm eating! Think about it![ln]
+257	愚考！口答えという選択肢を選ぶとは	Fool! Choosing to talk back to me!
+258	YESYES　ではこうしようか	Yes, yes, then how about this:
+259	お前が激痛の余韻を楽しめるよう	So you can savor the lingering agony,
+260	足から頭へイートしてやろうじゃないか[ln]	I'll eat you from the feet up![ln]
+261	上辺だけの同意はやめろ餌め	Save the fake agreement, prey!
+262	見え透いてるぞユアマインッ！	I can see right through your mind!
+263	ワタシの機嫌をとっても無駄だ	Flattering me won't do any good.
+264	当ててやろう…命乞いするんだろ人間[ln]	Let me guess... begging for mercy?[ln]
+265	詳細を話した方が解りやすいかな？	Would it help if I gave the details?
+266	つまり人間の踊り食いこそが	Eating a human alive is the finest
+267	魔獣が最も好む美食なのだよ…で	delicacy known to us beasts... Anyway,
+268	結局お前を食うが詳しく聞きたいか？[ln]	I'm eating you. Want the details?[ln]
+269	よしよしもう何も語るな人間	Shh, shh, say no more, human.
+270	それではまずお前のその若い肢体を	First, let me play with that young
+271	ワタシが満足するまで遊ばせておくれ	body of yours until I'm satisfied.
+272	その後残らず食ってやるよ　ケケケ[ln]	Then I'll devour every last bit. Ke-ke![ln]
+273	NONONO！　無駄なんだよ人間	No, no, no! It's pointless, human.
+274	その愚かなブレインで考えてもみたまえ	Think about it with that dim brain:
+275	お前はお前の食料となる家畜の	Have you ever listened when your
+276	命乞いを聞き入れたことがあるか？[ln]	livestock begged for its life?[ln]
+277	良いだろう　ワタシの一番の好物は子供	Very well. My favorite dish is kids.
+278	でねェ　子供の悲痛な絶叫を聞くと	Hearing their desperate screams brings
+279	人間では味わえない幸福を感じるのだ	a bliss no human could ever taste.
+280	どうだ　羨ましいだろニューマン[ln]	Well? Jealous, human?[ln]
+281	ゲームオーバーだヒューマンッ！	Game over, human!
+282	またもワタシの機嫌を損ねたその返答を	You'll regret that reply that spoiled
+283	後悔するんだな…これから貴様には	my mood yet again... Now I'm going
+284	食われる恐怖を教育してやるッ！[ln]	to teach you the terror of being eaten![ln]
+285	スゥィーーーーーートッッッ！	Sweeeeeeet!
+286	甘いな人間！　甘い甘い甘すぎる！	How naive, human! Way too naive!
+287	ベリィィースウィーーーートだっ！	Verrrryyy sweeeet!
+288	返答したおまえ自身もそう思うだろ？[ln]	You know it yourself, don't you?[ln]
+289	当然だな　人間様が家畜の言い分を	Of course. No mighty human would
+290	聞く余地など持つわけが無い	bother listening to livestock plead.
+291	ま　同じ人間から食べないでくれと	Well, unless a fellow human was crying
+292	泣いて哀願されたら話は別だろうが…[ln]	and begging not to be eaten...[ln]
+293	ハッハハ　無理に頷かなくてもいい	Ha-haha, no need to force a nod.
+294	ユーがワタシをどう思っているか	I know loud and clear what you
+295	今よーくわかったよヒューマン	think of me now, human.
+296	では早速！！[ln]	Now then, let's begin![ln]
+297	いいぞそれだその表情だ！	Yes! That's it! That's the face!
+298	食欲をかきたてられる！	It really whets my appetite!
+299	ふふ…決めたぞスペシャルにゆっくり	Heh... I've decided. I'll take my
+300	時間をかけて食ってやる…！フハハハ[ln]	sweet time eating you...! Mwahahaha![ln]
+301	何度ワタシの機嫌を損ねたら気が	How many times will you ruin my mood,
+302	済むんだ餌の分際でっ！	you mere scrap of prey?!
+303	呆れた…だが貴様がどんな人間か	I'm stunned... Still, now I know
+304	よぉォくわかったぞ…！[ln]	all too well what kind of human you are![ln]
+305	貴様過去に人間を食ったのか！？	You've eaten a human before?!!
+306	ムム…魔獣の間ですら同族食いだけは	Mgh... Even among us beasts, nobody
+307	誰も手を出さないというのにお前は…	stoops to eating their own kind...
+308	末恐ろしき奴…もう放っておけぬ…！[ln]	You monster... I can't let you go![ln]
+309	アンビシャスッ！！	Ambitious!!
+310	今の返答で己のピュアハートを	Trying to show off your pure heart
+311	アピールしたつもりか？　残念だが…	with that reply? Too bad...
+312	そんな程度で揺らがんぞマイハート！[ln]	My heart won't sway that easily![ln]
+313	なんだね人間	What is it, human?
+314	ワタシの大事なビューティータイムを	Stealing my precious beauty time...
+315	奪うとは愚かな…	How foolish of you.
+316	…まあいい でワタシに何か用か[ln]	...Fine. What do you want?[ln]
+317	フフフッ	Heh-heh-heh.
+318	無理はするな人間	Don't strain yourself, human.
+319	ワタシが美しすぎるが故の過ち	It's merely a mistake caused by
+320	なのだからな　ハハハ[ln]	my being far too gorgeous. Hahaha![ln]
+321	フッ そうか	Heh, I see.
+322	聞かずとも貴様が何を言いたいか	I already know what you'll say without
+323	お見通しだがあえて聞いてやろう フフ	asking, but I'll humor you. Heh.
+324	ワタシのこの美貌が気になるのだな？[ln]	You're drawn to my beauty, aren't you?[ln]
+325	クレイジィィィィ！！！	Crazzyyyy!!!
+326	さっきから聞いていれば人間風情めが！	Such nerve from a lowly human!
+327	人間は美貌維持には必要な食材だ	Humans are vital food for my beauty.
+328	骨皮残らず食してやる 覚悟しろ！！[ln]	I'll eat you bones and all! Ready yourself![ln]
+329	嫉妬と平静を装ったフェイスだな	A face masking envy behind calm, eh?
+330	生憎ワタシは他の魔獣とは違う	Unlike other beasts, unfortunately,
+331	マイハートまでも美しいのだからな	even my very heart is beautiful.
+332	…ユアハートは美しいか？ フフフ…[ln]	...Is your heart beautiful? Heh-heh...[ln]
+333	フハハハッ	Mwahahaha!
+334	ビュュティホ！ビュュティホォー！！	Beauty-fo! Beauty-fooooo!!
+335	クックック…	Kukuku...
+336	美しい…オマエのその怯えた表情	Beautiful... that terrified face of yours.
+337	マァァベラスッ！！	Maaaarvelous!!
+338	さあ もっと命乞いをするのだ[ln]	Come now, beg for your life more![ln]
+339	一つ忠告しといてやろう愚かな人間よ	One piece of advice, foolish human:
+340	ワタシは魔獣だ その気になれば一裂で	I am a beast. In one swipe I could
+341	オマエの醜い心臓を取り出しバラバラに	rip out your ugly heart and shred it.
+342	出来るんだぞ？ 素直になれ人間よ[ln]	Just be honest with me, human.[ln]
+343	フハハハハハハハッ	Mwahahahahaha!
+344	ファンタスティッッッック！！！	Fantastiiiiiiic!!!
+345	よく解ってるじゃないか人間	You understand well, human!
+346	オマエもこの美貌がほしいか？[ln]	Do you want this beauty too?[ln]
+347	なんだと！？魔獣の中で一番美しい	What?! Someone among humans is
+348	ワタシよりも美しい存在が人間の中に	more beautiful than me, the most
+349	居るというのか！！？[ln]	beautiful of all beasts?!![ln]
+350	いいぞいいぞ人間	Good, good, human.
+351	益々 食欲が湧いてきたぞ	My appetite is rising more and more.
+352	…だが ここまで気持ち良く怯えられると	...Yet seeing you cower so nicely,
+353	華麗に食べるだけでは惜しい気もするな[ln]	just eating you gracefully seems a waste.[ln]
+354	何故そこまで強気で居られるのだ！？	How can you stay so defiant?!
+355	人間とはまこと不思議な存在だ	Humans truly are bizarre creatures.
+356	いいだろう…気分が変わった	Fine... I've changed my mind.
+357	初めて美しさ以外に興味が湧いてきたよ[ln]	For once, something besides beauty interests me.[ln]
+358	…なんと潔い人間なのだ	...What a forthright human.
+359	仕方がない 人間をも虜にするこの美貌	Very well. I'll share with you alone
+360	の秘密 オマエにだけ教えてやろう[ln]	the secret of this entrancing beauty.[ln]
+361	デンジャラスッ！！	Dangerous!!
+362	貴様まともにワタシと話す気無いな！！	You have no intention of talking straight!
+363	ワタシの心はガラスのように儚いのだ	My heart is as fragile as glass.
+364	今後は優しく接してくれたまえ[ln]	Be gentle with me from now on.[ln]
+365	許せぬ	Unforgivable!
+366	ワタシより美しい存在が居る事など！	Someone more beautiful than me?!
+367	…それは誰だ！何処に居る！	...Who is it? Where are they?!
+368	キィィィィィィィィィイィ[ln]	Kiiiiiiiiiiiiiii![ln]
+369	さあ サクッと終わらせるわよぉ	Alright, let's wrap this up quick!
+370	え！？ワタシに交渉してこいですって？	Huh?! You want me to negotiate?
+371	…その代わり何かあったら	...Fine, but if anything happens,
+372	ちゃんとフォローしてよね[ln]	make sure you back me up![ln]
+373	仕方がないわね	Oh, alright then.
+374	ワタシが行くのね？	So I'm the one going, huh?
+375	もし失敗しても悪く思わないでよ	Don't blame me if it fails, okay?
+376	だって魔獣と話した事ないんだもん[ln]	I've never talked to a beast before![ln]
+377	もう 頼りないわねえ	Geez, you're so unreliable.
+378	…魔獣と話してくればいいのよね？	...Just talk to that beast, right?
+379	あの魔獣ならワタシでもいけそうね	Even I could probably handle that one.
+380	ふふ なんだ 簡単そうじゃない[ln]	Heh, that looks easy enough![ln]
+381	別にワタシ一人でも大丈夫なんだけど	Not that I can't do it alone, but...
+382	アナタも付いて来てくれない？	won't you come along with me?
+383	だってほら 何かあってからじゃ	Because once something goes wrong,
+384	遅いじゃない？…だから一応ね一応[ln]	it's too late, right? ...Just in case![ln]
+385	自分が行くのかい？	You want me to go?
+386	わかった	Understood.
+387	…大丈夫！魔獣だって話せば	...It's fine! Even beasts should
+388	伝わるはずさ！はは…ははは[ln]	understand if we talk! Haha... hahaha.[ln]
+389	ちょうど良かった	Good timing.
+390	色々 父上と母上から話は聞いているが	I've heard much from Father and Mother,
+391	実は魔獣に聞きたい事があったんだ	and I actually wanted to ask a beast
+392	…さて 何から聞こうか…[ln]	a few things... Where to start?[ln]
+393	ん？自分が魔獣を恐れているだって？	Hm? You think I'm afraid of beasts?
+394	おいおい 甘く見ないでもらいたいなあ	Hey, hey, don't underestimate me!
+395	自分は王子だよ？怖くなんてないよ[ln]	I'm a prince, you know! I'm not scared![ln]
+396	うん わかった	Yeah, got it.
+397	…さてと 魔獣とはいえ話すからには	...Even if it's a beast, I should
+398	礼儀を弁えないとね	remember my manners when speaking.
+399	心の準備も出来たしじゃあ行ってくるよ[ln]	I'm ready, so I'm heading in.[ln]
+400	XXXXXXXXXXXXXXXXXXXXXX	XXXXXXXXXXXXXXXXXXXXXX
+401	気分じゃないがまあ行くか…	Not really in the mood, but fine...
+402	ただし！　奴さんの受け答えが	Just know, if I don't like the way
+403	気に食わなかったら	that bastard answers me,
+404	その場でたたっ斬らせてもらうぜ！[ln]	I'm cutting it down on the spot![ln]
+405	人間は魔獣を敵対視するばかりだが	Humans only treat beasts as enemies,
+406	和解という道も有りかもしれない	but maybe peace is possible too.
+407	試す価値は大いに有る…	It's well worth a try...
+408	よーし一丁オレが話してみるか！[ln]	Alright, let me have a chat![ln]
+409	任せな！　こんなこともあると思って	Leave it to me! I figured this might
+410	上等な酒を用意しておいた！	happen, so I brought fine liquor!
+411	なーに　魔獣が酒に酔わなかろうが	Even if beasts don't get drunk,
+412	オレの酒が飲めないたァ言わせねェさ！[ln]	I won't take no for a drink![ln]
+413	政宗はここに置いて行くぜ	I'll leave Masamune right here.
+414	この星に住む人間たち…	About the humans living on this world...
+415	いや全ての生き物の在り方について	No, about how all life should be—
+416	奴ら魔獣と話し合ってこよう[ln]	I'll go talk it over with those beasts.[ln]
+417	久々に化物との闘争を楽しみたいのだが	I'd enjoy fighting a monster again,
+418	今は交渉すべきという判断了解したよ	but I accept we should talk for now.
+419	…前いた世界で会得したとっておきの	...Guess the forbidden spell I mastered
+420	禁呪　使うのはまたの機会か…[ln]	in my old world will have to wait.[ln]
+421	今回はホスト役を引き受けよう	I'll play the host this time.
+422	だが相手が人であれ魔獣であれ	Whether it's human or beast, you win
+423	本当に落としたい相手はハートで口説く	over the one you want with the heart.
+424	そのことは忘れぬようにね[ln]	Try not to forget that.[ln]
+425	悪しき者よ　我が名に慄き平伏せよ！	O wicked one, tremble and kneel!
+426	我　大魔導師エイボン也！	I am Eibon, the Great Archmage!
+427	…いけないこれじゃ威圧的すぎるね	...Oops, that's a bit too intimidating.
+428	[*name0]	[*name0]
+429	[*name1]	[*name1]
+430	[*name2]	[*name2]
+431	？？？？	????
+432	女神	Goddess
+433	エルザ	Elsa
+434	ゼル	Zell
+435	ライヒ	Reich
+436	マナ	Mana
+437	アルフォンス	Alphonse
+438	金髪の青年	Blond Youth
+439	ローブ	Robed Figure
+440	魔獣	Beast
+441	魔獣ザンス	Beast Zans
+442	ニュクス	Nyx
+443	ベルゼブブ	Beelzebub
+444	滅び願しもの	One Wishing Ruin
+445	ツウォーク王	King Zwork
+446	サリンズ王	King Salins
+447	フォワルド王	King Forward
+448	王妃	Queen
+449	王女	Princess
+450	国王	King
+451	村人	Villager
+452	町人	Townsman
+453	村人たち	Villagers
+454	町人たち	Townsfolk
+455	男の子	Boy
+456	女の子	Girl
+457	子供	Child
+458	おばさん	Woman
+459	おじさん	Man
+460	老父	Old Man
+461	老婆	Old Woman
+462	老人	Elder
+463	猟師	Hunter
+464	母親	Mother
+465	父親	Father
+466	父母	Parents
+467	村長	Village Chief
+468	町長	Town Chief
+469	市長	Mayor
+470	村長の息子	Chief's Son
+471	親方	Master
+472	弟子	Apprentice
+473	船乗り	Sailor
+474	船乗りの嫁	Sailor's Wife
+475	神官	Priest
+476	店員	Shopkeeper
+477	医者	Doctor
+478	研究者	Researcher
+479	自警団	Watchman
+480	兵士	Soldier
+481	自警団たち	Watchmen
+482	兵士たち	Soldiers
+483	ドロボウ	Thief
+484	看護師	Nurse
+485	エルザの母	Elsa's Mother
+486	エルザの父	Elsa's Father
+487	船乗りＡ	Sailor A
+488	船乗りＢ	Sailor B
+489	船乗りＣ	Sailor C
+490	レオン	Leon
+491	ルナ	Luna
+492	高貴なおじさん	Nobleman
+493	旅人	Traveler
+494	自警団Ａ	Watchman A
+495	自警団Ｂ	Watchman B
+496	自警団Ｃ	Watchman C
+497	魔術師	Mage
+498	青年	Young Man
+499	船乗りたち	Sailors
+500	プロケル	Prokel

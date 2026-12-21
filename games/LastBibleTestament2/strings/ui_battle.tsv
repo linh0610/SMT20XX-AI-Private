@@ -1,0 +1,731 @@
+# Last Bible: New Testament II (LB2) menu, battle, negotiation, item-UI, shop strings: ID<TAB>JP<TAB>EN
+0	はじめから	New Game
+1	つづきから	Continue
+2	版権ーーーー	Copyright----
+3	アプリを終了します	Exit the application
+4	タイトルへ戻ります	Return to title screen
+5	魔法・技	Magic/Skills
+6	アイテム	Items
+7	地図	Map
+8	魔獣図鑑	Beastiary
+9	宿屋	Inn
+10	治療屋	Clinic
+11	武器屋	Weapon Shop
+12	防具屋	Armor Shop
+13	預かり所	Storage
+14	使う	Use
+15	捨てる	Discard
+16	整頓	Sort
+17	呼ぶ	Summon
+18	入れ替え	Swap
+19	除名	Dismiss
+20	並び替え	Order
+21	何をしますか？	What will you do?
+22	あなた	You
+23	仲間(男)	Ally (M)
+24	仲間(女)	Ally (F)
+25	の名前を入力してください	's name:
+26	エル	El
+27	レオン	Leon
+28	ルナ	Luna
+29	同じ名前はエントリーできません！	Duplicate names are not allowed!
+30	する旅のしおりを	Select a bookmark to 
+31	選んでください	choose.
+32	します	.
+33	が完了しました	 is complete.
+34	メッセージ速度	Msg Speed
+35	バトルメッセージ速度	Battle Msg Speed
+36	オートバトル	Auto Battle
+37	サウンドのボリュームを設定します	Set sound volume.
+38	小	Low
+39	中	Med
+40	大	High
+41	最大	Max
+42	通常メッセージの表示スピードを	Set display speed for
+43	バトルメッセージの表示スピードを	Set display speed for
+44	設定します	messages.
+45	スピード：	Speed: 
+46	ウェイトなし	No Wait
+47	全員が通常攻撃を行います	All use normal attacks.
+48	前回の行動を繰り返します	Repeat last action.
+49	アイテムやＭＰがなくなると攻撃	Attack if out of items/MP.
+50	アイテムやＭＰがなくなると防御	Guard if out of items/MP.
+51	を行います	(executes action).
+52	その戦闘中の前回の行動を繰り返します	Repeat last action in this battle.
+53	終了	End
+54	詳細	Details
+55	説明	Info
+56	店を出る	Leave
+57	能力値	Stats
+58	補正値	Bonus
+59	情報	Data
+60	ｵｰﾄ解除	Auto Off
+61	魔獣強化	Boost Beast
+62	魔獣売却	Sell Beast
+63	強化	Boost
+64	売却	Sell
+65	誰が魔法・技を	Who uses Magic/Skill?
+66	消費ＭＰ	MP Cost
+67	誰に	On whom?
+68	使いますか？	will you use it?
+69	魔法・技を覚えていません！	No Magic/Skills learned!
+70	どこに行きますか？	Where to?
+71	ワープできる場所が見つかりません！	No warp destinations found!
+72	を唱えた！	 cast!
+73	回復した！	 recovered!
+74	完全に	Fully 
+75	誰を治しますか？	Heal whom?
+76	状態が	 status 
+77	立ち上がった！	 stood up!
+78	立ち上がらなかった…	 didn't stand up...
+79	誰も	No one 
+80	気絶していません！	is knocked out!
+81	気絶しています！	is knocked out!
+82	ここ	here
+83	戦闘	battle
+84	では使えません！	Can't use in !
+85	ＭＰが足りません！	Not enough MP!
+86	体が痺れて身動きがとれません！	Paralyzed and can't move!
+87	が上がった！	 rose!
+88	が下がった！	 fell!
+89	には効果がなかった！	 had no effect!
+90	しかし	But 
+91	何も起こらなかった！	nothing happened!
+92	合体させる仲魔を選んでください	Choose beasts to fuse.
+93	になります！	 will result!
+94	があらわれた！	 appeared!
+95	ワタシは	I am 
+96	今後ともヨロシク	Nice to meet you!
+97	合成することができません！	Cannot be fused!
+98	魔獣を作り出す為の力が足りません！	Not enough power to create it!
+99	ミューテーションがおこった！	A mutation occurred!
+100	すでに仲魔にいます！	Already a demon beast ally!
+101	合体させる仲魔がいません！	No demon beasts to fuse!
+102	魔獣の気配が	Demon presence 
+103	おさまった！	subsided!
+104	なくなった！	wore off!
+105	の効果が[n]残っています！	's effect[n]is still active!
+106	ここでは効果がなかった！	Had no effect here!
+107	の効果が[n]なくなりました！	's effect[n]has worn off!
+108	装備アイテムです！	This is equipment!
+109	を使った！	 used!
+110	アイテムがありません！	No items!
+111	ポイント増えました！	 points gained!
+112	これ以上増えません！	Can't increase any more!
+113	誰が装備しますか？	Who will equip it?
+114	を装備しました！	 equipped!
+115	をはずしました！	 unequipped!
+116	装備できません！	Cannot equip!
+117	が装備しています！	 has it equipped!
+118	が装備しているので	 has it equipped,
+119	になりました！	 became!
+120	攻撃力	Atk
+121	防御力	Def
+122	装備不可	N/A
+123	装備を外すことができません！	Cannot unequip!
+124	捨てることはできません！	Cannot discard!
+125	捨てますか？	Discard it?
+126	捨てました！	Discarded!
+127	アイテムを整頓しました！	Items sorted!
+128	[*name0]たちの気配が消えた！	[*name0]'s party vanished!
+129	[*name0]たちの姿が現れた！	[*name0]'s party appeared!
+130	時空転移装置に大空洞のガイアが[n]流れ込んでいく！	Gaia from the Great Cavern pours[n]into the Time-Space Transporter!
+131	が[n]まばゆい光に包まれる…！	 is[n]wrapped in blinding light...!
+132	の全ステータスが[n]初期状態に戻った！	's stats all[n]returned to their initial state!
+133	ステータスポイントを[%003]得た！	Gained [%003] stat points!
+134	のＬＶが１になった！[n]鍛え上げた能力が半分になった！	's LV became 1![n]Trained stats were cut in half!
+135	に[n]使うことはできません！	 cannot[n]be used!
+136	１度しか転生することができません！	Can only reincarnate once!
+137	を手に入れた！	Obtained !
+138	を手に入れたが	Found it, but
+139	これ以上持つことができない！	can't carry any more!
+140	からっぽだった…	It was empty...
+141	をあきらめますか？	Give it up?
+142	あきらめることはできない！	Can't give it up!
+143	パーティーに	In party: 
+144	参加しています！	already joined!
+145	動くことができません！	Cannot move!
+146	パーティーがいっぱいです！	Party is full!
+147	戻すことができません！	Cannot return!
+148	パーティーのなかに	Inside the party,
+149	仲魔はいません！	no demon beasts!
+150	誰を戻しますか？	Return whom?
+151	除名しますか？	Dismiss this beast?
+152	仲魔がいません！	No demon beasts!
+153	順番を決めてください	Choose the order.
+154	仲魔を選んでください	Choose a demon beast.
+155	入れ替えができません！	Cannot swap!
+156	は[n]静かに立ち去った	 silently[n]walked away.
+157	我等の討つべき敵は同じではないのか？	Don't we share the same foe?
+158	誰の	Whose 
+159	を見ますか？	 will you view?
+160	経験値	EXP
+161	次のレベルまで	Next LV
+162	<武器>	<Weapon>
+163	<防具>	<Armor>
+164	<飾り>	<Accessory>
+165	潜在能力	Potential
+166	強化ポイント	Boost Pts
+167	倒した数	Defeated
+168	[パラメータ]	[Parameters]
+169	[装備・性能]	[Gear/Perf]
+170	[魔法・技耐性]	[Skill Resist]
+171	[状態異常防御率]	[Ailment Def]
+172	[魔法・技]	[Magic/Skills]
+173	[能力値]	[Stats]
+174	[獲得アイテム]	[Drops]
+175	力	Str
+176	残り	Left
+177	ポイント	Pts
+178	これで	With this,
+179	を覚えた！	 learned!
+180	良好	Fine
+181	毒	Poison
+182	麻痺	Para
+183	混乱	Confuse
+184	催眠	Sleep
+185	魔封	Seal
+186	気絶	KO
+187	完成度	Complete
+188	属性	Elem
+189	特質	Trait
+190	異常	Ailment
+191	毒・混	Psn/Cnf
+192	能・麻	Sk/Par
+193	封	Seal
+194	眠	Sleep
+195	全て	All
+196	特技	Skill
+197	ヒット	Hits
+198	命中率	Acc
+199	耐性	Resist
+200	無効	Null
+201	なし	None
+202	効果	Effect
+203	その	That 
+204	する	Do
+205	オート	Auto
+206	話す	Talk
+207	味方	Allies
+208	守る	Guard
+209	交代	Switch
+210	が現れた！	 appeared!
+211	体現れた！	 appeared!
+212	魔獣	Demon Beast
+213	油断している	caught off guard!
+214	猛然と襲いかかってきた！	fiercely attacked!
+215	が突然話しかけてきた！	suddenly spoke up!
+216	誰が話しますか？	Who will talk?
+217	の攻撃！	's attack!
+218	渾身の一撃！	Critical hit!
+219	のダメージ！	 damage!
+220	のHPが	's HP 
+221	のMPが	's MP 
+222	回復！	recovered!
+223	全快した！	fully healed!
+224	はその場に倒れた！	collapsed!
+225	しかし攻撃は空を斬った！	But the attack missed!
+226	エト	Eto
+227	オメガ	Omega
+228	しかし何も起こらなかった！	But nothing happened!
+229	の異常が治った！	was cured!
+230	の攻撃力が	's Atk 
+231	の防御力が	's Def 
+232	上がった！	rose!
+233	は毒にかかった！	was poisoned!
+234	を眠らせた！	put to sleep!
+235	は混乱した！	is confused!
+236	の魔法・技を封じた！	's Magic/Skills sealed!
+237	には効かなかった！	had no effect!
+238	限界到達！	Limit reached!
+239	下がった！	fell!
+240	には効果が無かった！	had no effect!
+241	…だがＭＰが足りない！	...but not enough MP!
+242	登録完了！	Registered!
+243	登録失敗！	Registration failed!
+244	総員戦闘中！	All in battle!
+245	のＭＰを奪った！	stole MP!
+246	連続攻撃！	Combo attack!
+247	の体に毒が回る！	Poison courses through!
+248	全身が痺れ	Body is numb,
+249	うまく動けない！	can't move well!
+250	は錯乱している！	is confused!
+251	幸せそうな顔をして	Wearing a happy face,
+252	眠っている…	fast asleep...
+253	魔法・技は封じられていた！	Magic/Skills are sealed!
+254	の毒が消えた！	poison wore off!
+255	の痺れがとれた！	numbness faded!
+256	は眠りから覚めた！	woke up!
+257	は正気に戻った！	came to!
+258	は言葉を発した！	spoke words!
+259	は[n][SK0]を放った！	[n]unleashed [SK0]!
+260	の[n][SK0]!	's[n][SK0]!
+261	の[n]仲間をかばう漢立ち！	[n]stands tall guarding allies!
+262	の[n]全魔力が一点に収束していく！	's[n]entire magic gathers in one point!
+263	は[n]交神儀式を行った！	[n]performed the God-Communion Rite!
+264	が合体した！	fused together!
+265	は[n][SK0]をふいた！	[n]blew [SK0]!
+266	は[n]手を高くかざした！	[n]raised a hand high!
+267	は[n]助けを呼んだ！	[n]called for help!
+268	は[n][SK0]を張り巡らせた！	[n]deployed [SK0]!
+269	の[n]ガイアを込めた大振りな一撃！	's[n]Gaia-charged sweeping strike!
+270	は[n]霧を生み出しその中に紛れた！	[n]conjured mist and vanished inside!
+271	は[n]かぶりついた！	[n]bit down hard!
+272	は[n]首をはねた！	[n]severed the head!
+273	が[n]のしかかってきた！	[n]slammed down with full weight!
+274	は[n]神曲を奏でた！	[n]played a divine melody!
+275	の口内に[n]膨大なガイアが収束していく！	In its maw,[n]immense Gaia gathers!
+276	は[n][SK0]を振りぬいた！	[n]swung [SK0] through!
+277	は[n]マルカジリした！	[n]chomped right in!
+278	は[n]丸飲みにした！	[n]swallowed whole!
+279	は[n]臭ーいゲップをした！	[n]let out a foul belch!
+280	は[n]笛を吹いた！	[n]blew a flute!
+281	は[n]生まれる苦しみを説いた！	[n]preached the suffering of birth!
+282	は[n]老いる苦しみを説いた！	[n]preached the suffering of aging!
+283	は[n]病の苦しみを説いた！	[n]preached the suffering of illness!
+284	は[n]死ぬ苦しみを説いた！	[n]preached the suffering of death!
+285	は[n]別れの苦しみを説いた！	[n]preached the suffering of parting!
+286	は[n]憎しむ苦しみを説いた！	[n]preached the suffering of hatred!
+287	は[n]得られぬ苦しみを説いた！	[n]preached the suffering of longing!
+288	は[n]ままならぬ苦しみを説いた！	[n]preached the suffering of unrest!
+289	のマントから染み出した[n]破滅と狂気が襲い来る！	From its cloak,[n]ruin and madness surge forth!
+290	は[n]審判の鎌を振り払った！	[n]swung the Scythe of Judgment!
+291	は[n][SK0]を唱えた！	[n]cast [SK0]!
+292	の収束した魔力が[n]爆発を起こす！	Gathered magic[n]triggers a massive blast!
+293	は[n][SK0]を唱えた！[n]全員のＨＰと全状態異常が完全回復！	[n]cast [SK0]![n]All HP & ailments fully restored!
+294	味方の[SK0]が音を立て消滅した！	Ally's [SK0] shattered and vanished!
+295	敵の[SK0]が音を立て消滅した！	Enemy's [SK0] shattered and vanished!
+296	は[n]宝の存在を強くイメージした！	[n]strongly pictured treasure!
+297	「頑張れ皆！オラの元気わけてやる！」[n][#1]ヨグは元気一杯玉を放った！[#1]	"Hang in there! Take my energy!"[n][#1]Yog fired a Full-Energy Orb![#1]
+298	n][#1]ヨグは成長期を迎えた！[#1]*「だっしゃだっしゃだっしゃー！」[n][#1]ヨグは突然延髄切りを連発した！[#1]*「きぃぃいいいいいいんッ！」[n][#1]ヨグは光の	n][#1]Yog hit a growth spurt![#1]*"Dassha-dassha-dassha!"[n][#1]Yog unleashed rapid neck-chops![#1]*"Kiiiiiiiiiiin!"[n][#1]Yog became light
+299	の口内の全エナジーが[n]凄まじい咆哮と共に放たれる！	All energy in its maw bursts forth[n]with a terrifying roar!
+300	は疾風の速さを得た！	gained gale-like speed!
+301	の全能力が	's all stats 
+302	の知力が	's Int 
+303	の素早さが	's Spd 
+304	の運が	's Luc 
+305	の速さが常人に戻った！	's speed returned to normal!
+306	魔神龍の力に耐えかね	Unable to endure the Dragon God's power,
+307	の体が砕けた！	's body shattered!
+308	魔神龍と	The Dragon God and 
+309	のHPとMPが	's HP & MP 
+310	戦いに勝たないと登録されない！	Must win to register!
+311	は火をふいた！	breathed fire!
+312	は業火を放った！	unleashed hellfire!
+313	は冷気をふいた！	breathed frost!
+314	は吹雪を放った！	unleashed a blizzard!
+315	の催眠攻撃！	's hypnosis attack!
+316	の混乱攻撃！	's confusion attack!
+317	の細菌ブレス！	's germ breath!
+318	の麻酔ブレス！	's anesthetic breath!
+319	は手を高くかざした！	raised a hand high!
+320	は助けを呼んだ！	called for help!
+321	のエンジェルダスト！	's Angel Dust!
+322	マスターブレイドを振りぬいた！	swung Master Blade!
+323	はメギドの火を放った！	cast Megido Fire!
+324	天から業火が降り注ぐ！	Hellfire rains from the heavens!
+325	インドラの矢を放った！	fired Indra's Arrow!
+326	フォースの剣を振り払った！	swung the Force Blade!
+327	の光あれ！	's Let There Be Light!
+328	は神曲を奏でた！	played a divine melody!
+329	はマルカジリした！	chomped right in!
+330	は丸飲みにした！	swallowed whole!
+331	は臭ーいゲップをした！	let out a foul belch!
+332	は全身が麻痺した！	is completely paralyzed!
+333	自らがここに来た理由を	Thought deeply on
+334	強く強く念じた！	why they came here!
+335	その魔獣はすでに登録済です！	Already registered!
+336	元に戻った	returned to normal.
+337	の防御力はもう裸同然だ！	's Def is practically bare!
+338	敵を殲滅した！	Enemies wiped out!
+339	たちは	's party 
+340	の経験値	 EXP
+341	はＬＶが	 LV 
+342	最大ＨＰが	Max HP 
+343	最大ＭＰが	Max MP 
+344	ポイントアップ！	 pts up!
+345	全滅…	Wiped out...
+346	逃げ出した	fled!
+347	を手に入れた	Obtained!
+348	逃げのびた！	Got away!
+349	追いつかれてしまった！	Couldn't escape!
+350	ヤハウェがかつての姿を取り戻す…！	Yahweh regains its former shape...!
+351	のＨＰＭＰが全快した！	's HP & MP fully restored!
+352	の一念が	's resolve 
+353	仲間たちの魂を呼び覚ます！	awakens allies' souls!
+354	は誰を攻撃しますか？	 will attack whom?
+355	何を使用しますか？	Use what?
+356	誰に使いますか？	Use on whom?
+357	は何を使いますか？	 will use what?
+358	ガードを固めている！	is guarding tightly!
+359	は戦線を離脱した！	left the battle!
+360	どれと話しますか？	Talk to which?
+361	に話しかけた！	 spoke to it!
+362	交渉中	Negotiating
+363	交渉に成功した！	Negotiation succeeded!
+364	交渉は失敗した！	Negotiation failed!
+365	は仲魔になった！	 became an ally!
+366	たちは去っていった	 left.
+367	聞く耳をもたなかった！	wouldn't listen!
+368	有無を言わさず襲いかかってきた！	attacked without a word!
+369	会話中…………	Talking............
+370	ワタシか…いいだろう	Me? ...Fine.
+371	ワタシの同胞を今後ともヨロシク	Take care of my kin.
+372	は去っていった	 departed.
+373	ガイア弱き者め！\n	Weakling of Gaia!\n
+374	人間など我々魔獣の餌に過ぎぬ	Humans are mere prey to demon beasts.
+375	生きたままワタシに食われるがいい！\n	Be eaten alive by me!\n
+376	まだあどけなさを残したその顔つきと	That youthful face and
+377	背にした赤きマントッ…！	that red cape on your back...!
+378	人間とは貴様のことだな！？\n	So YOU're a human, eh!?\n
+379	脆弱なヒューマン風情が…	A fragile little human...
+380	ならばこちらからお聞きしようか	Then let me ask you this:
+381	ワタシもこれから殺して頂けるのかな？\n	Are you gonna kill me next?\n
+382	お前の秘めた強大なガイア…！	That vast Gaia hidden in you...!
+383	とり殺すハラなのだろう！？\n	You mean to do me in, don't you!?\n
+384	こいつは面白い人間だ…	Now this is an interesting human...
+385	存分にエンジョイしてきたと見える…\n	Looks like you've been enjoying it...\n
+386	オーケーオーケーユーアヒューマンッ	Okay, okay, you're a human!
+387	ハラを見せぬ卑劣ぶりそれも一つの	Hiding your true motives is just
+388	人間らしさということ…	another trait of humanity...
+389	何も恥ずべきことなぞナッシングだ\n	Nothing to be ashamed of!\n
+390	さも当然といった顔で頷くとは	Nodding like it's only natural—
+391	なんと底知れぬ男よ…！	what a fathomless man...!
+392	さては貴様自分の力に	I see, you hold absolute
+393	絶対の自信を持っているなッ！？\n	confidence in your strength!?\n
+394	全て本心ではなかったのか？\n	Was none of that your true mind?\n
+395	ガイア強き者こそジャスティス！	In Gaia, the strong are justice!
+396	力ある種族には世界のあらゆる生命を	The mighty hold the right to devour,
+397	食らい支配しそして弄ぶ権利がある！	rule, and toy with all life!
+398	そう考えているのかね？\n	Is that what you believe?\n
+399	威風堂々たるそのフェイス	That imposing, dignified face...
+400	最早只の人間などとは思えぬ…！	You can't be a mere human anymore...!
+401	『福音の子』…貴様に違いあるまい！\n	"Child of the Gospel"... that's you!\n
+402	謙虚でもあるのだな…正直に言おう	Humble too... I'll be honest.
+403	ワタシは今お前に激しい興味を抱いた	You've caught my fierce interest.
+404	その顔をよく見せておくれカムヒヤッ！\n	Let me get a good look, come here!\n
+405	話術で我々魔獣を弄しようとはね…	Trying to toy with beasts using talk...
+406	気に入ったぞヒューマン！	I like you, human!
+407	ではそろそろ行こうじゃないか…！\n	Then let's get going, shall we...!\n
+408	…ああ今全てを理解したよ…	...Ah, now I understand it all...
+409	お前はワタシのことを仲魔にしたい	You want to recruit me.
+410	最初からそう言いたかったのだな…！\n	That's what you meant all along...!\n
+411	ハッキリしないかこの痴れ者がッ！	Spit it out, you fool!
+412	ワタシを生かすべきか殺すべきか…	Whether to spare me or kill me...
+413	迷っているならば答えを出してやろう！\n	If you're torn, I'll decide for you!\n
+414	…不思議な人間に出会ったものだ	...What a curious human I've met.
+415	魔獣からすれば人間などとるに足らぬ	To beasts, humans are supposedly
+416	下等生物に過ぎぬはずが	nothing but lowly creatures, yet
+417	お前を見ていると魅入られそうになる…\n	looking at you almost enchants me...\n
+418	オイオイつれないじゃないか	Hey now, don't be so cold.
+419	ウブなおぼこじゃあるまいに…！	You're no shy innocent maiden...!
+420	ではワタシからお傍へ寄らせて頂くよ	Then let me draw closer myself.
+421	フッフフフフフフ…\n	Heh heh heh heh heh...\n
+422	おおヒューマン突然だが聞いてくれ！	Hey, human, sudden question!
+423	魔獣という存在についてこのところ	Lately, I can't help but wonder
+424	ワタシは不思議でならないのだ…	about our very existence as beasts...
+425	お前もそう思ったことはないか？\n	Have you ever thought that too?\n
+426	我々魔獣はある日突然この星の地上に	One day, we beasts suddenly appeared
+427	音も無く現れた…これは立派な怪奇だ！	upon this world in silence... bizarre!
+428	そんなおかしなことがあっていいはずが	How could something so absurd
+429	ないお前もわかるだろうミートゥ？\n	even happen? You get it too, right?\n
+430	だがよくよく考えれば	Though come to think of it,
+431	突然未知の生物が地上に現れたら	if unknown creatures suddenly appear,
+432	不思議に思わぬはずもないか…\n	of course it'd seem strange...\n
+433	…話にならぬパープリンだな貴様…	...You're a hopeless airhead...
+434	パープリンのフリをしているなッ！？\n	Or just acting like one, huh!?\n
+435	我々魔獣の中には極まれにだが	Among demon beasts, rarely there are
+436	世界の行く末を憂う変異種がいる…	mutants who worry for the world's fate...
+437	どうだ興味深かろう？\n	Intrigued, aren't you?\n
+438	お前はカインという狂った人間の王が	You believe the theory that a mad
+439	我々魔獣を生み出したという説を	human king named Cain created
+440	信じているということか？\n	us demon beasts, don't you?\n
+441	聞け…確かに我々魔獣は自分たちを	Listen... sure, we beasts see
+442	あらゆる生物の頂点と考えてはいる	ourselves atop all living things.
+443	だが我々も本当は自分たち魔獣について	Yet in truth, even we don't fully
+444	よくわかってはいないのだ…わかるか？\n	understand what we are... get it?\n
+445	お前たちが噂する「福音の子」…	This "Child of the Gospel" rumor...
+446	それは変異種の中から現れる	Many beasts believe that one
+447	そう考えている魔獣も多い…	will emerge from among the mutants...
+448	この説お前は少しでも信じられるか？\n	Do you buy that theory at all?\n
+449	彼女は我等の中でも特異な存在…	She's unique even among our kind...
+450	彼女なら魔獣誕生の謎を	She might know something about
+451	何か知っているやもしれぬ…\n	the mystery of our birth...\n
+452	カイン以外の何者かだと踏んでいてね	I bet it's someone other than Cain.
+453	感じるんだとてつもなく大きな何かを…	I feel something enormously vast...
+454	馬鹿などと言って悪	Sorry I called you an idiot.
+455	今日からお前とは竹馬の友だ	From today, we're bosom pals!
+456	さあワタシたちの時代へ漕ぎ出そう	Come, let's sail into our era.
+457	レッツビギンだ…！\n	Let's begin...!\n
+458	魔獣の言葉を信じられるはずもないか…	Guess you can't trust a beast's word...
+459	胸の支えが軽くなったよ	Well, that got it off my chest.
+460	さて食事と運動がしたくなってきたぞ…\n	Now I'm hungry for a meal and workout!\n
+461	…人間の敵である魔獣の話に	...To a demon beast, humanity's foe,
+462	やけに気楽に頷いてくれるじゃないか	you nod along awful casually.
+463	さぁてお前は聖者か愚者か…！\n	Are you a saint or a fool...?!\n
+464	お前からも不可思議な波動を感じる…	I sense a strange aura from you too...
+465	ワタシの直感が正しければ	If my intuition is right,
+466	お前には大きな運命が待ち受けている	a grand destiny awaits you—
+467	そう世界すら変えてしまうような…！\n	one that could reshape the world!\n
+468	笑うなあアァアァッッ！	Don't laugh at meeeee!
+469	…いやまさかお前はこのワタシの悩みを	...Wait, could you really be someone
+470	笑い飛ばせるほどの存在なのか…？	able to laugh away my worries...?
+471	フム…ちょっと顔をよく見せてくれ…\n	Hmm... let me see your face close...\n
+472	気安く寄るなッ下等生物ッ！	Don't get chummy, lowly creature!
+473	楽しいディナーの最中に食料から	Imagine how I feel when my food
+474	話しかけられたワタシの気分	starts chatting with me mid-dinner!
+475	貴様も想像してみろシンキンッ！\n	Just think about it yourself!\n
+476	オーケーオーケーではこうしよう	Okay, okay, let's do this.
+477	お前はできるだけ苦しみの長引くよう	To make your suffering last longest,
+478	足から頭へと食してやろうじゃないか\n	I'll eat you from the feet up!\n
+479	心にも無い同意はやめろ	Drop the hollow agreement!
+480	見え透いてるぞユアマインッ！	I can see right through your mind!
+481	そうしてワタシのご機嫌をとって	You're just trying to butter me up
+482	命乞いをするハラだろう！？\n	and beg for your life, aren't you!?\n
+483	おっと説明が必要だったかな？	Oops, did I need to explain?
+484	人間の踊り食いこそが	Eating humans alive and kicking
+485	魔獣が最も好む美食なのだよ	is the finest delicacy to beasts.
+486	さらに詳しく聞きたいか？\n	Care to hear more details?\n
+487	よしお前のベストな食し方を決めようか	Good, let's pick the best way to eat you.
+488	だからまずお前のその艶かしい肢体	First, that supple body of yours—
+489	ワタシの好きにレロレロレロンと	I'll lick it all over as I please,
+490	\nダメだね許しはしな	\nNope, no mercy here.
+491	考えてもみたまえ	Just think about it.
+492	お前はお前の食料となる家畜の	Have you ever spared livestock
+493	命乞いを聞き入れたことがあるか？\n	when it begged for its life?\n
+494	ワタシの一番の好物は子供でねェ	My absolute favorite is children.
+495	丸呑みされた子供の悲痛な絶叫には	Hearing a swallowed kid's shrill screams
+496	魔獣に生まれた幸福を感じずいられない	makes me so glad to be born a beast!
+497	ユーダァイッ死んだぞヒューマンッ！	You die! You're dead, human!
+498	ワタシの機嫌を損ねた自分の返答を	You'll regret the answer that
+499	後悔するんだな…これから貴様に	spoiled my mood... Now I'll
+500	食われる恐怖を教育してやるッ！\n	teach you the terror of being eaten!\n
+501	スゥィーーーーーートッッッ！	Sweeeeeeeeet!
+502	やはり甘いなァ人間は…！	Humans really are so naive...!
+503	甘い甘い甘すぎる貴様もそう思うのか？\n	Way too naive! Don't you agree?\n
+504	聞く必要などあるはずもない	No need to even ask.
+505	泣いて哀願されたら話は別だろうが…\n	If you cried and begged, maybe...\n
+506	お前がワタシをどう思っているか	Now I see clearly what you
+507	よくわかったよヒューマン…ではッ\n	think of me, human... So!\n
+508	いいぞその表情食欲をそそられるッ	Yes, that face whets my appetite!
+509	是が非でもアイニージュウだッ！	I need you, no matter what!
+510	決めたぞお前は特別ゆっくりと	Decided! I'll eat you nice and
+511	時間をかけて食ってやる…！\n	slowly, savoring every moment...!\n
+512	餌の分際で口答えがすぎるな貴様は	Bold mouth for mere prey!
+513	だがそれだけに貴様がどんな人間か	Still, because of that, I know
+514	ワタシにはよぉォくわかったぞ…！\n	exactly what kind of human you are!\n
+515	貴様人間を食ったことがあるのか！？	Have you ever eaten a human!?
+516	魔獣の間ですら同族食いだけは	Even among demon beasts, eating
+517	激しく忌避されているというのに…！	one's own kind is strictly taboo...!
+518	末恐ろしき奴…もう放っておけぬ…！\n	Terrifying... I can't let you go...!\n
+519	今の返答で己の慈悲深さを	Trying to show off how merciful
+520	アピールしたつもりか？	you are with that answer?
+521	それしきで揺らぎはせんぞマイハートッ\n	That won't sway my heart one bit!\n
+522	にっこり笑って財布を差し出す必要が…\n	Just smile and hand over your wallet...\n
+523	話せばわかる…って言うからね	They say talk solves everything...
+524	魔獣だってよーく話せば…きっと…	Even beasts might listen... surely...
+525	…いや…多分…いや…もしかしたら…	...No... maybe... or perhaps...
+526	戦いの果てに何が残るってんだろう…	What's even left after fighting...?
+527	とそんな具合の反戦路線でいってみるよ	I'll try that anti-war pitch.
+528	平身低頭誠心誠意で話せば	If I bow low and speak sincerely,
+529	見逃してもらえる公算も高いからね\n	odds are good they'll let us go.\n
+530	頭を下げて金を出すのは	Bowing and paying up can wait
+531	それからでも遅くない	until after we try talking—
+532	ある偉い人も言ってたからね！\n	some wise person said that!\n
+533	今はちょっとアレで気分が…	I'm kinda not in the mood right now...
+534	二目と見れない顔にしちゃうかも	I might turn their face unrecognizable,
+535	しれませんけどいいですよね？\n	hope that's okay with you?\n
+536	ちょこっと思ったんですけどこれって	Wait, isn't this basically
+537	いわゆる逆ナンってヤツじゃ…でも	reverse-picking-up a beast...?
+538	そもそも魔獣にオスメスは…？	Wait, do beasts even have genders...?
+539	うーん…お色気誘惑	Hmm... feminine charm...
+540	魔獣にも効き目あるのかな…	Does it even work on beasts...?
+541	でも昔人間相手には効果絶大だったし	Worked wonders on humans before, so
+542	試してみる価値はありますよね！\n	it's definitely worth a shot!\n
+543	任せてください！	Leave it to me!
+544	望みとあらば人でも魔獣でも	Human or demon beast, if you wish,
+545	あらゆる手を使ってオトしちゃいます！	I'll charm them by any means!
+546	気分じゃないがまあ	Not really in the mood, though
+547	気に食わなかったら	if I don't like 'em,
+548	その場でたたっ斬らせてもらうぜ！\n	I'll cut 'em down on the spot!\n
+549	人間は魔獣を敵対視するばかりだが	Humans only treat beasts as foes,
+550	和解という道も有りかもしれない	but peace could be an option too.
+551	試す価値は大いに有る…	It's well worth trying...
+552	よーし一丁オレが話してみるか！\n	All right, let me go talk!\n
+553	上等な酒を用意しておいた！	I brought some fine liquor!
+554	オレの酒が飲めないたァ言わせねェさ！\n	I won't take no for an answer!\n
+555	政宗はここに置いて行くぜ	I'll leave Masamune right here.
+556	この星に住む人間たち…	About the humans on this world...
+557	いや全ての生き物の在り方について	no, how all living things should be.
+558	奴ら魔獣と話し合ってこよう\n	I'll go talk it over with them.\n
+559	久々に化物との闘争を楽しみたいのだが	I'd love a good fight with a monster,
+560	今は交渉すべきという判断了解したよ	but understood—negotiation first.
+561	…前いた世界で会得したとっておきの	...A trump card from my old world:
+562	今回はホスト役を引き受けよう	I'll play the host this time.
+563	だが相手が人であれ魔獣であれ	Whether human or demon beast,
+564	本当に落としたい相手はハートで口説く	win their heart if you want them.
+565	そのことは忘れぬようにね\n	Don't forget that.\n
+566	…いけないこれじゃ威圧的すぎるね	...Oops, too intimidating.
+567	つい大昔のノリが出てしまって…\n	My old habits slipped out...\n
+568	生命の研究は私のライフワーク	Studying life is my life's work.
+569	サンプルは多いほどいいからね	The more samples, the better.
+570	…全ては新たな生命の創造のために…\n	...All to create new life...\n
+571	一人での交渉が危険じゃないかって？	Isn't negotiating alone dangerous?
+572	襲いかかられたとしても	Even if they attack me,
+573	簡単にやられたりはしない！\n	I won't go down easily!\n
+574	相手を緊張させてしまわないよう	So I don't make them nervous,
+575	まずは深呼吸してリラックスして…	deep breath and relax first...
+576	…よしそれじゃ行って来るよ！\n	...Okay, here I go!\n
+577	わかった任せてくれ	Got it, leave it to me.
+578	…君たちの力を貸して欲しい	...We need your strength.
+579	誠意をもって素直にそう伝えれば	If I say it plainly with sincerity,
+580	きっとわかってくれる気がするんだ\n	I feel like they'll understand.\n
+581	武器はここに置いていくよ	I'll leave my weapon here.
+582	自分はこの世界に何故生まれ	Why were we born into this world,
+583	何のため生きようと考えているのか…	and what do we live for...?
+584	彼ら魔獣にも聞いてみたいんだ\n	I want to ask them too.\n
+585	伀	伀
+586	匀	匀
+587	圀	圀
+588	嬀	嬀
+589	帀	帀
+590	戀	戀
+591	攀	攀
+592	椀	椀
+593	氀	氀
+594	瀀	瀀
+595	琀	琀
+596	砀	砀
+597	簀	簀
+598	耀	耀
+599	萀	萀
+600	蠀	蠀
+601	谀	谀
+602	退	退
+603	鐀	鐀
+604	頀	頀
+605	鰀	鰀
+606	俰	俰
+607	埀	埀
+608	フィールド	Field
+609	月面	Moon Surface
+610	アルフの町	Alf Town
+611	ヴィエタ城下町	Vieta Castle Town
+612	カーマの町	Karma Town
+613	アルケイディア	Arcadia
+614	ステグマ村	Stegma Village
+615	ディンの村	Din Village
+616	ハルムーンの町	Halmmoon Town
+617	ニキータの村	Nikita Village
+618	狂王の町	Mad King's Town
+619	コヨータの村	Koyota Village
+620	ラムザの町	Ramza Town
+621	レパイの村	Repai Village
+622	セロメガの町	Seromega Town
+623	魔導師の隠れ家	Sorcerer's Hideout
+624	自宅	Home
+625	オリーブ山	Mt. Olive
+626	連絡路	Tunnel
+627	湧き水の洞窟	Spring Cave
+628	ヴィエタ城	Vieta Castle
+629	ヴィエタ鉱山	Vieta Mine
+630	聖王軍本部	Holy Army HQ
+631	聖都への地下道	Arcadia Underpass
+632	大空洞	Great Cavern
+633	エプシン山	Mt. Epsin
+634	生贄の塔	Sacrifice Tower
+635	ディン城	Din Castle
+636	ディン城への裏道	Din Back Path
+637	キャスパル山	Mt. Caspal
+638	魔の山	Demon Mountain
+639	メルキオ山	Mt. Melchio
+640	ポッペンベルク洞	Poppenberg Cave
+641	連絡路２	Tunnel 2
+642	クロフィールド夫妻の洞穴	Crowfields' Cave
+643	聖者の神殿	Saint's Temple
+644	狂王軍本部	Mad Army HQ
+645	カイン城	Cain Castle
+646	狂王軍用特別祭壇	Mad Army Altar
+647	ミューの洞窟	Myu's Cave
+648	ドキマイリの洞窟	Dokimairi Cave
+649	レパイの塔	Tower of Repai
+650	パルティール山	Mt. Partir
+651	パンデモニウム	Pandemonium
+652	セラフィックグランデ	Seraphic Grande
+653	地獄道	Hell's Road
+654	地獄	Hell
+655	ン・カイ	N'kai
+656	最極の虚空	Ultimate Void
+657	ワムル祭壇	Wamul Altar
+658	亜空間	Subspace
+659	方舟	Ark
+660	心の中	Inside the Heart
+661	偏在する処	Omnipresent Place
+662	孤島	Solitary Isle
+663	ヴィエタ大陸	Vieta Continent
+664	ディン大陸	Din Continent
+665	カイン大陸	Cain Continent
+666	セロメガ東の小島	E. Seromega Isle
+667	セロメガ南の小島	S. Seromega Isle
+668	レパイ南西の小島	SW Repai Isle
+669	白銀の小島	Silver Isle
+670	黄金の小島	Golden Isle
+671	ゲームクリア	Game Clear
+672	ヨグ＝ソトート	Yog-Sothoth
+673	王妃	Queen
+674	店員	Clerk
+675	大臣	Minister
+676	老父	Old Father
+677	老婆	Old Woman
+678	老人	Old Man
+679	ローブ	Robe
+680	村人	Villager
+681	男の子	Boy
+682	女の子	Girl
+683	神官	Priest
+684	マクセル	Maxwell
+685	猫	Cat
+686	女神	Goddess
+687	オワレッド	Owa-Red
+688	オワブルー	Owa-Blue
+689	オワグリーン	Owa-Green
+690	オワイエロー	Owa-Yellow
+691	オワピンク	Owa-Pink
+692	オワレンジャー	Owa-Ranger
+693	ヴェイン	Vane
+694	狂王兵たち	Mad Soldiers
+695	兵士	Soldier
+696	ゴリアテ	Goliath
+697	四苦八苦	Eight Sufferings
+698	情報屋	Informant
+699	看護師	Nurse
+700	メル	Mel
+701	お父さん	Dad
+702	お母さん	Mom
+703	町民	Townsperson
+704	父母	Parents
+705	男	Man
+706	マーロウの助手	Marlowe's Assistant
+707	王	King
+708	兵士たち	Soldiers
+709	狂王兵	Mad Soldier
+710	聖王兵	Holy Soldier
+711	魔獣家族	Beast Family
+712	男の声	Man's Voice
+713	トグチ	Toguchi
+714	チェチェ	Cheche
+715	トグチ＆チェチェ	Toguchi & Cheche
+716	修験者	Ascetic
+717	婦人	Lady
+718	町民の声	Townsperson's Voice
+719	町長	Mayor
+720	村長	Village Chief
+721	一同	All
+722	Dr.マーロウ	Dr. Marlowe
+723	医者	Doctor
+724	裁判官	Judge
+725	民衆	Crowd
+726	ラナ	Lana
+727	病人	Patient
+728	ラミレス	Ramirez
+729	マリア	Maria
