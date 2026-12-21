@@ -129,13 +129,20 @@ namespace LB1EN
                         var en = Unescape(cols[2]);
                         if (string.IsNullOrEmpty(jp) || string.IsNullOrEmpty(en)) continue;
 
+                        // Skip any row whose JP key becomes empty or a bare 1-char particle after stripping tags
+                        // (e.g. "[*name0]が" MUST NOT become key "が" -> overwrites every "が" in dialogue!)
                         var jpClean = StripTags(jp);
                         var enClean = StripTags(en);
 
-                        nextExact[jp] = enClean;
-                        if (!string.IsNullOrEmpty(jpClean))
+                        if (jp.Length >= 2)
+                            nextExact[jp] = enClean;
+                        if (jpClean.Length >= 2 && jpClean != jp)
                         {
                             nextExact[jpClean] = enClean;
+                            RegisterNormalized(nextNorm, jpClean, enClean);
+                        }
+                        else if (jpClean.Length >= 2)
+                        {
                             RegisterNormalized(nextNorm, jpClean, enClean);
                         }
 
@@ -147,7 +154,7 @@ namespace LB1EN
                             {
                                 var ljp = CleanRaw(jpLines[i]);
                                 var len = CleanRaw(enLines[i]);
-                                if (string.IsNullOrEmpty(ljp) || string.IsNullOrEmpty(len)) continue;
+                                if (ljp.Length < 2 || string.IsNullOrEmpty(len)) continue;
                                 if (!nextLines.ContainsKey(ljp))
                                     nextLines[ljp] = len;
                                 RegisterNormalized(nextNorm, ljp, len);
