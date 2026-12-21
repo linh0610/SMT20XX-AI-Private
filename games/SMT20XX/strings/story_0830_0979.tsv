@@ -1,0 +1,135 @@
+# SMT 20XX story segments 0830-0979 (opening, COMP, Beast Ring, heroine joins, Lamed clashes): ID<TAB>JP<TAB>EN
+830	モス：ちゃんと　起きたみたいだな\n{HERO}\n遊びに行こうぜ！	Moss: Looks like you're finally up,\n{HERO}! Let's go hang out!
+831	モス：\n今日は　このあたりで遊ぶか\n何か　面白ぇことねぇかなぁ	Moss:\nWanna mess around here today?\nHope somethin' fun happens.
+832	男の声：\nおい　お前ら！	Man's Voice:\nHey, you two!
+833	少年：\n最近ここらで　のさばってるのって\nお前らか？	Boy:\nSo you're the guys actin' tough\naround here lately?
+834	モス：\nそれなら　どうするってぇんだよ	Moss:\nWhat if we are? Whatcha gonna do?
+835	少年：\nこうするだけだよ！	Boy:\nJust THIS!
+836	モス：\nちっ！\nやるぞ　{HERO}！	Moss:\nTch! Let's take 'em, {HERO}!
+837	少年：\nグッ！！	Boy:\nGah!!
+838	少年：\nちっ	Boy:\nTch!
+839	＞相手は　隙を見て逃げていった	>They saw an opening and ran off.
+840	モス：\nまったく　お前は　強いよな	Moss:\nMan, you really are strong.
+841	このあたりで\n{HERO}に\nかなうヤツなんかいないぜ…	Nobody around here can touch\nyou, {HERO}...
+842	男の声：\nこら！\nそこでなにしてる！	Man's Voice:\nHey! What are you doing there?!
+843	モス：\nやべぇ！　テンプルナイトだ\nこりゃ相手が悪い　逃げようぜ！	Moss:\nCrap! Temple Knights!\nBad news—let's run!
+844	テンプルナイト：\n待ちなさい！！	Temple Knight:\nStop right there!!
+845	テンプルナイト：\n待…なさ…！！	Temple Knight:\nSt—stop...!!
+846	モス：\nハァハァ　ここまで来れば\nひとまずは　大丈夫だ	Moss:\n*huff* *huff* We should be\nsafe here for now.
+847	でも　まずいな\nどこまで追ってくるか\nわからねぇ	Still, this is bad.\nNo tellin' how far they'll chase us.
+848	ここは　どこだ……\nあ　そうだ丁度いい	Where are we...?\nOh, hey, perfect timing!
+849	{HERO}に\n紹介したいヒトが　いるんだよ	There's someone I've been meaning\nto introduce you to, {HERO}.
+850	この近くに　{HERO}を\n強くしてくれるかもしれない\nヒトがいるんだ	Someone nearby who might be able\nto make you even stronger.
+851	行ってみないか？\nオレは　紹介するだけさ\nあやしいと思ったら逃げ出せば\nいいんだ	Wanna check it out? I'll just\nintroduce you. If it feels shady,\nwe can bail.
+852	悪い話じゃないだろ？	Not a bad deal, right?
+853	謎の男：\n……ふむ\nお主が　{HERO}か……	Mysterious Man:\n...Hmm.\nSo you are {HERO}...
+854	なるほど　不敵な面構えだな……	I see. A fearless look about you...
+855	お主のことは　聞いておるぞ\n小さい頃の記憶が無いことも\nいつでも　強くなりたいとだけ\n願っていることもな……	I've heard about you—how you have\nno childhood memories, and how all\nyou ever wish for is strength...
+856	飽くことなく　力を求める\n真に強い人間……\n私は　そんな者を探しておった	A truly strong soul who hungers\nendlessly for power... That is the\nsort of person I have been seeking.
+857	お主には　その可能性を感じる\nだが　今はまだ　成長の途上だな	I sense that potential in you,\nthough you are still growing.
+858	ザコ相手の　ケンカなどでなく\nジムでトレーニングを受けて\n徹底的に鍛える……\nその方が　お主は　より強くなる	Rather than brawling with punks,\nyou should train properly at a gym.\nThat will make you far stronger.
+859	もし　お主が受けるなら\nそのための　面倒は全て\n私が見よう	If you accept, I will cover\nall the arrangements for you.
+860	とはいえ　手下にするのではない\n今まで通り　お主は自由だ\nただ一つ　頼み事を　引き受けて\nくれるだけで　いいのだ	I'm not asking you to be my lackey.\nYou stay free—I only ask that you\naccept one favor from me.
+861	どうだ？\n私の申し出を受けてもらえるかな？	Well? Will you take my offer?
+862	＞依頼を　引き受けますか？	>Accept the request?
+863	謎の男：\nふむ　話が早いな\n決断が早いのは良い事だ	Mysterious Man:\nHmm, quick to agree.\nDecisiveness is a fine trait.
+864	謎の男：\nふむ　慎重だな　良いだろう	Mysterious Man:\nHmm, cautious. Very well.
+865	まだ　すべてを　教えるわけには\nいかないが…	I cannot tell you everything\njust yet, but...
+866	まず　私の頼み事の背景を知って\nもらうとしよう	Let me explain the reason\nbehind my request.
+867	この街…\nヴァルハラは　自由な街だ	This city—Valhalla—is\na free city.
+868	大破壊をまぬがれ　この様に地下に\n逃れてきた我々も……それなりに\n自由に暮らしている	Those of us who survived the\nCataclysm underground live\nrelatively freely here.
+869	ただ一つ	Save for one thing:
+870	センターに　支配され\nテンプルナイトのコントロール下に\n置かれているという状況を\n除けばだがな	We are ruled by the Center and\nkept under the Temple Knights'\nthumb.
+871	今は　まだ良い\nだが　やつらは　そのうち\n自分たちの規律を　おびやかす\n我々を　消そうとするだろう	For now, it's tolerable. But soon\nthey will try to erase anyone\nwho threatens their order.
+872	そうなってからでは　遅いのだ	Once that happens, it's too late.
+873	そこで　私の頼みなのだが\nそんな　センターの手先の一人を\n倒して欲しいのだ	So my request is this:\ndefeat one of the Center's pawns.
+874	相手は　非常に手強い	The target is extremely dangerous.
+875	だから　私も強い人間を\n必要としている　という訳だ	That is why I need someone\ntruly strong.
+876	わかったかね？	Do you understand?
+877	謎の男：\nどうかな？\n引き受けて　もらえるかね？	Mysterious Man:\nWell? Will you accept\nmy request?
+878	謎の男：\n結構　実に話が早い	Mysterious Man:\nExcellent. Quick and simple.
+879	モス：\nおいおい　{HERO}\nここまで来ておいて\nそれは　ねぇだろ	Moss:\nWhoa, hey, {HERO}!\nCome all this way and bail?
+880	あの　テンプルナイト達に一泡\n吹かせてやろうぜ\nお前も　もっと強くなれるし\nイイ話じゃねーか	Let's show those Temple Knights\na thing or two! You get stronger\ntoo—it's a sweet deal!
+881	謎の男：\n結構\nでは　お主に渡す物がある	Mysterious Man:\nExcellent. Then I have something\nto give you.
+882	モス：\nおい　{HERO}\n強くなりたいってのが\nお前の口癖じゃねーか	Moss:\nHey, {HERO}, "I wanna be strong"\nis practically your catchphrase!
+883	強くなれるチャンスを\n逃がそうってのか？	You really gonna pass up a chance\nto get stronger?
+884	謎の男：\nコレは　私が大切にしていた品だ	Mysterious Man:\nThis is something I treasure.
+885	大破壊後にふとした事から\n手に入れた物なのだが……	I came across it by chance\nafter the Great Cataclysm...
+886	それには　悪魔と交渉を行い\n仲魔となった悪魔を召喚するために\n必要なプログラムが組み込まれて\nおる	It holds a program that lets you\nnegotiate with demons and summon\nthem as allies.
+887	お主には　これから戦士となって\nもらわねばならん\nコレが　必ず役に立つはずだ\n持って行ってくれたまえ	You must become a true warrior.\nThis will surely serve you well.\nTake it with you.
+888	＞{HERO}は\nＣＯＭＰを手に入れた	>{HERO} obtained the COMP!
+889	＞メニュー画面から\nＣＯＭＰの使用ができます	>You can now access the COMP\nfrom the menu.
+890	そして　この指輪だ……	And take this ring as well...
+891	これは　お主の中に眠っている\n力を　呼び覚ましてくれるモノだ	It will awaken the power\nsleeping within you.
+908	あそこ…　旧地下街で\n探さなければならないものが\nあるような気がするんです	I feel like there's something\nI need to find down in the\nOld Underground...
+909	記憶に　繋がる何かが……	Something tied to my memories...
+910	私は　悪魔に襲われると\n意識が　飛んでしまうんです	Whenever demons attack me,\nI black out...
+911	傷つくことも多いけど\nたいていの場合は　相手を\n倒しているので……	I get hurt a lot, yet somehow\nI usually end up beating them...
+912	どうやって倒したかは\n覚えてないんです	I just never remember how.
+913	まるで　私の中に何かがいて\n助けてくれるかのように……	It's like something inside me\nsteps in to save me...
+914	…お願いです	...Please.
+915	私を　一緒に連れて行って\nくれませんか？	Won't you take me with you?
+916	＞{HERO}は\n悪いが勘弁して欲しい　と言った	>{HERO} told her he had to\npass on that offer.
+917	＞突然　獣の指輪が光だし\n{HERO}の\n“力”が１上がった	>Suddenly, the Beast Ring glowed!\n{HERO}'s Strength rose by 1!
+918	{ALLY}：\nいえ　断られても\n一緒に行くと決めたんです	{ALLY}:\nNo—even if you say no,\nI've decided to go with you.
+919	きっとお役に立ちますよ	I know I'll be useful!
+920	＞{ALLY}は\n強く{HERO}を\n見据えた	>{ALLY} stared straight\nat {HERO}.
+921	＞{HERO}は\nなぜか　{ALLY}を\n断れなかった	>For some reason, {HERO}\ncouldn't bring himself to refuse.
+922	＞{ALLY}が\n仲間になった	>{ALLY} joined your party!
+923	＞{HERO}は　快諾した	>{HERO} gladly agreed.
+924	{ALLY}：\nああ　ありがとう	{ALLY}:\nOh, thank you!
+925	きっとお役に立ちますよ	I promise I'll be useful!
+926	＞扉の前に誰かいる……	>Someone is standing by the door...
+927	男：\nふぅん……	Man:\nHmm...
+928	キミが最近噂になってる\n{HERO}か	So you're the {HERO} everyone's\nbeen talking about?
+929	私の名は　ラーメドだ\nまぁ　覚えておくがいい	My name is Lamed.\nRemember it well.
+930	見たところ……\n少しは　出来る様だね	From the looks of it...\nyou've got a little skill.
+931	もっとも　その程度では……\n町の中で暴れているのが\n良いところだろうが	Still, at that level, you're best\noff just brawling in the streets.
+932	私は　そういう　町の平和を\n乱すものが　大嫌いでね	I despise ruffians who disturb\nthe peace of this town.
+933	いいか？\nどうせ大した力も\n持っていないのだから	Listen well: you clearly don't\nhave much real strength anyway,
+934	おとなしくしてることだね	so just stay quiet.
+935	ラーメド：\n面白い\nこの私と　やろうというのかい？	Lamed:\nHow amusing.\nYou dare challenge me?
+936	ラーメド：\n…ふん　今日は　たまたま\n調整が　悪かっただけだ……	Lamed:\n...Hmph. I just happened to be\nout of tune today...
+937	余り騒ぎすぎる様だと\n次は　本気を出させてもらうよ	Keep causing trouble, and next\ntime I won't hold back.
+938	＞ラーメドは　去っていった	>Lamed walked away.
+939	ラーメド：\nやれやれ　愚か者が\n噂では　強いと聞いていたけど\nこの程度かい？	Lamed:\nGood grief, what a fool.\nRumors said you were strong,\nbut is this really all?
+940	余り騒ぎすぎる様だと\nまた裁きが必要だな\n……自重したまえ	Cause more trouble and you'll earn\nanother judgment. Know your place.
+941	ラーメド：\nもう一度　言っておこう	Lamed:\nLet me say this one more time:
+942	あまり騒ぎ過ぎないように　ね	Don't go making a scene, okay?
+943	あまり目障りな様だと\n私が　君を裁かなくては\nならなくなるからね	If you become an eyesore, I'll have\nto pass judgment on you myself.
+944	あまり私に　面倒をかけるなよ	Don't give me extra trouble.
+945	なんなの　今のヒト……\n頭に来るわね	What is with that guy...?\nHe really ticks me off.
+946	キザが　鼻につくし\nどこか薄気味悪い感じがするし	So smug, and there's something\nseriously creepy about him...
+947	……何か感じるわ\nあの人……\n今に……何か……	...I sense something about him...\nLike something's coming...
+948	ラーメド：\nやあ　こんにちわ	Lamed:\nWell, hello there.
+949	{ALLY}：\nあ……\nまた来たんですね……	{ALLY}:\nOh...\nIt's you again...
+950	ラーメド：\n……\n最近は　町で暴れていない様だね\n感心感心	Lamed:\n...\nHaven't been brawling lately, huh?\nHow admirable.
+951	町が平和なのは　良いことだ	A peaceful town is a good thing.
+952	{ALLY}：\nあなたが……\n騒ぎを起こそうと\nしてるんじゃないですか？	{ALLY}:\nAren't YOU the one trying\nto stir up trouble?
+953	ラーメド：\n……ずいぶんと失礼な女性だな	Lamed:\n...What a terribly rude woman.
+954	お嬢さん　そんな乱暴な口を\nきいてはいけないよ	Young lady, you shouldn't speak\nso coarsely.
+955	{ALLY}：\nふんっ！	{ALLY}:\nHmph!
+956	ラーメド：\n騒ぎを起こしそうな\nお嬢さんだな	Lamed:\nQuite the troublemaker,\naren't we?
+957	懲らしめた方が　良いのかな？	Perhaps you need a little lesson?
+958	＞突然　獣の指輪が光だし\n{HERO}の\n“速”が１上がった	>Suddenly, the Beast Ring glowed!\n{HERO}'s Agility rose by 1!
+959	ラーメド：\nほう　面白い\nキミが　この私とやろうと\n言うんだね？	Lamed:\nOh? Amusing.\nYou want to fight me again?
+960	前に負けているというのに\nこりないんだな	You lost before, yet you still\nhaven't learned your lesson.
+961	今度は　この前のようには\nいかないよ？	Things won't go like last time!
+962	ラーメド：\nふんっ	Lamed:\nHmph.
+963	町中では　私から騒動は\n起こせないからね\n本気を出すわけには　行かないんだ	I can't start a ruckus in town,\nso I can't go all out here.
+964	コロシアムとは\nワケが違うんだよ？\n余り町で出しゃばらないようにな	This isn't the Coliseum, you know.\nDon't go sticking your nose out.
+965	ラーメド：\nまぁ　あまり騒ぎ過ぎないようにな	Lamed:\nWell, try not to cause too much\ntrouble, okay?
+966	あまり目障りな様だと\n私が懲らしめてあげなくては\nならなくなるからね	Keep being an eyesore and I'll have\nto teach you a lesson myself.
+967	{ALLY}：\nご　ごめんなさい	{ALLY}:\nI-I'm sorry.
+968	わたし　今の人を見ると\n何か思い出しそうになって……	Whenever I see that guy, I feel\nlike I'm about to remember something...
+969	それで抑えられなくなって……	And I just lose control...
+970	記憶を失う時みたいに\n自分じゃない　何かが出てくる様な\n感じになってしまうの……	Just like when I lost my memory,\nit feels like someone else is\ntrying to come out...
+971	＞ジムの入口には　一人の\nテンプルナイトが立っている	>A lone Temple Knight stands\nat the gym entrance.
+972	ラーメド：\nやぁ\nキミは　とうとうコロシアムで\n優勝したらしいね	Lamed:\nWell, well. Sounds like you\nfinally won the Coliseum.
+973	ふっふっふ\nおめでとうと言うべきなのかな？	Heh heh heh.\nShould I offer congratulations?
+974	でもねぇ\n私は　テンプルナイトに\nスカウトされたよ	You see, I was scouted by\nthe Temple Knights myself.
+975	まあ　私ぐらいの実力が有れば\n当然だけどね	With my level of talent, it was\nonly natural, of course.
+976	メシア教の教えは　本当に\nすばらしいよ	The teachings of the Messian Church\nare truly wonderful.
+977	弱者を守ることがメシア教の\nすべてさ	Protecting the weak is what the\nMessian Church is all about.
+978	ヒトは結局　誰かに見守られないと\nダメなんだよ	In the end, humans need someone\nwatching over them.
+979	{HERO}もそう思うだろ？	Don't you agree, {HERO}?

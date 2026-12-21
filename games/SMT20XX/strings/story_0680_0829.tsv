@@ -1,0 +1,133 @@
+# SMT 20XX story segments 0680-0829 (Messian Church, Terminal, Valhalla chaos, Moss): ID<TAB>JP<TAB>EN
+680	神の御許　メシア教会へようこそ	Welcome to the Messian Church,\nhouse of God.
+681	ここは神を信じるすべての方々に\n利用されています	This place is open to all\nwho believe in God.
+682	ここでは　ほんの少しのご寄付で\n以下のことが行えます	For a small donation, we offer\nthe following services:
+683	全回復は　回復　異常治療　復活\n解呪のすべてを一度に行います	Heal All restores HP/MP, cures\nailments, revives, and uncurses.
+684	回復　はＨＰとＭＰが一杯に\nなります	Heal restores your HP and MP\nto full.
+685	異常治療　は軽度のステータス\n異常を健康な状態に戻します	Cure Ailments heals minor status\nconditions.
+686	復活　はＤＥＡＤ　ＤＹＩＮＧ\n状態を元に戻します	Revive restores DEAD and DYING\nallies.
+687	解呪　はＣＵＲＳＥ　ＢＡＴ\nの状態を元に戻します	Uncurse lifts CURSE and BAT\nconditions.
+688	アイテムを買う　はこちらで\nご用意したいくつかの道具を\nお求め頂けます\n戦闘や移動時にお使い下さい	Buy Items lets you purchase\nuseful supplies for battle\nand exploration.
+689	いつも神と共にありますように	May God be with you always.
+690	ステータス異常の各項目は以下の\n通りです	The status ailments are\nas follows:
+691	・ＨＡＰＰＹ\n至福の状態になり行動の予測が\n付きません　毎ターン一定の確率\nで自動回復します	- HAPPY\nBlissful and unpredictable.\nChance to fade each turn.
+692	・ＰＡＮＩＣ\n混乱状態になり行動の予測が\n付きません	- PANIC\nConfused and unpredictable.
+693	また　この状態は戦闘後\n回復します	Wears off after battle.
+694	毎ターン一定の確率で自動回復\nします	Chance to fade each turn.
+695	・ＣＬＯＳＥ\n一切魔法が使用できません\n回復しない限りこの状態は戦闘後\nも継続します	- CLOSE\nPrevents all magic use.\nPersists after battle until cured.
+696	・ＳＨＯＣＫ\nジオ系魔法などによる感電状態\n回復するまで行動不能になります	- SHOCK\nElectrocuted by Zio spells.\nUnable to act until cured.
+697	次のターンになると自動回復\nします	Wears off next turn.
+698	・ＦＲＥＥＺＥ\nブフ系魔法による凍結状態\n回復するまで行動不能になります\n数ターン経過で自動回復します	- FREEZE\nFrozen by Bufu spells.\nUnable to act for several turns.
+699	・ＢＩＮＤ\n金縛状態　毎ターン一定の確率で\n自動回復します	- BIND\nBound and unable to act.\nChance to fade each turn.
+700	あなたが金縛りになると悪魔との\n会話やＣＯＭＰの使用ができなく\nなるので気を付けてください	If you are BOUND, you cannot talk\nto demons or use the COMP.
+701	・ＳＬＥＥＰ\n眠ってしまい行動不能になります\n毎ターン一定の確率で自動回復\nします	- SLEEP\nAsleep and unable to act.\nChance to wake each turn.
+702	・ＣＨＡＲＭ\n魅了状態になり味方を攻撃する\nようになる　毎ターン一定の\n確率で自動回復します	- CHARM\nCharmed into attacking allies.\nChance to fade each turn.
+703	・ＣＵＲＳＥ\n呪い状態　４歩移動するごとに\n１ダメージを受けるように\nなります	- CURSE\nCursed! Take 1 damage every\n4 steps you walk.
+704	回復施設以外では解除できない\nので非常に危険です	Very dangerous—can only be\ncured at healing facilities.
+705	・ＢＡＴ\n肉体がコウモリになった状態\n１歩移動するごとに味方の\nＨＰを１ずつ吸収します	- BAT\nTurned into a bat! Drains 1 HP\nfrom an ally every step.
+706	回復施設以外では解除できません	Can only be cured at a facility.
+707	また　経験値が入らなくなります	You also gain no EXP.
+708	・ＰＯＩＳＯＮ\n毒状態　４歩移動するごとに\n１ダメージを受けます\nまた　自動回復はしません	- POISON\nTake 1 damage every 4 steps.\nDoes not heal on its own.
+709	毒状態になると敵に与える\nダメージが半減します	Also halves your damage dealt.
+710	・ＰＡＬＹＺＥ\n麻痺状態となり一切の行動が\n取れません　２歩移動するごとに\n１ダメージを受けます	- PALYZE\nParalyzed and unable to act.\nTake 1 damage every 2 steps.
+711	あなたが麻痺状態になると悪魔と\nの会話やＣＯＭＰの使用ができな\nくなるので気を付けましょう	If you are PARALYZED, you cannot\ntalk to demons or use the COMP.
+712	また　自動回復はしません	Does not heal on its own.
+713	・ＳＴＯＮＥ\n体が石化し一切の行動ができなく\nなります	- STONE\nPetrified and completely\nunable to act.
+714	悪魔以外の仲間全員がこの状態に\nなるとすべてが終了して\nしまいます	If all human allies are petrified,\nit is game over.
+715	・ＵＮＤＥＡＤ\nＤＥＡＤの仲魔がネクロマの\n魔法により操られている状態です	- UNDEAD\nA DEAD demon animated by Necroma.
+716	戦闘が終了するとＤＥＡＤに\n戻ります	Returns to DEAD after battle.
+717	・ＤＹＩＮＧ\n瀕死の状態\n攻撃を受けた人間キャラクターの\nＨＰが０になった状態です	- DYING\nCritically wounded: a human\nwhose HP reached 0.
+718	・ＤＥＡＤ\n死亡している状態　仲魔のＨＰが\n０になるとこの状態になり\n即座にＣＯＭＰ内に戻ります	- DEAD\nSlain: when a demon's HP hits 0,\nit returns straight to the COMP.
+719	ＨＰとＭＰが全て回復します	All HP and MP are restored.
+720	回復に必要な金額は回復の総量で\n変化します	The fee scales with the total\namount restored.
+721	ステータス異常のうちＣＵＲＳＥ\nＢＡＴの状態は回復魔法\nやアイテムでは治せません	CURSE and BAT cannot be cured\nby healing magic or items.
+722	この３種類から健康状態に戻す\nことを解呪と言います	Removing those conditions is\ncalled Uncursing.
+723	これは回復のための施設でしか\n行えません	It can only be done at a\nhealing facility.
+724	ステータス異常のうちＤＥＡＤと\nＤＹＩＮＧから健康状態に戻すの\nが復活です	Restoring DEAD and DYING allies\nis called Revival.
+725	これらの状態は完全に戦闘不能\nなので先に進むことも難しいで\nしょう	They cannot fight at all, so\npressing onward will be hard.
+726	またこれらの状態になった仲魔も\n復活させれば再び召喚できるよう\nになります	Once revived, fallen demons can\nbe summoned again.
+727	神の御加護が　ありますように	May God's blessing be with you.
+728	神父：\n混沌に満ちあふれた　あなたは\nメシア教会に　入れません	Priest:\nOne so steeped in Chaos may not\nenter the Messian Church.
+729	＞スイッチ\nスイッチを入れますか	>Switch.\nFlip it ON?
+730	スイッチを入れた	Flipped the switch ON.
+731	＞スイッチはＯＮになっている	>The switch is already ON.
+733	ＴＭＴＳ：\nターミナルです	TMTS:\nTerminal online.
+734	御用件をどうぞ	Please select a command.
+735	またのご利用を\nお待ちしております	Thank you for using TMTS.
+753	若い女：\nこの街は恐ろしいところです\n人々はケンカばかり……	Young Woman:\nThis city is terrifying.\nPeople do nothing but fight...
+754	ああ……	Oh...
+755	ルイ・サイファー：\nくっくっく……\nセンターも無茶なことをするねぇ	Louis Cyphre:\nHeh heh heh...\nThe Center sure is reckless.
+756	悪魔を　街に解き放つなど……\nさすが　救いを知る者らは\n滅びも　良く知っているよ	Unleashing demons upon the city...\nThose who know salvation certainly\nknow ruin just as well.
+757	？	?
+758	しかし　これで……\n天秤は　ますます揺れ始めた	Still, with this...\nthe scales sway even harder.
+759	キミも頑張りたまえ	Do your best as well.
+760	男：	Man:
+761	ＢＡＲには　いろんなヤツが\n集まる　情報を聞くなら\nＢＡＲに限るぜ	All kinds of folks gather at the\nBAR. Best place to get info.
+762	毎日　飲んで騒いで　憂さ晴らし	Drink, party, blow off steam\nevery single day.
+763	これはこれで　楽しいよな	Not a bad way to live, right?
+764	神様って　ヒトに作れるのかねぇ？	Think humans can really build\na god?
+765	どう思う？	What do you think?
+766	大破壊から何年経っても\n騒ぎって起こるんだな	No matter how many years since the\nCataclysm, trouble never stops.
+767	冗談じゃねぇぜ！！	Are you kidding me?!
+768	これまで　封印されてたはずの\n旧地下街から　悪魔共が\n沸いて出てきやがった	Demons came swarming out of the\nOld Underground that was supposed\nto be sealed!
+769	街のここらを中心に　大暴れだよ	They're tearing up this whole\npart of town!
+770	お前らも　早く逃げた方がいいぜ	You'd better get out of here fast!
+771	女：\nＳＨＯＰで買い物の時は\n品物を上下で選んで決定したら	Woman:\nAt the SHOP, pick an item with\nUp/Down and confirm,
+772	いくつ買うか上下で個数を増減\nさせるのよ	then press Up/Down to choose\nhow many to buy!
+773	これで　ラクラクまとめ買い\nジョーシキよね	Makes bulk buying super easy.\nCommon sense, right?
+774	昔は　街中に悪魔が出たが\n今は　出なくなった	Demons used to roam the city,\nbut not anymore.
+775	コロシアムで出てくる悪魔は\nマダムが部下の科学者に\n召喚させてるらしい	I hear the Coliseum demons are\nsummoned by Madam's scientists.
+776	１度　マダムに会ってみたいよ\n美しい支配者なら\n支配されるのが　幸せってもんだ	I'd love to meet Madam once.\nBeing ruled by a beauty sounds\nlike paradise.
+777	彼女の館まで　行ったけど\n追い返されちゃったよ	I went up to her manor, though,\nand got turned right away.
+778	おめでとう！　おめでとう！\nチャンピオンになったから\nマダムの館に呼ばれるんだろう？	Congrats! Congrats!\nSince you're champ now, you'll be\ninvited to Madam's manor, right?
+779	モス：	Moss:
+780	よお　{HERO}\nそうか実戦か	Yo, {HERO}.\nHeadin' out for real combat?
+781	旧地下街に行くんだな？\n気をつけろよ	Going to the Old Underground?\nWatch yourself down there.
+782	力を付けるなら旧地下街で\n悪魔相手に戦うのが\n一番だろうからな	If you wanna get stronger, fighting\ndemons down there is the best way.
+783	最近　{HERO}が\nオレと一緒にいないから\nつまらねーよ	It's been kinda boring lately\nwithout you hanging around.
+784	でも　試合は　見に行くぜ！	I'm definitely coming to watch\nyour match, though!
+785	{HERO}　がんばってるな	Keep it up, {HERO}!
+786	旧地下街の深いところか？\nいくつかに分かれてるらしいな	Going deeper underground?\nI hear it's split into sectors.
+787	噂だと　東地区が最初は良いと\n聞いてるぜ	Word is the East Sector's the\nbest place to start.
+788	鍛えたらコロシアムの２回戦だな	Train up, then take Round 2!
+789	コロシアムでも順調に勝ってる\nらしいな	Hear you're breezing through\nthe Coliseum too.
+790	旧地下街とヴァーチャルバトルの\n毎日か……	Old Underground and Virtual Battles\nevery single day, huh...
+791	強くなるためだ　がんばれよ	All to get stronger. Go for it!
+792	よお　{HERO}	Yo, {HERO}.
+793	もう　旧地下街の南区域まで\n進んでるのか？	Already pushed all the way to\nthe South Sector?
+794	あんなおっかない悪魔が\n出るトコなんて　オレには\nとてもじゃねーよ	A place crawling with monsters\nlike that? No thanks for me!
+795	次は　コロシアムの３回戦だな	Next up is Round 3, right?
+796	{HERO}　３回戦突破だな	You cleared Round 3, {HERO}!
+797	ヴァーチャルバトルと\n旧地下街通いも\n強くなるためだもんな	All those Virtual Battles and\nunderground runs are paying off.
+798	ヴァーチャルバトルで強くなれば\n旧地下街もいろいろ行けるように\nなるらしいな	I hear getting stronger in VB\nopens up more sectors too.
+799	がんばれよ！	Keep pushing!
+800	おい　{HERO}\n体が　一回り大きくなったんじゃ\nねーか？	Hey, {HERO}!\nDid you bulk up a whole size?
+801	そろそろ　旧地下街の西地区って\n感じか？	About ready for the West Sector?
+802	強くなったら\nコロシアム準決勝だな\n相手はアドニス羽田か　がんばれよ	Next is the semifinals against\nAdonis Haneda. Kick his ass!
+803	羽田もやっつけちまったんだなぁ\n見てたぜ	You even beat Haneda! I watched\nthe whole thing!
+804	次は　決勝だな\n相手は　ツネ岡本か	Next is the finals against\nTsune Okamoto.
+805	絶対応援に行くぜ！	I'll be cheering my lungs out!
+806	{HERO}！\nいよいよ　決勝戦だな	{HERO}!\nIt's finally the finals!
+807	噂じゃチャンピオンになったら\nセンター市民になれるらしいぜ！\nがんばれよ	Rumor says the champ becomes\na Center citizen! Go win it!
+808	{HERO}……	{HERO}...
+809	{ALLY}が\n捕まったんだって？\n大丈夫かな……	I heard {ALLY} got grabbed...\nThink she's okay...?
+810	そういえば　さっきあの人が\nガイア神殿に入るの見たぜ	Come to think of it, I just saw\nthat guy walk into the Gaean Temple.
+811	ガイア教の関係者なのかな\nあの人……	Is he connected to the Gaeans...?
+812	＞モスが血を流して倒れている	>Moss lies collapsed, bleeding.
+813	モス：\n{HERO}か……？	Moss:\n{HERO}...? Is that you...?
+814	そうか　彼女を助け出したのか……\n急に町がこんなに……ぐふっ	So... you saved her...\nThe town just went to hell... *cough*
+815	センターのやつら……\n悪魔を　解き放ちやがった	The Center bastards...\nturned demons loose on us...
+816	ガイア教と戦争でも\nおっ始めたみたいだぜ……	Looks like they started a war\nwith the Gaeans or somethin'...
+817	見ての通り　ここらは\nもう　廃墟だよ……	As you can see...\nit's all ruins now...
+818	ちきしょう……\n悔しいなぁ……	Damn it...\nMakes me so mad...
+819	もう　{HERO}と\n一緒に暴れることもできねぇぜ\n……	Guess I can't raise hell\nwith you anymore, {HERO}...
+820	オレには　もう助言は　できねぇ…\nマダムに　相談……	Can't give you advice no more...\nGo talk... to Madam...
+821	＞モスは　息絶えた	>Moss breathed his last.
+822	行きましょう\nマダムの館へ……	Let's go...\nto Madam's manor...
+823	間もなく　神は私達の下へ\nメシアを遣わされます	Soon, God shall send the Messiah\ndown to us.
+824	神を信じる者は\nみな救われるのです	All who believe in God\nshall be saved.
+825	悪魔が現れても\n恐れる事は　ありません	Even if demons appear,\nthere is nothing to fear.
+826	神を信じる者に　悪魔は　手出し\nできません	No demon may lay a hand upon\na true believer in God.
+827	男の声：\n…起きろよ！	Man's Voice:\n...Wake up!
+828	…起きたか？	...You awake?
+829	起きてたら\n自分の名前いえるよな？	If you're awake,\nyou can tell me your name, right?

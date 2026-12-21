@@ -1,0 +1,118 @@
+# SMT 20XX story segments 1290-1420 (ex-researcher end, Virtual Battle Room, trainer, shop): ID<TAB>JP<TAB>EN
+1290	何かって？\nさぁ　そこはなぁ\n専門用語ばかりでさ……	Multiple what?\nBeats me—it was all technical\njargon...
+1291	そして　よく死んでたぜ……\n被献体は　多重人格者みたいに\nなってさ……	And they died a lot...\nSubjects turned into something\nlike split personalities...
+1292	恐い所だったよ	It was a terrifying place.
+1293	で　一度だけ見ちまったんだけど\nありゃ……\nガイア教に関係あるな	Oh, and I saw it just once...\nThat place was tied to the\nGaean Cult.
+1294	偉い人の巡回とかでよ\nちらっとだけ見たけどよ	Just a quick glimpse during\nsome VIP inspection...
+1295	ガイア教の司祭が　来てたんだよ	A Gaean priest was there.
+1296	考えても見ろよ	Think about it:
+1297	旧地下街でよ　ガイア教が\n人間さらってきて実験してよ\nそれがよく死ぬわけよ	Down in the Old Underground,\nthe Gaeans kidnap people to\nexperiment on, and lots die.
+1298	たまに　被献体が逃げ出したり\nしてさ	Sometimes a subject even escapes.
+1299	そりゃセンターも\nいつか気が付くよな	Of course the Center was bound\nto notice sooner or later.
+1300	まぁ\nガイア教もバカじゃないからな	Well, the Gaeans aren't stupid.
+1301	センターの摘発に気が付いたらしく\n捕まる寸前に　研究室を閉鎖して\n逃げ出したんだよ	They caught wind of the raid,\nshut the lab down, and bolted\nright before getting busted.
+1302	オレは　その時にクビさ……	That's when I got fired...
+1303	その後は　どうなったか判らんよ\n施設を他に移すことができたのか\nどうかさえ　判らないな	No idea what happened after.\nDon't even know if they moved\nthe facility somewhere else.
+1304	{ALLY}：\nわたしは　そこにいた？	{ALLY}:\nWas I there?
+1305	元研究員：\nん？　あんたかい？	Ex-Researcher:\nHm? You?
+1306	いやぁ覚えがないなぁ	Nah, doesn't ring a bell.
+1307	オレが見かけたのは\n死体ばかりでな……	Pretty much all I ever saw\nwere corpses...
+1308	悪いけどな　オレが覚えてるのは\nまぁこんなところだよ	Sorry, but that's about all\nI remember.
+1309	たしか　ここらにも分室が\nあったはずだ	I think there was an annex\naround here too.
+1310	オレは行くことはないから\nＩＤカードをやるよ	I'm never going back, so\nhere—take my ID card.
+1311	＞{HERO}は\nその場を立ち去った	>{HERO} left the area.
+1313	研究が忙しいんだ\n出てってくれ	I'm busy with research.\nGet out.
+1314	マッカくれないと\n何もしゃべらないぜ	No Macca, no talking!
+1316	＞誰もいない……	>Nobody is here...
+1317	準備が出来たらコロシアムに行け	Head to the Coliseum when\nyou're ready.
+1319	ヴァーチャル・ガール：\nいらっしゃぁい\nＤｉｓｋを持ってるのね？	Virtual Girl:\nWelcome!\nYou've got a Disk, right?
+1320	Ｄｉｓｋを持っていれば\n有料だけどヴァーチャルバトルが\nできるわ	If you have a Disk, you can\nplay Virtual Battle for a fee!
+1321	Ｄｉｓｋのヴァーチャルバトルには\n秘密が隠されてるって話を\n聞いたことがあるわ	I hear there's a secret hidden\ninside the Disk battles...
+1322	がんばって　クリアしてね	Good luck clearing it!
+1323	ヴァーチャル・ガール：\nいらっしゃぁい\n仮想空間であなたも\nヒーローよ！！	Virtual Girl:\nWelcome! You too can be a hero\nin virtual space!!
+1324	とりあえず　何しますぅ？	So, what'll it be?
+1325	レベルは　どうしますぅ？	Which level would you like?
+1328	ＬＥＶＥＬ１　は　￡{NUM}\nいただきまーす	LEVEL 1 will be\nMacca {NUM}!
+1329	こーんなＬＥＶＥＬ\nらくしょーよ\n楽しんでってね	A level like this is a breeze!\nHave fun!
+1330	ＬＥＶＥＬ２　は　￡{NUM}\nいただきまーす	LEVEL 2 will be\nMacca {NUM}!
+1331	だいじょうぶよ\nがんばってね	You'll do great!\nGo for it!
+1332	ＬＥＶＥＬ３　は　￡{NUM}\nいただきまーす……	LEVEL 3 will be\nMacca {NUM}...
+1333	うーん…ちょっと\n手ごわいかもね\n気をつけてね	Hmm... might be a bit tough.\nBe careful!
+1334	ＬＥＶＥＬ４　は　￡{NUM}\nいただきまーす……	LEVEL 4 will be\nMacca {NUM}...
+1335	本当には死なないけど\n無理しないでね	You won't die for real, but\ndon't push too hard!
+1336	ＬＥＶＥＬ５　は　￡{NUM}\nいただきまーす……	LEVEL 5 will be\nMacca {NUM}...
+1337	あら　お金がたりないわねぇ\nもっと　￡を持ってきてね	Oh, looks like you're short.\nBring more Macca next time!
+1338	ヴァーチャルバトルは　悪魔と\n仮想空間で戦うの	Virtual Battle lets you fight\ndemons in cyberspace.
+1339	負けても死なない以外は\nホントの戦いと　同じだから\nトレーニングにもなるワケね	Aside from not dying if you lose,\nit's just like real combat—great\nfor training!
+1340	安心してＥＸＰが　かせげる\nけど　アイテムなんかを\n使うとホントに減るから\n気をつけてね	Safe way to grind EXP, though\nany items you use are really\nconsumed, so watch out!
+1341	ＨＰが０になったら\nＧＡＭＥ　ＯＶＥＲ	If HP hits 0,\nit's GAME OVER.
+1342	そのＬＥＶＥＬのボスを\n倒すのが目的よ……\n本当に倒せたら大した\nモンだけどね……	The goal is to beat that level's\nboss... if you actually pull it\noff, you're amazing!
+1343	わかったぁ？	Got it?
+1344	ヴァーチャル・ガール：\nもう　終わるの？	Virtual Girl:\nDone already?
+1345	ヴァーチャル・ガール：\nおつかれさまぁ！\n楽しんで　いただけましたぁ？\nまた来てね！	Virtual Girl:\nGreat work! Did you have fun?\nCome back soon!
+1346	＞{HERO}は\n{ITEM}を手に入れた	>{HERO} obtained\n{ITEM}!
+1348	ヴァーチャル・ガール：\nやったね！\nスゴーいじゃなーい	Virtual Girl:\nYou did it!\nThat was awesome!
+1349	{DEMON}を\n倒すなんて！	Beating {DEMON}\nlike that!
+1350	トレーナー：\nＬＥＶＥＬ１をクリアしたか	Trainer:\nSo you cleared LEVEL 1.
+1351	よし　そろそろ試合に出てみるか？	Alright, ready for a real match?
+1352	コロシアムの１回戦に\nエントリーしてやろう	I'll enter you into Round 1\nof the Coliseum.
+1353	準備が出来たらコロシアムに行け	Head to the Coliseum when ready.
+1356	トレーナー：\nＬＥＶＥＬ２をクリアしたか	Trainer:\nCleared LEVEL 2, huh.
+1357	よし　次の試合だな	Alright, next match time.
+1358	コロシアムの２回戦に\nエントリーしてやろう	I'll enter you into Round 2\nof the Coliseum.
+1361	トレーナー：\nＬＥＶＥＬ３をクリアしたか	Trainer:\nCleared LEVEL 3, huh.
+1362	ふむ　思ったより早いな	Hmm, quicker than I expected.
+1363	コロシアムの３回戦に\nエントリーしよう	Let's enter you in Round 3\nof the Coliseum.
+1366	トレーナー：\nＬＥＶＥＬ４をクリアしたか	Trainer:\nCleared LEVEL 4, huh.
+1367	お前の力は本物だな\nもうすぐコロシアムの準決勝だ\n準備が出来たらコロシアムに行け	Your strength is the real deal.\nThe semifinals are next—head to\nthe Coliseum when ready.
+1369	ヴァーチャル・ガール：\nおめでとー！	Virtual Girl:\nCongratulations!
+1370	{DEMON}を　倒した\nあなたは\nヴァーチャル・マスターよ	Having beaten {DEMON},\nyou're a Virtual Master now!
+1371	もう　こわいモノなんか\n何もないわ！\n…仮想空間ではね……	Nothing left to fear!\n...In virtual space, anyway...
+1372	トレーナー：\nＬＥＶＥＬ５をクリアしたか	Trainer:\nCleared LEVEL 5, huh.
+1373	もう　ヴァーチャルバトルは\nいいだろう	You're probably done with\nVirtual Battle now.
+1374	コロシアムの決勝も近い\n準備が出来たらコロシアムに行け	The Coliseum finals are close.\nHead over when you're ready.
+1375	トレーナー：\nヴァーチャルバトルってのは\n仮想空間の中に作られた\nダンジョンで戦うんだ	Trainer:\nVirtual Battle puts you inside\na cyberspace dungeon.
+1376	このダンジョンは入るたびに\nランダムで生成されるマップだ	The dungeon map is randomly\ngenerated every time you enter.
+1377	まぁ昔から格闘家の間で行われてた\nイメージトレーニングの進化系だ	Basically an evolved version of\nfighters' mental training.
+1378	イメージトレーニングとの違いは\nヴァーチャルバトルで行われる\n戦闘は　本当に戦闘をしたのと\n同じ経験が　得られるってトコだ	The difference is, you earn the\nsame real EXP as an actual fight.
+1379	出てくる相手を倒せば\n次々と経験を得られて\nこっちも強くなれるってことよ	Beat what shows up, rack up EXP,\nand get stronger!
+1380	問題は　相手に殴られたら\n痛いというイメージも\n付いてくるってトコかな	The catch? Getting punched still\nfeels plenty real.
+1381	ＨＰが０になっても死には\nしないが　ヴァーチャルバトルは\n自動的に終了する	Hit 0 HP and you won't die,\nbut the simulation ends at once.
+1382	アイテムなんかを使うと\n本当に減るから気をつけろ	Any items you use are really\ngone, so be careful.
+1383	また悪魔との会話はできないからな	You can't talk to demons inside.
+1384	そのＬＥＶＥＬのボスを\n倒せばクリアだ	Defeat that level's boss\nto clear it.
+1385	あと　ヴァーチャルバトル内では\nセーブできないからな	And you can't save inside\nVirtual Battle.
+1386	急に中断すると次に開始するのは\nバーチャルバトル開始前って\nワケだよ	If you quit mid-run, you restart\nbefore you entered.
+1387	わかったか？	Got it?
+1388	トレーナー：\nとりあえずは　テストだ\n特別に戦闘を　ちょっとやって\n貰おうか　じゃいくぞ！	Trainer:\nFirst, a quick test fight.\nLet's see what you've got—go!
+1389	女の子：\n助けて…誰か…助けて…	Girl:\nHelp me... somebody... help...
+1390	ここは寒い…暗いの……\n助けて…誰か……	It's so cold... and dark...\nHelp me... someone...
+1391	女の子：\nありがとう\nでも……あなたはどこ？\nわたしは　待っているのに…	Girl:\nThank you...\nBut where are you?\nI'm waiting for you...
+1392	早く来て…ここは寒いの…	Hurry... it's so cold here...
+1393	＞突然　獣の指輪が光だし\n{HERO}の\n”体力”が１上がった	>Suddenly, the Beast Ring glowed!\n{HERO}'s Vitality rose by 1!
+1394	女の子：\nねぇ…お願い…寒いよ…助けて…	Girl:\nHey... please... I'm cold... help...
+1395	トレーナー：\nおい！　どうした？	Trainer:\nHey! What's wrong?
+1396	トレーナー：\nああ？　なんだって？　女の子？\n悪魔じゃなくて　女の子だぁ？	Trainer:\nHuh? What? A girl?\nA girl instead of a demon?
+1397	そんなもんは　セットされてねぇよ\n……故障かもな	Nothing like that's programmed in.\n...Might be a glitch.
+1398	もう一度やってみろ	Try running it again.
+1399	トレーナー：\nどうした？\nやり方がわかんなかったか？	Trainer:\nWhat happened?\nForget how to fight?
+1400	トレーナー：\nふぅん……\nもう一度やってみろ\n今度はちょっと手強いぞ	Trainer:\nHmm...\nTry it again.\nThis one's a bit tougher.
+1401	トレーナー：\nもうちょっと　デキるように\n見えたんだがなぁ……	Trainer:\nI thought you looked more\ncapable than that...
+1402	よし　もう一度やってみろ	Alright, try again.
+1403	トレーナー：\nお前…\n町で暴れてたって聞いてたが…\n今すぐデビューできるレベルだぜ	Trainer:\nMan... I heard you were brawling\nin the streets, but you're ready\nto debut right now!
+1404	こりゃ鍛え甲斐がある	You're gonna be fun to train.
+1405	このヴァーチャルバトルってのは\n実戦の場数を　踏むためのモンだ	Virtual Battle is for getting\ncombat experience under your belt.
+1406	最初は　戦い方を覚えるために\n使う	At first, use it to learn\nhow to fight.
+1407	で　ある程度強くなったら\n今度は　リング上での戦い方を\n覚えるんだ	Once you're strong enough,\nyou learn how to fight in the ring.
+1408	色んな技のタイミングとかな	Timing your moves and all that.
+1409	お前は　どうやら町のケンカで\n最初の段階は済んでるようだ	Sounds like your street fights\nalready covered stage one.
+1410	で　その次となると\n命のやりとりとなる実戦レベルの\n戦いが必要だが……	Next up, you need real\nlife-or-death combat...
+1411	お前の目を見ると\n覚悟は出来てるようだな\nよし　これを持って行け	Looking at your eyes, you're\nalready prepared. Take this.
+1412	トレーナー：\nこれは　“旧地下街”に\n入るためのカギだ\nこれがあれば旧地下街に入れる	Trainer:\nThis is the key to enter the\nOld Underground.\nIt'll unlock the gate.
+1413	ただあそこは……\n知ってるだろうが本物の悪魔が\n出る	Just know—you probably already\nheard—real demons roam down there.
+1414	悪魔との戦いは\n町のケンカとは　ワケが違うぞ\n本当の命のやりとりだ	Fighting demons is nothing like\na street brawl. It's for keeps.
+1415	覚悟を決めて行ってこい！	Steel yourself and go!
+1417	店員：\n悪いがジムに入会していない\n人には売れねえよ	Shopkeeper:\nSorry, can't sell to anyone\nwho isn't a gym member.
+1418	店員：\nいらっしゃい	Shopkeeper:\nWelcome!
+1419	どうしますか？	What can I get you?
+1420	ありがとう　またどうぞ	Thanks! Come again!
