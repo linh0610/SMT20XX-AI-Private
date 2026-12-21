@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|
 | 1 | `SMT20XX` | `done` | **Complete (`v0.3.0`)!** Null-byte padding + typewriter fix verified (`190/190` playtest lines matched); 2,814 rows / 3,980 keys deployed & pushed (`082463f`). | Ready to play via `Launch_SMT20XX_EN.bat` | No |
 | 2 | `LastBibleTestament` | `done` | **4,910 entries** (ALL 4,287 `SCB001` story + 116 monsters + 107 items/107 desc + 75 skills/53 desc + 104 messages + 61 UI). `LB1EN.dll v0.3.0` (`GT_Wnd.Text`, 26-char wrap, O(1) caches, XInput D-pad). | Ready via `Launch_LB1_EN.bat` | No |
-| 3 | `LastBibleTestament2` | `in_progress` | **1,168 entries** (`names_demon` 172, `names_item` 405, `names_skill` 288, `messages` 82, `ui` 61, `story_0000_0159` 160). **`LB2EN.dll v0.3.0`** built & deployed! | Swarm remaining `SCB001` story (`0160–10694`) | No |
+| 3 | `LastBibleTestament2` | `done` | **11,710 entries** (ALL 10,695 `SCB001` story + 172 monsters + 405 items/desc + 288 skills/desc + 82 messages + 68 UI). **`LB2EN.dll v0.3.0`** built & deployed! | Ready via `Launch_LB2_EN.bat` | No |
 | 4 | `LastBibleTestament3` | `in_progress` | **931 entries** (`names_demon` 158, `names_item` 378, `names_skill` 258, `locations` 44, `ui_extra` 32, `ui` 61). **`LB3EN.dll v0.3.0`** built & deployed! | Swarm `SCB001` story (`0000–5823`) + `28.dat` | No |
 
 ## Checkpoints Log
