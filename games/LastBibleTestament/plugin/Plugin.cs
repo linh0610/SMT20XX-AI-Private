@@ -34,19 +34,17 @@ namespace LB1EN
 
             var harmony = new Harmony(Guid);
             int ok = 0, failed = 0;
-            foreach (var type in AccessTools.GetTypesFromAssembly(typeof(Plugin).Assembly))
+            var drawStr = DrawStringPatch.TargetMethod();
+            if (drawStr != null)
             {
-                if (type.GetCustomAttributes(typeof(HarmonyPatch), false).Length == 0) continue;
-                try
-                {
-                    harmony.CreateClassProcessor(type).Patch();
-                    ok++;
-                }
-                catch (Exception e)
-                {
-                    failed++;
-                    Log.LogError($"Patch {type.Name} failed: {e.InnerException?.Message ?? e.Message}");
-                }
+                try { harmony.CreateClassProcessor(typeof(DrawStringPatch)).Patch(); ok++; }
+                catch (Exception e) { failed++; Log.LogError($"Patch DrawStringPatch failed: {e.InnerException?.Message ?? e.Message}"); }
+            }
+            var drawStr2 = DrawString2Patch.TargetMethod();
+            if (drawStr2 != null)
+            {
+                try { harmony.CreateClassProcessor(typeof(DrawString2Patch)).Patch(); ok++; }
+                catch (Exception e) { failed++; Log.LogError($"Patch DrawString2Patch failed: {e.InnerException?.Message ?? e.Message}"); }
             }
 
             Log.LogInfo($"Last Bible: New Testament English {Version}: {TranslationTable.ExactCount} exact, {TranslationTable.LineCount} line, {TranslationTable.NormCount} norm keys loaded; patches {ok} ok, {failed} failed");
@@ -205,7 +203,8 @@ namespace LB1EN
 
         private static string TryTypewriterPrefix(string norm)
         {
-            if (norm.Length == 0 || norm.Length > 40) return null;
+            // Never prefix-match 1-2 char strings (breaks kana/kanji menus, name entry, & stat labels!)
+            if (norm.Length < 3 || norm.Length > 40) return null;
             lock (logLock)
             {
                 if (prefixCache.TryGetValue(norm, out var cached)) return cached;
@@ -257,7 +256,7 @@ namespace LB1EN
     [HarmonyPatch]
     internal static class DrawStringPatch
     {
-        static System.Reflection.MethodBase TargetMethod()
+        internal static System.Reflection.MethodBase TargetMethod()
         {
             var type = AccessTools.TypeByName("StGraphics");
             if (type == null) return null;
@@ -277,7 +276,7 @@ namespace LB1EN
     [HarmonyPatch]
     internal static class DrawString2Patch
     {
-        static System.Reflection.MethodBase TargetMethod()
+        internal static System.Reflection.MethodBase TargetMethod()
         {
             var type = AccessTools.TypeByName("StGraphics");
             if (type == null) return null;

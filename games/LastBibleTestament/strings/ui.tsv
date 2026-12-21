@@ -1,0 +1,62 @@
+# Last Bible: New Testament UI, title, save, and name-entry strings: ID<TAB>JP<TAB>EN
+0	データ展開中	Loading data...
+1	始めから	New Game
+2	続きから	Continue
+3	コンフィグ	Config
+4	ひらがな	Hira
+5	カタカナ	Kata
+6	英数字	ABC
+7	進む	Next
+8	戻る	Back
+9	消去	Del
+10	終わり	Done
+11	しおり１	Bookmark 1
+12	しおり２	Bookmark 2
+13	しおり３	Bookmark 3
+14	記録がありません	No data
+15	冒険の記録	Adventure Log
+16	主人公の名前	Hero's Name
+17	名前入力	Enter Name
+18	はい	Yes
+19	いいえ	No
+20	決定	OK
+21	キャンセル	Cancel
+22	装備	Equip
+23	道具	Items
+24	魔法	Magic
+25	ステータス	Status
+26	仲魔	Beasts
+27	設定	Config
+28	セーブ	Save
+29	ロード	Load
+30	戦う	Fight
+31	逃げる	Run
+32	会話	Talk
+33	防御	Guard
+34	召喚	Summon
+35	戻す	Return
+36	こうげき	Attack
+37	まほう	Magic
+38	どうぐ	Items
+39	にげる	Run
+40	はなす	Talk
+41	つよさ	Stats
+42	そうび	Equip
+43	なかま	Beasts
+44	せってい	Config
+45	タイトルへ戻る	Title Screen
+46	音楽	BGM
+47	効果音	SFX
+48	振動	Vibe
+49	速度	Speed
+50	速い	Fast
+51	普通	Normal
+52	遅い	Slow
+53	オン	ON
+54	オフ	OFF
+55	攻撃	Atk
+56	防御	Def
+57	魔力	Mag
+58	素早さ	Spd
+59	運	Luc
+60	？・？？	?-??

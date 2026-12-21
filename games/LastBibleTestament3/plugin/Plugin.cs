@@ -205,7 +205,8 @@ namespace LB3EN
 
         private static string TryTypewriterPrefix(string norm)
         {
-            if (norm.Length == 0 || norm.Length > 40) return null;
+            // Never prefix-match 1-2 char strings (prevents corrupting name-entry/menu characters!)
+            if (norm.Length < 3 || norm.Length > 40) return null;
             lock (logLock)
             {
                 if (prefixCache.TryGetValue(norm, out var cached)) return cached;
