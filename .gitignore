@@ -1,0 +1,23 @@
+# Temporary / generated extraction & build outputs
+backup/
+extracted/
+decompiled/
+saves/
+
+# Build outputs & environments
+.venv/
+build/
+bin/
+obj/
+__pycache__/
+*.pyc
+*.zip
+
+# IDE / OS
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Note: game_files/ is intentionally tracked per user request for this PRIVATE repository.
+# Do NOT make this repository public while game_files/ is committed.
