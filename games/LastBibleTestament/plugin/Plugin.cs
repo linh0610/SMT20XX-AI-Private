@@ -1,11 +1,13 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Text.RegularExpressions;
 using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
+using UnityEngine;
 
 namespace LB1EN
 {
@@ -46,6 +48,12 @@ namespace LB1EN
                 try { harmony.CreateClassProcessor(typeof(DrawString2Patch)).Patch(); ok++; }
                 catch (Exception e) { failed++; Log.LogError($"Patch DrawString2Patch failed: {e.InnerException?.Message ?? e.Message}"); }
             }
+            try { harmony.CreateClassProcessor(typeof(XInputDpadAxisPatch)).Patch(); ok++; }
+            catch (Exception e) { failed++; Log.LogError($"Patch XInputDpadAxisPatch failed: {e.InnerException?.Message ?? e.Message}"); }
+            try { harmony.CreateClassProcessor(typeof(XInputDpadKeyPatch)).Patch(); ok++; }
+            catch (Exception e) { failed++; Log.LogError($"Patch XInputDpadKeyPatch failed: {e.InnerException?.Message ?? e.Message}"); }
+            try { harmony.CreateClassProcessor(typeof(XInputDpadKeyDownPatch)).Patch(); ok++; }
+            catch (Exception e) { failed++; Log.LogError($"Patch XInputDpadKeyDownPatch failed: {e.InnerException?.Message ?? e.Message}"); }
 
             Log.LogInfo($"Last Bible: New Testament English {Version}: {TranslationTable.ExactCount} exact, {TranslationTable.LineCount} line, {TranslationTable.NormCount} norm keys loaded; patches {ok} ok, {failed} failed");
             WatchTables(stringsDir);
@@ -66,6 +74,7 @@ namespace LB1EN
 
         private void Update()
         {
+            XInputDpad.Poll();
             if (!reloadPending) return;
             if (reloadAt == 0) { reloadAt = UnityEngine.Time.realtimeSinceStartup + 1f; return; }
             if (UnityEngine.Time.realtimeSinceStartup < reloadAt) return;
@@ -291,5 +300,140 @@ namespace LB1EN
         }
 
         static void Prefix(ref string str) => str = TranslationTable.Translate(str);
+    }
+
+    // Native XInput D-pad fix: LastBibleTestament's legacy InputManager lacks D-pad axes,
+    // so D-pad down/up/left/right are ignored on XInput controllers. Reading xinput1_4.dll
+    // directly restores clean 4-way D-pad input without affecting keyboard or analog sticks.
+    internal static class XInputDpad
+    {
+        private const ushort DPAD_UP = 0x0001;
+        private const ushort DPAD_DOWN = 0x0002;
+        private const ushort DPAD_LEFT = 0x0004;
+        private const ushort DPAD_RIGHT = 0x0008;
+
+        [StructLayout(LayoutKind.Sequential)]
+        private struct XINPUT_GAMEPAD
+        {
+            public ushort wButtons;
+            public byte bLeftTrigger;
+            public byte bRightTrigger;
+            public short sThumbLX;
+            public short sThumbLY;
+            public short sThumbRX;
+            public short sThumbRY;
+        }
+
+        [StructLayout(LayoutKind.Sequential)]
+        private struct XINPUT_STATE
+        {
+            public uint dwPacketNumber;
+            public XINPUT_GAMEPAD Gamepad;
+        }
+
+        [DllImport("xinput1_4.dll", EntryPoint = "XInputGetState")]
+        private static extern uint XInputGetState(uint dwUserIndex, out XINPUT_STATE pState);
+
+        private static ushort prevButtons;
+        private static ushort curButtons;
+        private static bool xinputAvailable = true;
+
+        public static void Poll()
+        {
+            if (!xinputAvailable) return;
+            try
+            {
+                prevButtons = curButtons;
+                curButtons = 0;
+                for (uint i = 0; i < 4; i++)
+                {
+                    if (XInputGetState(i, out var st) == 0)
+                    {
+                        curButtons |= st.Gamepad.wButtons;
+                    }
+                }
+            }
+            catch
+            {
+                xinputAvailable = false;
+            }
+        }
+
+        public static bool Held(ushort mask) => (curButtons & mask) != 0;
+        public static bool Down(ushort mask) => (curButtons & mask) != 0 && (prevButtons & mask) == 0;
+
+        public static float VerticalOverride()
+        {
+            if (Held(DPAD_UP)) return 1f;
+            if (Held(DPAD_DOWN)) return -1f;
+            return 0f;
+        }
+
+        public static float HorizontalOverride()
+        {
+            if (Held(DPAD_RIGHT)) return 1f;
+            if (Held(DPAD_LEFT)) return -1f;
+            return 0f;
+        }
+
+        public static bool KeyHeld(KeyCode key)
+        {
+            switch (key)
+            {
+                case KeyCode.UpArrow: return Held(DPAD_UP);
+                case KeyCode.DownArrow: return Held(DPAD_DOWN);
+                case KeyCode.LeftArrow: return Held(DPAD_LEFT);
+                case KeyCode.RightArrow: return Held(DPAD_RIGHT);
+                default: return false;
+            }
+        }
+
+        public static bool KeyDown(KeyCode key)
+        {
+            switch (key)
+            {
+                case KeyCode.UpArrow: return Down(DPAD_UP);
+                case KeyCode.DownArrow: return Down(DPAD_DOWN);
+                case KeyCode.LeftArrow: return Down(DPAD_LEFT);
+                case KeyCode.RightArrow: return Down(DPAD_RIGHT);
+                default: return false;
+            }
+        }
+    }
+
+    [HarmonyPatch(typeof(Input), nameof(Input.GetAxisRaw), new[] { typeof(string) })]
+    internal static class XInputDpadAxisPatch
+    {
+        static void Postfix(string axisName, ref float __result)
+        {
+            if (axisName == "Vertical")
+            {
+                var v = XInputDpad.VerticalOverride();
+                if (v != 0f) __result = v;
+            }
+            else if (axisName == "Horizontal")
+            {
+                var h = XInputDpad.HorizontalOverride();
+                if (h != 0f) __result = h;
+            }
+        }
+    }
+
+    [HarmonyPatch(typeof(Input), nameof(Input.GetKey), new[] { typeof(KeyCode) })]
+    internal static class XInputDpadKeyPatch
+    {
+        static void Postfix(KeyCode key, ref bool __result)
+        {
+            if (!__result && XInputDpad.KeyHeld(key)) __result = true;
+        }
+    }
+
+    [HarmonyPatch(typeof(Input), nameof(Input.GetKeyDown), new[] { typeof(KeyCode) })]
+    internal static class XInputDpadKeyDownPatch
+    {
+        static void Postfix(KeyCode key, ref bool __result)
+        {
+            if (!__result && XInputDpad.KeyDown(key)) __result = true;
+        }
     }
 }
