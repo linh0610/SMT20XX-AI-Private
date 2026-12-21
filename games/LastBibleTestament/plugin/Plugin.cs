@@ -222,9 +222,9 @@ namespace LB1EN
             if (cleaned.Length == 0) return input;
 
             // 1. Try whole-block exact match (e.g. messages.tsv with [n] preserved)
-            if (exact.TryGetValue(cleaned, out var en)) return en;
+            if (exact.TryGetValue(cleaned, out var en)) return WrapLines(en, cleaned.Contains("[n]") ? "[n]" : "\n", 30);
             var norm = Normalize(cleaned);
-            if (normalized.TryGetValue(norm, out en)) return en;
+            if (normalized.TryGetValue(norm, out en)) return WrapLines(en, cleaned.Contains("[n]") ? "[n]" : "\n", 30);
 
             // 2. Translate line-by-line preserving [n] and \n delimiters!
             string sep = cleaned.Contains("[n]") ? "[n]" : "\n";
@@ -237,7 +237,7 @@ namespace LB1EN
                 var tr = TranslateExactOrLine(p);
                 if (tr != p)
                 {
-                    parts[i] = tr;
+                    parts[i] = WrapSingleLine(tr, sep, 30);
                     anyChanged = true;
                 }
                 else if (ContainsJapanese(p) && p.Length >= 2)
@@ -246,6 +246,43 @@ namespace LB1EN
                 }
             }
             return anyChanged ? string.Join(sep, parts) : input;
+        }
+
+        private static string WrapLines(string text, string sep, int maxLen)
+        {
+            if (string.IsNullOrEmpty(text) || text.Length <= maxLen) return text;
+            var parts = text.Split(new[] { sep }, StringSplitOptions.None);
+            for (int i = 0; i < parts.Length; i++)
+                parts[i] = WrapSingleLine(parts[i], sep, maxLen);
+            return string.Join(sep, parts);
+        }
+
+        // Word-wrap long English lines so nothing overflows or clips off the 240x240 frame
+        private static string WrapSingleLine(string line, string sep, int maxLen)
+        {
+            if (string.IsNullOrEmpty(line) || line.Length <= maxLen) return line;
+            var words = line.Split(' ');
+            var outLines = new List<string>();
+            var cur = new StringBuilder();
+            foreach (var w in words)
+            {
+                if (cur.Length == 0)
+                {
+                    cur.Append(w);
+                }
+                else if (cur.Length + 1 + w.Length <= maxLen)
+                {
+                    cur.Append(' ').Append(w);
+                }
+                else
+                {
+                    outLines.Add(cur.ToString());
+                    cur.Length = 0;
+                    cur.Append(w);
+                }
+            }
+            if (cur.Length > 0) outLines.Add(cur.ToString());
+            return string.Join(sep, outLines);
         }
 
         private static string TranslateExactOrLine(string cleaned)
