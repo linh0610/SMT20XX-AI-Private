@@ -13,7 +13,7 @@ namespace SMT20XXEN
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "smt20xx.en";
-        public const string Version = "0.2.0";
+        public const string Version = "0.3.0";
 
         internal static ManualLogSource Log;
         internal static string Dir;
@@ -49,7 +49,7 @@ namespace SMT20XXEN
                 }
             }
 
-            Log.LogInfo($"SMT 20XX English {Version}: {TranslationTable.ExactCount} exact, {TranslationTable.LineCount} line keys loaded; patches {ok} ok, {failed} failed");
+            Log.LogInfo($"SMT 20XX English {Version}: {TranslationTable.ExactCount} exact, {TranslationTable.LineCount} line, {TranslationTable.NormCount} norm keys loaded; patches {ok} ok, {failed} failed");
             WatchTables(stringsDir);
         }
 
@@ -76,7 +76,7 @@ namespace SMT20XXEN
             try
             {
                 TranslationTable.Load(Path.Combine(Dir, "strings"));
-                Log.LogInfo($"Hot-reloaded {TranslationTable.ExactCount} exact, {TranslationTable.LineCount} line keys");
+                Log.LogInfo($"Hot-reloaded {TranslationTable.ExactCount} exact, {TranslationTable.LineCount} line, {TranslationTable.NormCount} norm keys");
             }
             catch (Exception e)
             {
@@ -93,11 +93,14 @@ namespace SMT20XXEN
         private static Dictionary<string, string> exact = new Dictionary<string, string>(StringComparer.Ordinal);
         private static Dictionary<string, string> lines = new Dictionary<string, string>(StringComparer.Ordinal);
         private static Dictionary<string, string> normalized = new Dictionary<string, string>(StringComparer.Ordinal);
+        private static List<KeyValuePair<string, string>> prefixList = new List<KeyValuePair<string, string>>();
+        private static readonly Dictionary<string, string> prefixCache = new Dictionary<string, string>(StringComparer.Ordinal);
         private static readonly HashSet<string> loggedUntranslated = new HashSet<string>(StringComparer.Ordinal);
         private static readonly object logLock = new object();
 
         public static int ExactCount => exact.Count;
         public static int LineCount => lines.Count;
+        public static int NormCount => normalized.Count;
 
         public static void Load(string stringsDir)
         {
@@ -110,6 +113,8 @@ namespace SMT20XXEN
                 exact = nextExact;
                 lines = nextLines;
                 normalized = nextNorm;
+                prefixList = new List<KeyValuePair<string, string>>();
+                prefixCache.Clear();
                 return;
             }
 
@@ -125,7 +130,6 @@ namespace SMT20XXEN
                     var en = Unescape(cols[2]);
                     if (string.IsNullOrEmpty(jp) || string.IsNullOrEmpty(en)) continue;
 
-                    // Full entry (stripped of script control tags like <FFF4>)
                     var jpClean = StripTags(jp);
                     var enClean = StripTags(en);
 
@@ -136,15 +140,14 @@ namespace SMT20XXEN
                         RegisterNormalized(nextNorm, jpClean, enClean);
                     }
 
-                    // Per-line registration: match each line even if part of a multi-line/paged block
                     var jpLines = jpClean.Split('\n');
                     var enLines = enClean.Split('\n');
                     if (jpLines.Length == enLines.Length)
                     {
                         for (int i = 0; i < jpLines.Length; i++)
                         {
-                            var ljp = jpLines[i].Trim();
-                            var len = enLines[i].Trim();
+                            var ljp = CleanRaw(jpLines[i]);
+                            var len = CleanRaw(enLines[i]);
                             if (string.IsNullOrEmpty(ljp) || string.IsNullOrEmpty(len)) continue;
                             if (!nextLines.ContainsKey(ljp))
                                 nextLines[ljp] = len;
@@ -153,17 +156,25 @@ namespace SMT20XXEN
                     }
                     else
                     {
-                        // Still register single-block clean mapping for unmatched line counts
-                        var flatJp = jpClean.Trim();
+                        var flatJp = CleanRaw(jpClean);
                         if (!string.IsNullOrEmpty(flatJp) && !nextLines.ContainsKey(flatJp))
-                            nextLines[flatJp] = enClean.Trim();
+                            nextLines[flatJp] = CleanRaw(enClean);
                     }
                 }
             }
 
+            // Build sorted list for typewriter prefix lookup (longest JP first only on tie? Actually shortest JP first matches exact line fastest!)
+            var nextPrefix = new List<KeyValuePair<string, string>>(nextNorm);
+            nextPrefix.Sort((a, b) => a.Key.Length.CompareTo(b.Key.Length));
+
             exact = nextExact;
             lines = nextLines;
             normalized = nextNorm;
+            prefixList = nextPrefix;
+            lock (logLock)
+            {
+                prefixCache.Clear();
+            }
         }
 
         private static void RegisterNormalized(Dictionary<string, string> dict, string jp, string en)
@@ -178,42 +189,79 @@ namespace SMT20XXEN
             return TagRegex.Replace(s, "");
         }
 
+        // SMT 20XX passes fixed-size Shift-JIS buffers converted to C# strings WITH trailing '\0' bytes!
+        private static string CleanRaw(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return "";
+            int nul = s.IndexOf('\0');
+            if (nul >= 0) s = s.Substring(0, nul);
+            return s.Trim();
+        }
+
         private static string Normalize(string s)
         {
-            return MultiSpaceRegex.Replace(s.Trim(), " ");
+            return MultiSpaceRegex.Replace(CleanRaw(s), " ");
         }
 
         public static string Translate(string input)
         {
             if (string.IsNullOrEmpty(input)) return input;
 
-            // 1. Exact match
-            if (exact.TryGetValue(input, out var en)) return en;
+            // Strip null-terminated padding immediately
+            var cleaned = CleanRaw(input);
+            if (cleaned.Length == 0) return input;
 
-            // 2. Trimmed exact / line match (handles fixed-width trailing spaces)
-            var t = input.Trim();
-            if (t.Length > 0)
-            {
-                if (exact.TryGetValue(t, out en)) return PreserveTrailing(input, en);
-                if (lines.TryGetValue(t, out en)) return PreserveTrailing(input, en);
+            // 1. Exact match (with or without trailing \0 padding)
+            if (exact.TryGetValue(cleaned, out var en)) return en;
 
-                // 3. Space-normalized match (handles full-width vs half-width spaces)
-                var norm = Normalize(t);
-                if (normalized.TryGetValue(norm, out en)) return PreserveTrailing(input, en);
-            }
+            // 2. Per-line match
+            if (lines.TryGetValue(cleaned, out en)) return en;
 
-            if (ContainsJapanese(input))
-                LogUntranslated(input);
+            // 3. Space-normalized match (full-width vs half-width spaces)
+            var norm = Normalize(cleaned);
+            if (normalized.TryGetValue(norm, out en)) return en;
+
+            // 4. Typewriter prefix match: game draws "男の", "男の声", "…起きろ" char-by-char!
+            var typed = TryTypewriterPrefix(norm);
+            if (typed != null) return typed;
+
+            if (ContainsJapanese(cleaned))
+                LogUntranslated(cleaned);
 
             return input;
         }
 
-        private static string PreserveTrailing(string orig, string en)
+        private static string TryTypewriterPrefix(string norm)
         {
-            // Keep leading whitespace only if original had indentation
-            int lead = 0;
-            while (lead < orig.Length && (orig[lead] == ' ' || orig[lead] == '\u3000')) lead++;
-            return lead > 0 ? new string(' ', lead) + en : en;
+            if (norm.Length == 0 || norm.Length > 40) return null;
+            lock (logLock)
+            {
+                if (prefixCache.TryGetValue(norm, out var cached)) return cached;
+            }
+
+            // First try shortest key that starts with this prefix (and doesn't contain newlines)
+            string result = null;
+            for (int i = 0; i < prefixList.Count; i++)
+            {
+                var kv = prefixList[i];
+                if (kv.Key.Length <= norm.Length) continue;
+                if (kv.Key.IndexOf('\n') >= 0) continue;
+                if (kv.Key.StartsWith(norm, StringComparison.Ordinal))
+                {
+                    float frac = (float)norm.Length / kv.Key.Length;
+                    int chars = Math.Max(1, (int)Math.Ceiling(kv.Value.Length * frac));
+                    if (chars > kv.Value.Length) chars = kv.Value.Length;
+                    result = kv.Value.Substring(0, chars);
+                    break;
+                }
+            }
+
+            lock (logLock)
+            {
+                if (prefixCache.Count > 4096) prefixCache.Clear();
+                prefixCache[norm] = result;
+            }
+            return result;
         }
 
         private static bool ContainsJapanese(string s)
