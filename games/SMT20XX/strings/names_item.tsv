@@ -1,0 +1,290 @@
+# SMT 20XX items (equipment 0-207, consumables/gems/key items 208-287): ID<TAB>JP<TAB>EN<TAB>DESC_EN
+# Follows official ATLUS English terminology where available.
+0	ピッケル	Pickaxe	
+1	アタックナイフ	Attack Knife	
+2	バトルヨーヨー	Battle Yo-Yo	
+3	バトルハンマー	Battle Hammer	
+4	ボロックナイフ	Bollock Knife	
+5	スライサー	Slicer	
+6	さそりムチ	Scorpion Whip	
+7	コルセック	Corseque	
+8	ギロチンアクス	Guillotine Axe	
+9	備前の短刀	Bizen Tanto	
+10	ジェットボーラ	Jet Bola	
+11	アセイミナイフ	Athame Knife	
+12	ヒートグレイブ	Heat Glaive	
+13	ハラキリセイバー	Harakiri Saber	
+14	シャドウニードル	Shadow Needle	
+15	檜の木剣	Cypress Sword	
+16	ヘッドバッシャー	Head Basher	
+17	バキュームアクス	Vacuum Axe	
+18	バックソード	Backsword	
+19	ワイルドスピア	Wild Spear	
+20	トリプルダガー	Triple Dagger	
+21	紅蓮のムチ	Crimson Whip	
+22	ロケットハンマー	Rocket Hammer	
+23	呪いの歯車	Cursed Gear	
+24	雷電のムチ	Thunder Whip	
+25	真紅の長巻	Crimson Nagamaki	
+26	グラマラスアクス	Glamour Axe	
+27	スキップハンマー	Skip Hammer	
+28	プラズマソード	Plasma Sword	
+29	アクアフレイル	Aqua Flail	
+30	羆の軍配	Bear War Fan	
+31	グーテンダーク	Gutendark	
+32	ソニックブレード	Sonic Blade	
+33	サウザンニードル	1000 Needles	
+34	バイタルランス	Vital Lance	
+35	半裂きの鎌	Ripper Scythe	
+36	風魔の脇差	Fuma Wakizashi	
+37	スクレップ	Sclep	
+38	雷牙の斧	Thunderfang Axe	
+39	カロンの杖	Charon's Staff	
+40	黒旋風	Black Whirlwind	
+41	首狩りスプーン	Headhunter Spoon	
+42	流星錘	Meteor Hammer	
+43	アンスウェラー	Answerer	
+44	シャムシール	Shamshir	
+45	マグマの槍	Magma Spear	
+46	双蛇の杖	Twin Serpent	
+47	魔浄扇	Exorcist Fan	
+48	ロンギヌス	Longinus	
+49	ファーガスの剣	Fergus Sword	
+50	含光の剣	Hanguang Sword	
+51	妖刀ニヒル	Nihil Blade	
+52	ルナブレード	Luna Blade	
+53	ソルブレード	Sol Blade	
+54	獅子の軍扇	Lion War Fan	
+55	偃月刀	Crescent Glaive	
+56	クチナワの剣	Kuchinawa Sword	
+57	方天画戟	Halberd	
+58	デスブリンガー	Deathbringer	
+59	ブリューナク	Brionac	
+60	ゲイボルク	Gae Bolg	
+61	グレイプニル	Gleipnir	
+62	降魔杖	Exorcism Staff	
+63	宵練の剣	Xiaolian Sword	
+64	練気の剣	Renki Sword	
+65	小狐丸	Kogitsunemaru	
+66	風神剣	Fujin Sword	
+67	雷神剣	Raijin Sword	
+68	古備前兼平	Kobizen Kanehira	
+69	剛刀長道	Nagimichi	
+70	仁王清綱	Nio Kiyotsuna	
+71	紅雪左文字	Kosetsu Samonji	
+72	妖刀村正	Muramasa	
+73	無想正宗	Muso Masamune	
+74	乾雲丸	Ken'unmaru	
+75	坤竜丸	Konryumaru	
+76	八束の剣	Yatsuka Sword	
+77	天叢雲	Ame no Murakumo	
+78	天沼矛	Ame no Nuboko	
+79	天帝の剣	Heavenly Emperor	
+80	鳥船の槍	Torifune Spear	
+81	雄健の斧	Brave Axe	
+82	雄詰の杖	Roaring Staff	
+83	伊吹の剣	Ibuki Sword	
+84	ヒノカグツチ	Hinokagutsuchi	
+85	天御剣	Ame no Mitsurugi	
+86	Ｋフロストロッド	K. Frost Rod	
+87	倶利伽羅の剣	Kurikara Sword	
+88	ベレッタ９２Ｆ	Beretta 92F	
+89	デザートイーグル	Desert Eagle	
+90	ミラクルグロック	Miracle Glock	
+91	ゴンズピストル	Gons Pistol	
+92	ドミネーター	Dominator	
+93	ジャイロジェット	Gyrojet	
+94	Ｍ１６ライフル	M16 Rifle	
+95	スマイルステアー	Smile Steyr	
+96	Ｍ２４９ミニミ	M249 Minimi	
+97	ＳＰＡＳ１２	SPAS-12	
+98	鬼雷砲	Oni Cannon	
+99	死神コルト	Reaper Colt	
+100	バレットＭ９０	Barrett M90	
+101	黄金銃	Golden Gun	
+102	Ｍ１３４バルカン	M134 Vulcan	
+103	ギガスマッシャー	Giga Smasher	
+104	国友の銃	Kunitomo Gun	
+105	レールガン	Railgun	
+106	クライムバスター	Crime Buster	
+107	轟雷砲	Thunder Cannon	
+108	ニュートリノガン	Neutrino Gun	
+109	メギドファイア	Megido Fire	
+110	ピースメーカー	Peacemaker	
+111	ブラフマーストラ	Brahmastra	
+112	通常弾	Normal Shot	
+113	毒針弾	Poison Shot	
+114	ショットシェル	Shot Shell	
+115	ランディショット	Randi Shot	
+116	神経弾	Nerve Shot	
+117	呪いの弾丸	Curse Shot	
+118	カップキラー	Cop Killer	
+119	聖なる弾丸	Holy Shot	
+120	デスペルショット	Dispel Shot	
+121	プルトニウム弾	Plutonium Shot	
+122	メデューサの弾	Medusa Shot	
+123	コロナショット	Corona Shot	
+124	光の弾丸	Light Shot	
+125	闇の弾丸	Dark Shot	
+126	腐食の弾	Acid Shot	
+127	ドクロの弾丸	Skull Shot	
+128	ヘッドギア	Headgear	
+129	フリッツヘルム	Fritz Helm	
+130	ナップガード	Nap Guard	
+131	メタルターバン	Metal Turban	
+132	アイアンバニー	Iron Bunny	
+133	フロッグヘルム	Frog Helm	
+134	ドルフィンヘルム	Dolphin Helm	
+135	ピンポンハット	Ping-Pong Hat	
+136	アイアンフェイス	Iron Face	
+137	パレードヘルム	Parade Helm	
+138	暁の兜	Dawn Helm	
+139	スザクの兜	Suzaku Helm	
+140	パンツァーヘルム	Panzer Helm	
+141	ヤクトヘルム	Jagd Helm	
+142	シュツルムヘルム	Sturm Helm	
+143	天魔の兜	Tenma Helm	
+144	Ｋフロストヅーラ	K. Frost Wig	
+145	キュウキの兜	Qiongqi Helm	
+146	ジーザスヘルム	Jesus Helm	
+147	ホゥアコン	Hua Khon	
+148	サバイバルベスト	Survival Vest	
+149	アミーゴポンチョ	Amigo Poncho	
+150	ハイレグアーマー	Highleg Armor	
+151	カイザーアーマー	Kaiser Armor	
+152	日輪の鎧	Sunburst Armor	
+153	唐獅子の法被	Lion Happi	
+154	しんがりの鎧	Rearguard Armor	
+155	ドクロの稽古着	Skull Gi	
+156	テトラジャマー	Tetra Jammer	
+157	パレードアーマー	Parade Armor	
+158	暁の鎧	Dawn Armor	
+159	ゲンブの鎧	Genbu Armor	
+160	パンツァースーツ	Panzer Suit	
+161	ヤクトアーマー	Jagd Armor	
+162	シュツルムスーツ	Sturm Suit	
+163	天魔の鎧	Tenma Armor	
+164	Ｋフロストマント	K. Frost Mantle	
+165	キュウキの鎧	Qiongqi Armor	
+166	ジーザスアーマー	Jesus Armor	
+167	タップスアン	Thap Suan	
+168	レザーグラブ	Leather Gloves	
+169	スターグローブ	Star Gloves	
+170	リベットナックル	Rivet Knuckle	
+171	ジャミングアーム	Jamming Arm	
+172	アームブリッジ	Arm Bridge	
+173	旋風の篭手	Whirlwind Gloves	
+174	太刀割りの篭手	Bladebreak Gloves	
+175	力王の篭手	Rikio Gloves	
+176	復讐の篭手	Revenge Gloves	
+177	パレードグラブ	Parade Gloves	
+178	暁の篭手	Dawn Gloves	
+179	セイリュウの篭手	Seiryu Gloves	
+180	パンツァフィスト	Panzer Fist	
+181	ヤクトグラブ	Jagd Gloves	
+182	シュツルムグラブ	Sturm Gloves	
+183	天魔の篭手	Tenma Gloves	
+184	Ｋフロストミトン	K. Frost Mittens	
+185	キュウキの篭手	Qiongqi Gloves	
+186	ジーザスグラブ	Jesus Gloves	
+187	パーホゥラット	Pahurat	
+188	レザーブーツ	Leather Boots	
+189	レッガースラム	Legger Slam	
+190	ハッピーサンダル	Happy Sandals	
+191	チタニウムブーツ	Titanium Boots	
+192	ダンシングヒール	Dancing Heels	
+193	エアロジェット	Aero Jets	
+194	三日月の具足	Crescent Greaves	
+195	クライムシューズ	Crime Shoes	
+196	鈴鳴の具足	Bell Greaves	
+197	パレードブーツ	Parade Boots	
+198	暁の具足	Dawn Greaves	
+199	ビャッコの具足	Byakko Greaves	
+200	パンツァーレッグ	Panzer Legs	
+201	ヤクトレッグ	Jagd Legs	
+202	シュツルムレッグ	Sturm Legs	
+203	天魔の具足	Tenma Greaves	
+204	Ｋフロストブーツ	K. Frost Boots	
+205	キュウキの具足	Qiongqi Greaves	
+206	ジーザスレッグ	Jesus Legs	
+207	カムライターオ	Kamlaitao	
+208	マハジオストーン	Mazio Stone	Shocks all foes with lightning.
+209	マハブフストーン	Mabufu Stone	Freezes all foes with ice.
+210	マハラギストーン	Maragi Stone	Deals Fire damage to all foes.
+211	マハザンストーン	Mazan Stone	Deals Force damage to all foes.
+212	メギドラストーン	Megidola Stone	Non-elemental dmg to all foes.
+213	ノロイの木馬	Cursed Horse	Curses 2 foes (no bosses).
+214	昇天石	Ascension Stone	Holy attack on 2 foes (no bosses).
+215	秘孔針	Vital Needle	Curses several foes (no bosses).
+216	破魔矢	Hama Arrow	Non-elemental attack on all foes.
+217	毒矢	Poison Arrow	Inflicts POISON on several foes.
+218	傷薬	Medicine	Slightly restores 1 ally's HP.
+219	宝玉	Bead	Fully restores 1 ally's HP.
+220	ディストーン	Dis-Stone	Cures STONE on 1 ally.
+221	ディスパライズ	Dis-Paralyze	Cures PALYZE on 1 ally.
+222	ディスポイズン	Dis-Poison	Cures POISON on 1 ally.
+223	ディスチャーム	Dis-Charm	Cures CHARM on 1 ally.
+224	道返玉	Revival Bead	Revives 1 ally from DEAD/DYING.
+225	ファイナルガード	Final Guard	Blocks drain, Hama & Mudo.
+226	リアクトシート	React Sheet	Summon 1 demon without COMP/MAG.
+227	封魔の鈴	Repulse Bell	Prevents weaker foe encounters.
+228	見晴らしの玉	Vista Orb	Shows the map around the party.
+229	さざなみの笛	Ripple Flute	Brings a DEAD demon into battle.
+230	茶色の小瓶	Brown Vial	Cures ailments on all allies.
+231	煙幕弾	Smoke Ball	Escape from battle (no bosses).
+232	静寂の鐘	Silent Bell	Reflects magic for 1 turn.
+233	混乱の太鼓	Chaos Drum	Reflects physical for 1 turn.
+234	力王丸	Rikio Pill	Dmg based on your Attack level.
+235	ヒランヤ	Hiranya	Slightly restores 1 ally's HP/MP.
+236	魔石	Life Stone	Restores 1/4 of 1 ally's max HP.
+237	マッスルドリンコ	Muscle Drink	Restores & boosts 1 ally's HP.
+238	ソーマ	Soma	Fully heals HP, MP & ailments.
+239	金丹	Gold Pill	Revives 1 ally from DEAD/DYING.
+240	反魂香	Balm of Life	Revives 1 ally from DEAD/DYING.
+241	運の香	Luck Incense	+1 Luck & fully restores HP.
+242	体力の香	Vitality Incense	+1 Vitality & fully restores HP.
+243	知恵の香	Wisdom Incense	+1 Int & fully restores HP.
+244	力の香	Strength Incense	+1 Strength & fully restores HP.
+245	速さの香	Agility Incense	+1 Agility & fully restores HP.
+246	魔力の香	Magic Incense	+1 Magic & fully restores HP.
+247	身代わりの玉	Scapegoat Bead	Replaces you if HP reaches 0.
+248	コアシールド	Core Shield	Nulls damage zones till full moon.
+249	青銅の箱	Bronze Box	Spawns 1 defeated demon.
+250	アミュレット	Amulet	Nulls damage zones on this floor.
+251	チャクラドロップ	Chakra Drop	Slightly restores 1 ally's MP.
+252	チャクラポット	Chakra Pot	Restores 1 ally's MP.
+253	ラスタキャンディ	Luster Candy	Boosts party Atk/Def/Hit/Mag.
+254	メタルカード	Metal Card	Silver card to play Code Breaker.
+255	－－－－－－－－	--------	
+256	アメジスト	Amethyst	
+257	アクアマリン	Aquamarine	
+258	エメラルド	Emerald	
+259	オニキス	Onyx	
+260	オパール	Opal	
+261	ガーネット	Garnet	
+262	サファイア	Sapphire	
+263	ダイアモンド	Diamond	
+264	ターコイズ	Turquoise	
+265	トパーズ	Topaz	
+266	パール	Pearl	
+267	ルビー	Ruby	
+268	旧地下街入口ＩＤ	Old Mall Gate ID	
+269	招待状	Invitation	
+270	ＶＢⅠ：Ｄｉｓｋ	VB I: Disk	
+271	ＶＢⅡ：Ｄｉｓｋ	VB II: Disk	
+272	ＶＢⅢ：Ｄｉｓｋ	VB III: Disk	
+273	ＶＢⅣ：Ｄｉｓｋ	VB IV: Disk	
+274	ＶＢⅤ：Ｄｉｓｋ	VB V: Disk	
+275	収容所間通路ＩＤ	Camp Passage ID	
+276	東地区入口ＩＤ	East Sector ID	
+277	南地区入口ＩＤ	South Sector ID	
+278	西地区入口ＩＤ	West Sector ID	
+279	北地区入口ＩＤ	North Sector ID	
+280	転送機管理ＩＤ	Terminal Mgmt ID	
+281	報告書	Report	
+282	獣の指輪	Beast Ring	
+283	氷の王冠	Ice Crown	
+284	ＩＤ：６６６－α	ID: 666-Alpha	
+285	煤けた報告書	Sooty Report	
+286	ＩＤ：６６６－Ω	ID: 666-Omega	
+287	ＩＤ：ゲヘナ	ID: Gehenna	

@@ -1,0 +1,195 @@
+# SMT 20XX demon names: ID<TAB>JP<TAB>EN
+# Follows official ATLUS English terminology where available.
+0	オファニム	Ophanim
+1	ラグエル	Raguel
+2	ハニエル	Haniel
+3	ザフキエル	Zaphkiel
+4	ラミエル	Ramiel
+5	オモイカネ	Omoikane
+6	タヂカラオ	Tajikarao
+7	アメノトリフネ	Ame no Torifune
+8	スザク	Suzaku
+9	フェニックス	Phoenix
+10	ジャターユ	Jatayu
+11	ホウオウ	Houou
+12	スパルナ	Suparna
+13	フレイア	Freya
+14	ハトホル	Hathor
+15	アリアンロッド	Arianrhod
+16	アメノウズメ	Ame no Uzume
+17	オーディン	Odin
+18	ベロボーグ	Belobog
+19	トート	Thoth
+20	ゲンブ	Genbu
+21	アヌビス	Anubis
+22	ナラシンハ	Narasimha
+23	スフィンクス	Sphinx
+24	セベク	Sobek
+25	ビャッコ	Byakko
+26	パピルサグ	Pabilsag
+27	バステト	Bastet
+28	ユニコーン	Unicorn
+29	サラマンダー	Salamander
+30	ウンディーネ	Undine
+31	シルフ	Sylph
+32	ノーム	Gnome
+33	フレイミーズ	Flaemis
+34	アクアンズ	Aquans
+35	エアロス	Aeros
+36	アーシーズ	Erthys
+37	チェルノボグ	Chernobog
+38	アレス	Ares
+39	セイリュウ	Seiryu
+40	ケツアルカトル	Quetzalcoatl
+41	ペクヨン	Baek Yong
+42	ハリティー	Hariti
+43	タウエレト	Taweret
+44	ヴェスタ	Vesta
+45	コトシロヌシ	Kotoshironushi
+46	ヒトコトヌシ	Hitokotonushi
+47	オオヤマツミ	Oyamatsumi
+48	ヴァーチャー	Virtue
+49	パワー	Power
+50	プリンシパリティ	Principality
+51	アークエンジェル	Archangel
+52	エンジェル	Angel
+53	モリーアン	Morrigan
+54	マッハ	Macha
+55	ネヴァン	Nemhain
+56	アエロー	Aello
+57	ケライノー	Celaeno
+58	オキュペテー	Ocypete
+59	ベンヌ	Bennu
+60	ナーガラジャ	Naga Raja
+61	オトヒメ	Otohime
+62	ミズチ	Mizuchi
+63	ナーガ	Naga
+64	ノズチ	Nozuchi
+65	ハヌマーン	Hanuman
+66	テング	Tengu
+67	ジン	Djinn
+68	ハオカー	Haokah
+69	イソラ	Isora
+70	アプサラス	Apsaras
+71	キンナリー	Kinnari
+72	ケルベロス	Cerberus
+73	ドゥン	Dunn
+74	セルケト	Serqet
+75	オルトロス	Orthrus
+76	サキュバス	Succubus
+77	リリム	Lilim
+78	エンプーサ	Empusa
+79	ティターン	Titan
+80	ウベルリ	Ubelluris
+81	ツチグモ	Tsuchigumo
+82	ブッカブー	Bogle
+83	スダマ	Sudama
+84	コボルト	Kobold
+85	ノッカー	Knocker
+86	トロール	Troll
+87	ケルピー	Kelpie
+88	バンシー	Banshee
+89	ジャックランタン	Pyro Jack
+90	ジャックフロスト	Jack Frost
+91	ピクシー	Pixie
+92	ベリス	Berith
+93	フォルネウス	Forneus
+94	バフォメット	Baphomet
+95	エリゴール	Eligor
+96	ガギソン	Gagyson
+97	ウコバク	Ukobach
+98	ヤクシャ	Yaksha
+99	シュテンドウジ	Shuten-Douji
+100	ヤクシニー	Yakshini
+101	ハンニャ	Hannya
+102	アズミ	Azumi
+103	ボーグル	Bogle
+104	イヒカ	Ihika
+105	ダーキニー	Dakini
+106	ゴルゴン	Gorgon
+107	カリアッハベーラ	Cailleach Bheara
+108	ラミア	Lamia
+109	ハッグ	Hag
+110	ニャルラトホテプ	Nyarlathotep
+111	テスカトリポカ	Tezcatlipoca
+112	ナラギリ	Nalagiri
+113	フレスベルグ	Hresvelgr
+114	アンズー	Anzu
+115	グルル	Gurulu
+116	フリアイ	Furiae
+117	チョンチョン	Chonchon
+118	エキンム	Ekimmu
+119	サイクロプス	Cyclops
+120	ラクシャーサ	Rakshasa
+121	オーガ	Ogre
+122	オーク	Orc
+123	ブラックウイドウ	Black Widow
+124	ギュウキ	Gyuki
+125	ヌエ	Nue
+126	バイコーン	Bicorn
+127	ガルム	Garm
+128	コープス	Corpse
+129	ゾンビドッグ	Zombie Dog
+130	バジリスク	Basilisk
+131	タラスク	Tarasque
+132	ワイバーン	Wyvern
+133	コカトライス	Cockatrice
+134	ヴェータラ	Vetala
+135	ヤカー	Yaka
+136	グーラー	Ghoulah
+137	グール	Ghoul
+138	ガキ	Preta
+139	ブラックウーズ	Black Ooze
+140	スライム	Slime
+141	ターミネイター	Terminator
+142	ジエレーター	Zelator
+143	テンプルナイト	Temple Knight
+144	カメンヒジリ	Masked Sage
+145	アシュラ	Asura
+146	オンミョウジ	Onmyoji
+147	ルシファフロスト	Lucifrost
+148	ジャアクフロスト	Black Frost
+149	イデオフロスト	Ideo Frost
+150	アリス	Alice
+151	マーラ	Mara
+152	メタトロン	Metatron
+153	マック	Mack
+154	テリヤ	Teriya
+155	アドニス羽田	Adonis Haneda
+156	ツネ岡本	Tsune Okamoto
+157	ラーメド	Lamed
+158	ラーメド	Lamed
+159	ラーメド	Lamed
+160	ケンタ	Kenta
+161	メシア司祭	Messian Priest
+162	ガイア教祖	Gaean Founder
+163	ラーメド	Lamed
+164	ダミー	Dummy
+165	ダミー	Dummy
+166	ダミー	Dummy
+167	ブラフマーストラ	Brahmastra
+168	妖刀ニヒル	Nihil Blade
+169	ルナブレード	Luna Blade
+170	ソルブレード	Sol Blade
+171	クチナワの剣	Kuchinawa Sword
+172	デスブリンガー	Deathbringer
+173	練気の剣	Renki Sword
+174	小狐丸	Kogitsunemaru
+175	風神剣	Fujin Sword
+176	雷神剣	Raijin Sword
+177	古備前兼平	Kobizen Kanehira
+178	剛刀長道	Nagimichi
+179	仁王清綱	Nio Kiyotsuna
+180	紅雪左文字	Kosetsu Samonji
+181	妖刀村正	Muramasa
+182	無想正宗	Muso Masamune
+183	乾雲丸	Ken'unmaru
+184	坤竜丸	Konryumaru
+185	八束の剣	Yatsuka Sword
+186	天叢雲	Ame no Murakumo
+187	天沼矛	Ame no Nuboko
+188	天帝の剣	Heavenly Emperor
+189	ホゥアコン	Hua Khon
+190	タップスアン	Thap Suan
+191	パーホゥラット	Pahurat
+192	カムライターオ	Kamlaitao

@@ -1,0 +1,162 @@
+# SMT 20XX skill/magic names and descriptions: ID<TAB>JP<TAB>EN<TAB>DESC_EN
+# Follows official ATLUS English terminology where available.
+0	アギ	Agi	Deals light Fire damage to 1 foe.
+1	アギラオ	Agilao	Deals medium Fire damage to 1 foe.
+2	アギダイン	Agidyne	Deals heavy Fire damage to 1 foe.
+3	マハラギ	Maragi	Deals light Fire damage to all foes.
+4	マハラギオン	Maragion	Deals medium Fire damage to all foes.
+5	マハラギダイン	Maragidyne	Deals heavy Fire damage to all foes.
+6	ブフ	Bufu	Freezes 1 foe (FREEZE).
+7	ブフーラ	Bufula	Stronger version of Bufu.
+8	ブフダイン	Bufudyne	Stronger version of Bufula.
+9	マハーブフ	Mabufu	Bufu effect on all foes.
+10	マハブフーラ	Mabufula	Stronger version of Mabufu.
+11	マハブフダイン	Mabufudyne	Stronger version of Mabufula.
+12	ジオ	Zio	Shocks 1 foe with lightning (SHOCK).
+13	ジオンガ	Zionga	Stronger version of Zio.
+14	ジオダイン	Ziodyne	Stronger version of Zionga.
+15	マハジオ	Mazio	Zio effect on all foes.
+16	マハジオンガ	Mazionga	Stronger version of Mazio.
+17	マハジオダイン	Maziodyne	Stronger version of Mazionga.
+18	ザン	Zan	Strikes 1 foe with a shockwave.
+19	ザンマ	Zanma	Stronger version of Zan.
+20	ザンダイン	Zandyne	Stronger version of Zanma.
+21	マハザン	Mazan	Zan effect on all foes.
+22	マハザンマ	Mazanma	Stronger version of Mazan.
+23	マハザンダイン	Mazandyne	Stronger version of Mazanma.
+24	メギド	Megido	Deals non-elemental damage to all foes.
+25	メギドラ	Megidola	Stronger version of Megido.
+26	メギドラオン	Megidolaon	Stronger version of Megidola.
+27	ドルミナー	Dormina	Inflicts SLEEP on several foes.
+28	シバブー	Shibaboo	Inflicts BIND on several foes.
+29	プリンパ	Pulinpa	Inflicts PANIC on several foes.
+30	ハピルマ	Hapirma	Inflicts HAPPY on several foes.
+31	マリンカリン	Marin Karin	Inflicts CHARM on 1 foe.
+32	マカジャマ	Makajam	Inflicts CLOSE on several foes.
+33	ムド	Mudo	Curses 2 foes to instant death.
+34	ムドオン	Mudoon	Curses several foes to instant death.
+35	マハムド	Mamudo	Curses all foes to instant death.
+36	ハンマ	Hama	Banishes 2 foes with light power.
+37	ハマオン	Hamaon	Banishes several foes with light power.
+38	マハンマ	Mahama	Hama effect on all foes.
+39	タルンダ	Tarunda	Lowers foe Attack.
+40	ラクンダ	Rakunda	Lowers foe Defense.
+41	スクンダ	Sukunda	Lowers foe Hit/Evasion.
+42	デカジャ	Dekaja	Cancels all -kaja buffs.
+43	デクンダ	Dekunda	Cancels stat debuffs in battle.
+44	タルカジャ	Tarukaja	Raises party Attack.
+45	ラクカジャ	Rakukaja	Raises party Defense.
+46	スクカジャ	Sukukaja	Raises party Hit/Evasion.
+47	マカカジャ	Makakaja	Raises party Magic power.
+48	テトラジャ	Tetraja	Protects party from drain, Hama & Mudo.
+49	マカラカーン	Makarakarn	Reflects magic attacks for 1 turn.
+50	テトラカーン	Tetrakarn	Reflects physical attacks for 1 turn.
+51	ディア	Dia	Slightly restores 1 ally's HP.
+52	ディアラマ	Diarama	Restores 1 ally's HP.
+53	ディアラハン	Diarahan	Fully restores 1 ally's HP.
+54	メディア	Media	Slightly restores party HP.
+55	メディラマ	Mediarama	Restores party HP.
+56	メディアラハン	Mediarahan	Fully restores party HP.
+57	パトラ	Patra	Cures light ailments on 1 ally.
+58	ペンパトラ	Penpatra	Cures light ailments on all allies.
+59	ポズムディ	Posumudi	Cures POISON on 1 ally.
+60	パララディ	Paraladi	Cures PALYZE on 1 ally.
+61	ペトラディ	Petradi	Cures STONE on 1 ally.
+62	カルムディ	Charmdi	Cures CHARM on 1 ally.
+63	リカーム	Recarm	Revives 1 ally from DEAD/DYING.
+64	サマリカーム	Samarecarm	Revives 1 ally from DEAD/DYING.
+65	リカームドラ	Recarmdra	Fully heals party; caster dies.
+66	マッパー	Mapper	Shows the map around the party.
+67	トラフーリ	Trafuri	Escape from battle (no bosses).
+68	エストマ	Estoma	Prevents weaker foe encounters.
+69	サバトマ	Sabbatma	Summon 1 COMP demon without MAG cost.
+70	ネクロマ	Necroma	Bring a DEAD demon into battle.
+71	リフトマ	Liftoma	Prevents damage zone damage.
+72	パララアイ	Paralyze Eye	Inflicts PALYZE on 1 foe.
+73	ペトラアイ	Petrify Eye	Inflicts STONE on 1 foe.
+74	ヘルズアイ	Hell's Eye	Inflicts DEAD on 1 foe.
+75	バエルの呪い	Bael's Curse	Inflicts FLY on 1 foe.
+76	セクシーダンス	Sexy Dance	Inflicts CHARM on several foes.
+77	ハッピーダンス	Happy Dance	Inflicts HAPPY on all foes.
+78	幸せの歌	Happy Song	Inflicts HAPPY on all foes.
+79	子守歌	Lullaby	Inflicts SLEEP on all foes.
+80	パニックボイス	Panic Voice	Inflicts PANIC on all foes.
+81	バインドボイス	Bind Voice	Inflicts BIND on all foes.
+82	吸血	Vampirism	Inflicts BAT on 1 foe.
+83	ファイアブレス	Fire Breath	Fire attack on several foes.
+84	アイスブレス	Ice Breath	Ice attack on several foes.
+85	毒ガスブレス	Poison Breath	Attacks & inflicts POISON on several foes.
+86	電撃	Electric Shock	Electric attack on several foes.
+87	魔界の調べ	Makajama Tune	Inflicts CLOSE on all foes.
+88	ドロップボイス	Drop Voice	Inflicts SLEEP on all foes.
+89	ランディヘイズ	Randi Haze	Inflicts CHARM on all foes.
+90	ソルスマッシュ	Sol Smash	Non-elemental damage to all foes.
+91	悪魔のキス	Devil's Kiss	Energy Drain: lowers female level by 1.
+92	デビルスマイル	Devil Smile	Energy Drain: lowers human level by 1.
+93	フォッグブレス	Fog Breath	Halves all foes' Hit rate.
+94	パワーブレス	Power Breath	Raises party Attack & Hit rate.
+95	ダークブレス	Dark Breath	Raises party Defense & Magic power.
+96	水の壁	Wall of Water	Nullifies Fire magic with a shield.
+97	炎の壁	Wall of Fire	Nullifies Ice magic with a shield.
+98	天罰	Divine Wrath	1/8 HP dmg to foes of different align.
+99	デスタッチ	Death Touch	Drains HP from a foe.
+100	悪魔のキス	Devil's Kiss	Energy Drain: lowers male level by 1.
+101	ランダマイザ	Debilitate	Tarunda + Rakunda + Sukunda effect.
+102	ワイヤーブレス	Wire Breath	Inflicts PALYZE on low-Ag targets.
+103	ソルクラスター	Sol Cluster	Inflicts DEAD on low-Ma targets.
+104	噛みつき	Bite	Bites 1 foe.
+105	毒噛みつき	Poison Bite	Bites & inflicts POISON on 1 foe.
+106	麻痺噛みつき	Paralyze Bite	Bites & inflicts PALYZE on 1 foe.
+107	石化噛みつき	Stone Bite	Bites & inflicts STONE on 1 foe.
+108	魅惑噛みつき	Charm Bite	Bites & inflicts CHARM on 1 foe.
+109	引っかき	Scratch	Scratches 2 foes.
+110	毒引っかき	Poison Scratch	Scratches & poisons 2 foes.
+111	麻痺引っかき	Paralyze Claw	Scratches & paralyzes 2 foes.
+112	毒針	Poison Needle	Fires a needle to POISON 1 foe.
+113	麻痺針	Stun Needle	Fires needles to PALYZE several foes.
+114	巻きつき	Coiling	Coils around & binds 1 foe.
+115	風神撃	Fujin Strike	Damages & FREEZEs all foes.
+116	雷神撃	Raijin Strike	Damages & SHOCKs all foes.
+117	羽ばたき	Flap	Deals damage to all foes.
+118	九十九針	99 Needles	Deals damage to several foes.
+119	体当たり	Tackle	Rams into a foe for damage.
+120	暴れまくり	Rampage	Deals damage to all foes.
+121	押し潰し	Crush	Crushes several foes.
+122	なぎ払い	Sweep	Deals damage to all foes.
+123	消化液	Digestive Acid	Attacks & POISONs 1 foe.
+124	ヘルズフィスト	Hell's Fist	Punches 1 foe for damage.
+125	バイナックル	Bi-Knuckle	Stronger punch on 1 foe.
+126	鉄拳パンチ	Iron Fist	Punches several foes.
+127	アカシャアーツ	Akasha Arts	Fist attack on all foes.
+128	ヒールドロップ	Heel Drop	Kicks 1 foe for damage.
+129	イナズマキック	Lightning Kick	Stronger kick on 1 foe.
+130	飛び蹴り	Flying Kick	Kicks several foes.
+131	狙い撃ち	Snipe	Gun attack on 1 foe.
+132	連射撃ち	Rapid Fire	Gun attack on several foes.
+133	散弾撃ち	Scattershot	Gun attack on all foes.
+134	だるま返し	Daruma Slash	Low sweeping slash at 1 foe.
+135	冥界破	Hades Cleave	Cleaves several foes & space itself.
+136	回転斬り	Spin Slash	Spinning slash on several foes.
+137	菩薩掌	Bodhisattva	Double-palm strike on 1 foe.
+138	ハンマーパンチ	Hammer Punch	Downward fist slam on several foes.
+139	雷霆蹴り	Thunder Kick	Lightning dive-kick on 2 foes.
+140	バルカンキック	Vulcan Kick	Spinning horizontal kick on several.
+141	ヒートウェイブ	Heat Wave	Sword skill on several foes.
+142	デスバウンド	Deathbound	Sword shockwave on several foes.
+143	ヘルファング	Hell Fang	Roaring sword-pressure strike on 1 foe.
+144	メガストライク	Mega Strike	Ultimate sword strike on several foes.
+145	デストリングス	Death Strings	Attacks & BINDs all foes.
+146	ニードルテイル	Needle Tail	Attacks & POISONs all foes.
+147	メガトンプレス	Megaton Press	Crushes several foes.
+148	烈風波	Gale Wave	Gust that damages & inflicts PALYZE.
+149	邪気の左手	Evil Left Hand	
+150	欲望の右手	Greedy Right	
+151	自爆	Self-Destruct	
+152	吸い付き	Cling	
+153	休む	Rest	
+154	大殺斬	Great Slash	
+155	邪神の牙	Evil Fang	
+156	闇の雄叫び	Dark Howl	
+157	守る	Guard	
+158	逃げる	Flee	
+159	仲間を呼ぶ	Call Ally	
