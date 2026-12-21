@@ -1,0 +1,442 @@
+# SMT 20XX system/UI strings (knjtxt.bin): ID<TAB>JP<TAB>EN
+0	メッセージを通常の速さで表示します	Display messages at normal speed.
+1	メッセージをウェイトなしで表示します	Display messages instantly.
+2	攻撃エフェクトを表示します	Show attack animations.
+3	攻撃エフェクトを非表示にします	Hide attack animations.
+4	振動をＯＮにします	Turn vibration ON.
+5	振動をＯＦＦにします	Turn vibration OFF.
+6	剣・銃・通常攻撃を繰り返します	Repeat sword, gun & normal attacks.
+7	前回の行動を繰り返します	Repeat the previous action.
+8	アイテム・ＭＰ切れで攻撃します	Attack when out of items/MP.
+9	前回の行動を繰り返します	Repeat the previous action.
+10	アイテム・ＭＰ切れで防御します	Guard when out of items/MP.
+11	画面上を北に固定して表示します	Keep North at the top of the map.
+12	進行方向を上にして表示します	Rotate map to face your direction.
+13	アイテムを使用して自動回復します	Auto-heal using items.
+14	魔法のみを使用して自動回復します	Auto-heal using magic only.
+15	ウインドウ表示の半透明有り	Semi-transparent windows ON.
+16	ウインドウ表示の半透明無し	Semi-transparent windows OFF.
+17	ウインドウカラー１	Window Color 1
+18	ウインドウカラー２	Window Color 2
+19	ウインドウカラー３	Window Color 3
+20	ウインドウカラー４	Window Color 4
+21	サウンドのボリュームを設定します	Adjust the sound volume.
+22	？	?
+23	ＣＯＮＦＩＧ画面を終了します	Exit the CONFIG screen.
+24	予備	Spare
+25	予備	Spare
+26	－－－－－－－－	--------
+27	位置変えをしてください	Select positions to swap.
+28	誰の魔法を使いますか？	Use whose magic?
+29	どの魔法を使いますか？	Use which spell?
+30	残りポイント	Points Left
+31	誰のステータスを見ますか？	View whose status?
+32	誰を呼び出しますか？	Summon whom?
+33	誰を戻しますか？	Return whom?
+34	誰を外しますか？	Dismiss whom?
+35	どこに呼び出しますか？	Summon to which slot?
+36	誰に使いますか？	Use on whom?
+37	まずは１体目だ	First, pick demon #1.
+38	そして２体目だ	Now pick demon #2.
+39	出来上がる仲魔は・・・	The resulting demon is...
+40	では　合体させるぞ	Let's begin the fusion.
+41	ＳＡＶＥ	SAVE
+42	ＬＯＡＤ	LOAD
+43	ＮＯ　ＤＡＴＡ	NO DATA
+44	選択するとサーバーと通信します	Connects to the server.
+45	イベントビット	Event Bits
+46	デビアナビット	Analyze Bits
+47	キャラクター操作	Character Edit
+48	仲魔ストック	Demon Stock
+49	アイテム操作	Item Edit
+50	ＭＯＯＮ操作	MOON Edit
+51	マッカ操作	Macca Edit
+52	ＭＡＧ操作	MAG Edit
+53	３Ｄマップ（座標で選択）	3D Map (by coords)
+54	サウンド	Sound
+55	戦闘	Battle
+56	マッパー	Mapper
+57	悪魔グラフィック確認	Demon Sprite Viewer
+58	ランダム固定	Fixed Random
+59	名前	Name
+60	属性	Align
+61	属性値	Align Val
+62	レベル	Level
+63	経験値	EXP
+64	ＨＰ	HP
+65	ＨＰＭ	Max HP
+66	ＭＰ	MP
+67	ＭＰＭ	Max MP
+68	力	St
+69	知	In
+70	魔	Ma
+71	体	Vi
+72	速	Ag
+73	運	Lu
+74	ＤＥＡＤ	DEAD
+75	ＵＮＤＥＡＤ	UNDEAD
+76	ＳＴＯＮＥ	STONE
+77	ＰＡＬＹＺＥ	PALYZE
+78	ＦＬＹ	FLY
+79	ＢＡＴ	BAT
+80	ＣＨＡＲＭ	CHARM
+81	ＦＲＥＥＺＥ	FREEZE
+82	ＳＨＯＣＫ	SHOCK
+83	ＳＬＥＥＰ	SLEEP
+84	ＢＩＮＤ	BIND
+85	ＰＡＮＩＣ	PANIC
+86	ＨＡＰＰＹ	HAPPY
+87	ＰＯＩＳＯＮ	POISON
+88	ＣＬＯＳＥ	CLOSE
+89	ＣＵＲＳＥ	CURSE
+90	曲停止	Stop BGM
+91	ＢＧＭ０１	BGM 01
+92	ＢＧＭ０２	BGM 02
+93	ＢＧＭ０３	BGM 03
+94	ＢＧＭ０４	BGM 04
+95	ＢＧＭ０５	BGM 05
+96	ＢＧＭ０６	BGM 06
+97	ＢＧＭ０７	BGM 07
+98	ＢＧＭ０８	BGM 08
+99	ＢＧＭ０９	BGM 09
+100	ＢＧＭ１０	BGM 10
+101	ＢＧＭ１１	BGM 11
+102	ＢＧＭ１２	BGM 12
+103	ＢＧＭ１３	BGM 13
+104	ＢＧＭ１４	BGM 14
+105	ＢＧＭ１５	BGM 15
+106	ＢＧＭ１６	BGM 16
+107	ＢＧＭ１７	BGM 17
+108	ＢＧＭ１８	BGM 18
+109	ＢＧＭ１９	BGM 19
+110	ＳＥ０１	SE 01
+111	ＳＥ０２	SE 02
+112	ＳＥ０３	SE 03
+113	ＳＥ０４	SE 04
+114	ＳＥ０５	SE 05
+115	ＳＥ０６	SE 06
+116	ＳＥ０７	SE 07
+117	ＳＥ０８	SE 08
+118	ＳＥ０９	SE 09
+119	ＳＥ１０	SE 10
+120	ＳＥ１１	SE 11
+121	ＳＥ１２	SE 12
+122	ＳＥ１３	SE 13
+123	ＳＥ１４	SE 14
+124	ＳＥ１５	SE 15
+125	ＳＥ１６	SE 16
+126	ＳＥ１７	SE 17
+127	ＳＥ１８	SE 18
+128	？	?
+129	ＣＯＮＦＩＧ	CONFIG
+130	誰にアイテムを使いますか？	Use item on whom?
+131	誰に魔法を使いますか？	Cast magic on whom?
+132	みんな一生懸命闘っている	Everyone is fighting hard.
+133	ＯＮ	ON
+134	ＯＦＦ	OFF
+135	悪魔名：	Demon: 
+136	出現数：	Count: 
+137	攻撃：	Atk: 
+138	通常処理	Normal
+139	そのエリア敵ランダム	Area Random
+140	どの悪魔と合体させるのじゃ	Fuse with which demon?
+141	装備属性	Equip Align
+142	どのアイテムと交換するの？	Exchange for which item?
+143	攻撃	Atk
+144	命中	Hit
+145	防御	Def
+146	回避	Eva
+147	魔法威力	Mag Pow
+148	魔法効果	Mag Eff
+149	攻撃回数	Hits
+150	追加効果	Effect
+151	力	St
+152	知	In
+153	魔	Ma
+154	体	Vi
+155	速	Ag
+156	運	Lu
+157	能力修正	Stat Bonus
+158	習得魔法	Spells
+159	相性	Affinity
+160	性別	Gender
+161	装備を変更します	Change equipment.
+162	ＣＯＭＰ作動	Open the COMP.
+163	魔法を使用します	Cast a spell.
+164	アイテムを使用／整頓／破棄します	Use, sort, or discard items.
+165	詳細ステータスを表示します	View detailed status.
+166	隊列を変更します	Change party order.
+167	ＣＯＭＰ内の悪魔を召喚します	Summon a demon from the COMP.
+168	仲魔をＣＯＭＰ内に戻します	Return a demon to the COMP.
+169	仲魔をパーティーから外します	Dismiss a demon from the party.
+170	ＭＡＰを表示します	Display the MAP.
+171	倒した悪魔を分析します	Analyze defeated demons.
+172	パーティー全員を自動回復します	Auto-heal the entire party.
+173	種族別に並べて表示します	Sort demons by race.
+174	５０音順に並べて表示します	Sort demons alphabetically.
+175	レベル順に並べて表示します	Sort demons by level.
+176	属性別に並べて表示します	Sort demons by alignment.
+177	戦闘を開始します	Start the battle.
+178	悪魔と会話します	Talk to a demon.
+179	戦闘から逃げ出します	Flee from battle.
+180	オートバトルを開始します	Start auto-battle.
+181	通常攻撃をします	Perform a normal attack.
+182	防御します	Guard against attacks.
+183	ゲーム内容をセーブします	Save your game.
+184	セーブデータをロードします	Load a saved game.
+185	設定メニューを起動します	Open settings menu.
+186	タイトル画面に戻ります	Return to the title screen.
+187	どの悪魔をアナライズしますか？	Analyze which demon?
+188	どのアイテムを使いますか？	Use which item?
+189	どのアイテムを捨てますか？	Discard which item?
+190	整頓中…	Sorting...
+191	整頓終了	Sorted!
+192	アイテムを使用します	Use an item.
+193	アイテムを整頓します	Sort items.
+194	アイテムを破棄します	Discard an item.
+195	剣で攻撃します	Attack with sword.
+196	特殊攻撃をします	Use a special attack.
+197	戦闘設定を行います	Change battle settings.
+198	攻撃エフェクトの設定を行います	Toggle attack effects.
+199	メッセージのスピードを設定します	Set message speed.
+200	オートバトルの設定を行います	Set auto-battle mode.
+201	特になし	None
+202	　	 
+203	火炎に強い	Strong vs Fire
+204	　	 
+205	氷結に強い	Strong vs Ice
+206	　	 
+207	電撃に強い	Strong vs Elec
+208	　	 
+209	衝撃に強い	Strong vs Force
+210	　	 
+211	精神攻撃・呪いに	Slightly strong vs
+212	やや強い	Mind & Curse
+213	物理攻撃にやや強い	Strong-ish vs Phys
+214	　	 
+215	物理攻撃・電撃に	Slightly strong vs
+216	やや強い	Phys & Elec
+217	火炎・氷結にやや強い	Strong-ish vs Fire/Ice
+218	　	 
+219	精神攻撃をはね返す	Reflects Mind
+220	　	 
+221	物理攻撃をはね返す	Reflects Phys
+222	　	 
+223	火炎を吸収・氷結に	Drains Fire, weak
+224	弱い	to Ice
+225	電撃を吸収	Drains Elec
+226	　	 
+227	火炎・氷結をはね返す	Reflects Fire & Ice
+228	　	 
+229	破魔・呪いなどを	Reflects Light &
+230	はね返す	Curse
+231	どの攻撃にもやや強い	Resists most attacks
+232	　	 
+233	ガン以外の物理攻撃に	Strong vs non-gun
+234	強い	physical attacks
+235	火炎・氷結に弱い	Weak to Fire & Ice
+236	　	 
+237	電撃吸収・衝撃を	Drains Elec, reflects
+238	はね返す	Force
+239	火炎・氷結・電撃に	Strong vs Fire, Ice,
+240	強い	and Elec
+241	破魔・火炎に弱い	Weak to Light & Fire
+242	　	 
+243	ガンが効かないが	Nulls Gun, weak
+244	破魔に弱い	to Light
+245	剣・火炎・衝撃のみ	Hit only by Sword,
+246	効く	Fire & Force
+247	物理攻撃に強い	Strong vs Phys
+248	　	 
+249	火炎を吸収・氷結に	Drains Fire, weak
+250	弱い	to Ice
+251	火炎をはね返すが	Reflects Fire, weak
+252	氷結に弱い	to Ice
+253	火炎を吸収・氷結に	Drains Fire, weak
+254	弱い	to Ice
+255	氷結をはね返すが	Reflects Ice, weak
+256	火炎に弱い	to Fire
+257	電撃をはね返すが	Reflects Elec, weak
+258	氷結に弱い	to Ice
+259	魔法にはやや強いが	Resists Magic, weak
+260	呪いに弱い	to Curse
+261	火炎・破魔以外の	Resists Magic except
+262	魔法は効きにくい	Fire & Light
+263	剣攻撃は効かないが	Nulls Sword, weak
+264	呪いに弱い	to Curse
+265	電撃に弱い	Weak to Elec
+266	　	 
+267	電撃を吸収	Drains Elec
+268	　	 
+269	魔法に強い	Strong vs Magic
+270	　	 
+271	魔法を吸収	Drains Magic
+272	　	 
+273	技を返される	Reflects skills
+274	　	 
+275	悪魔の攻撃に強く	Resists demon atk,
+276	破魔をはね返す	reflects Light
+277	魔法をはね返す	Reflects Magic
+278	　	 
+279	呪いが一切効かない	Nulls all Curse
+280	　	 
+281	物理攻撃がほとんど	Almost immune to
+282	効かない	physical attacks
+283	攻撃魔法に弱い	Weak to atk magic
+284	　	 
+285	氷結吸収・火炎に弱い	Drains Ice, weak Fire
+286	　	 
+287	火炎吸収で毒などに	Drains Fire, resists
+288	強い	Poison
+289	呪いをはね返し	Reflects Curse,
+290	毒などに強い	resists Poison
+291	破魔・呪いをはね返す	Reflects Light/Curse
+292	　	 
+293	精神に強く	Resists Mind,
+294	火炎をはね返す	reflects Fire
+295	氷結・呪いなどを	Reflects Ice &
+296	はね返す	Curse
+297	氷結のみ効く	Weak only to Ice
+298	　	 
+299	ガン・火炎に弱く	Weak to Gun/Fire,
+300	氷結をはね返す	reflects Ice
+301	温度差・衝撃・呪いを	Reflects Fire/Ice,
+302	はね返す	Force & Curse
+303	剣をはね返す	Reflects Sword
+304	　	 
+305	ガンをはね返す	Reflects Gun
+306	　	 
+307	衝撃・火炎をはね返す	Reflects Force/Fire
+308	　	 
+309	剣・火炎・衝撃は効く	Hit by Sword/Fire/Force
+310	　	 
+311	解析不能	Unanalyzable
+312	　	 
+313	解析不能	Unanalyzable
+314	　	 
+315	解析不能	Unanalyzable
+316	　	 
+317	解析不能	Unanalyzable
+318	　	 
+319	解析不能	Unanalyzable
+320	　	 
+321	解析不能	Unanalyzable
+322	　	 
+323	解析不能	Unanalyzable
+324	　	 
+325	解析不能	Unanalyzable
+326	　	 
+327	解析不能	Unanalyzable
+328	　	 
+329	解析不能	Unanalyzable
+330	　	 
+331	解析不能	Unanalyzable
+332	　	 
+333	解析不能	Unanalyzable
+334	　	 
+335	解析不能	Unanalyzable
+336	　	 
+337	解析不能	Unanalyzable
+338	　	 
+339	解析不能	Unanalyzable
+340	　	 
+341	ノーマル	Normal
+342	　対火炎	vs Fire
+343	　対氷結	vs Ice
+344	　対電撃	vs Elec
+345	　対衝撃	vs Force
+346	対サイコ	vs Mind
+347	　対物理	vs Phys
+348	対電／衝	vs E/F
+349	対火／氷	vs F/I
+350	反サイコ	Refl Mind
+351	　反物理	Refl Phys
+352	　吸火炎	Drain Fire
+353	　吸電撃	Drain Elec
+354	魔性防具	Demon Armor
+355	神聖防具	Holy Armor
+356	　全対応	All-Around
+357	認証中	Authenticating...
+358	グラフィック登録中	Loading graphics...
+359	データ登録中	Loading data...
+360	このゲームはフィクションであり	This game is a work of fiction.
+361	登場する人物や集団は実在の個人	Any resemblance to real persons
+362	および団体とは一切関係ありません	or organizations is coincidental.
+363	？？？？？？？？	????????
+364	合体不可	Cannot fuse
+365	攻撃：	Atk: 
+366	命中：	Hit: 
+367	回避：	Eva: 
+368	攻撃回数：	Hits: 
+369	追加効果：	Effect: 
+370	能力修正：	Bonus: 
+371	修得魔法：	Spells: 
+372	誰を回復させるのじゃ？	Who should I heal?
+373	防御：	Def: 
+374	回避：	Eva: 
+375	相性：	Affinity: 
+376	どの宝石にしますか？	Which gem would you like?
+377	何を買いますか？	What would you like to buy?
+378	どれにするのだ？	Which one do you want?
+379	何を売りますか？	What would you like to sell?
+380	何を売るのだ？	What are you selling?
+381	いくつにしますか？	How many would you like?
+382	いくつにするのだ？	How many do you want?
+383	いくつにしますか？	How many would you like?
+384	いくつにするのだ？	How many do you want?
+385	誰を回復しますか？	Who shall I heal?
+386	誰を回復するのだ？	Who needs healing?
+387	誰を治療しますか？	Who shall I cure?
+388	誰を治療するのだ？	Who needs curing?
+389	誰の呪いを解きますか？	Whose curse shall I lift?
+390	誰の呪いを解くのだ？	Whose curse do I lift?
+391	誰を復活させますか？	Who shall I revive?
+392	誰を復活させるのだ？	Who do I bring back?
+393	所持数	Owned
+394	治療費	Fee
+395	アァそう　どの宝石と換えるの？	Oh? Which gem are you trading?
+396	２つ目の宝石を出してよ？	Show me the second gem?
+397	交換品	Trade Item
+398	交換精霊	Trade Elem
+399	ＮＯＴＨＩＮＧ	NOTHING
+400	ファイルを選んでください	Select a file.
+401	どの特技を使いますか？	Use which skill?
+402	剣で攻撃します	Attack with sword.
+403	銃で攻撃します	Attack with gun.
+404	ＬＡＷ	LAW
+405	ＮＥＵＴＲＡＬ	NEUTRAL
+406	ＣＨＡＯＳ	CHAOS
+407	１本目はどれじゃ？	Which is the first sword?
+408	２本目はどれじゃ？	Which is the second sword?
+409	どの悪魔と合体させるのじゃ？	Fuse with which demon?
+410	ひらがな	Hira
+411	カタカナ	Kata
+412	英数字	ABC
+413	進む	Next
+414	戻る	Back
+415	消去	Del
+416	終了	Done
+417	名前を入力してください	Enter a name.
+418	誰が買い物をしますか？	Who is shopping?
+419	ダウンタウン	Downtown
+420	旧地下街	Old Underground
+421	旧地下街・東地区	Old UG: East
+422	旧地下街・南地区	Old UG: South
+423	旧地下街・西地区	Old UG: West
+424	旧地下街・北地区	Old UG: North
+425	旧ウエノ	Old Ueno
+426	センター	Center
+427	どこに転送しますか？	Teleport where?
+428	ビストロアングリ	Bistro Angry
+429	ハローイエロー	Hello Yellow
+430	テンプルコーヒー	Temple Coffee
+431	ブレインシェイク	Brain Shake
+432	ママーンミルク	Maman Milk
+433	マジカルンＤ	Magicaln D
+434	キングマッスル	King Muscle
+435	トニーウォーター	Tony Water
+436	清涼飲料水	Soft Drink
+437	では　ご注文をどうぞ	Please place your order.
+438	誰が飲みますか？	Who is drinking?
+439	装備種別	Equip Type
+440	　	 
