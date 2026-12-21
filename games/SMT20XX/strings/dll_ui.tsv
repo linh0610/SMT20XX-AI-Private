@@ -1,0 +1,33 @@
+# Shin Megami Tensei 20XX remaining DLL UI, keyboard, ranking, error, and missed line strings: ID<TAB>JP<TAB>EN
+0	「{0}」で宜しいですか？	Use "{0}"?
+1	削除	Del
+2	決定	OK
+3	漢字	Kanji
+4	ひら	Hira
+5	カナ	Kana
+6	英数	ABC
+7	半ｶﾅ	H-Kana
+8	数字	123
+9	ランキング	Ranking
+10	ランキング2	Ranking 2
+11	ランキング3	Ranking 3
+12	フルスクリーン	Fullscreen
+13	通信エラー	Network Error
+14	通信設定をご確認ください	Please check your network settings
+15	会員未登録です	Not registered as a member
+16	メガテンαのサイトで会員登録してください	Please register on the Megaten Alpha site
+17	通信エラーが発生しました	A network error occurred
+18	找不到 Button.	Button not found.
+19	找不到 Toggle.	Toggle not found.
+20	こんにちは日本チルドレンchildren	Hello Japan children
+21	抽選ができませんでした	Draw failed
+22	引数'start'は1以上でなければなりません。	Argument 'start' must be at least 1.
+23	引数'len'は0以上でなければなりません。	Argument 'len' must be at least 0.
+24	"が不正	Invalid "
+25	<color="yellow">StFontで描画できない文字が渡されました。必要に応じて置き換えをして下さい。</color> パラメータ文字列=[	<color="yellow">StFont received an unrenderable character. Replace as needed.</color> param=[
+26	], 対象文字=[	], char=[
+27	], 文字コード=	], code=
+28	アーカイブスタイトル	Archives Title
+29	リリース：20XX年XX月\nジャンル：XXXXXXXゲーム\nXXXXXXXXXXXXXXXXXXXXXXXXX	Release: XX/20XX\nGenre: XXXXXXX Game\nXXXXXXXXXXXXXXXXXXXXXXXXX
+30	マダムを葬る術、そしてその時をな！	the means to end Madam, and the time to strike!
+31	あああ	AAA

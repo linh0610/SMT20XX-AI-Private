@@ -10,7 +10,7 @@
 
 | # | Game | Status | Current Phase | Next Resume Pointer | Email Sent |
 |---|---|---|---|---|---|
-| 1 | `SMT20XX` | `done` | **Complete (`v0.3.0`)!** Null-byte padding + typewriter fix verified (`190/190` playtest lines matched); 2,814 rows / 3,980 keys deployed & pushed (`082463f`). | Ready to play via `Launch_SMT20XX_EN.bat` | No |
+| 1 | `SMT20XX` | `done` | **Complete (`v0.3.0`)!** Added `skills_desc` (142), `story_extra` (122), `dll_ui` (32) -> **0 missing** demons/skills/knjtxt/asctxt/dll/clean items, **0 JP left in EN**. | Ready to play via `Launch_SMT20XX_EN.bat` | No |
 | 2 | `LastBibleTestament` | `done` | **5,452 entries** (0 missing `SCB001`, 0 missing `dll_strings`, 0 JP left in EN). Includes `ui_battle` (497) + `dll_ui` (38). `LB1EN.dll v0.3.0`. | Ready via `Launch_LB1_EN.bat` | No |
 | 3 | `LastBibleTestament2` | `done` | **12,535 entries** (0 missing `SCB001`, 0 missing `dll_strings`, 0 real JP left in EN). Includes `ui_battle` (730) + `dll_ui` (32) + `debug_menu` (63). `LB2EN.dll v0.3.0`. | Ready via `Launch_LB2_EN.bat` | No |
 | 4 | `LastBibleTestament3` | `in_progress` | **1,432 entries** (501 menu/battle/negotiation `ui_battle` + `names_demon` 158, `names_item` 378, `names_skill` 258, `locations` 44, `ui_extra` 32, `ui` 61). **`LB3EN.dll v0.3.0`**. | Swarm `SCB001` story (`0000–5823`) | No |

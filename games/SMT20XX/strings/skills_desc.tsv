@@ -1,0 +1,143 @@
+# Shin Megami Tensei 20XX skill descriptions: ID<TAB>JP<TAB>EN
+0	敵１体を火炎で焼く	Burns 1 foe with fire.
+1	アギの強化版	Stronger version of Agi.
+2	アギラオの強化版	Stronger version of Agilao.
+3	敵全体にアギの効果	Agi effect on all foes.
+4	マハラギの強化版	Stronger version of Maragi.
+5	マハラギオンの強化版	Stronger version of Maragion.
+6	敵１体を凍結させて   ＦＲＥＥＺＥ状態にする	Freezes 1 foe and inflicts FREEZE.
+7	ブフの強化版	Stronger version of Bufu.
+8	ブフーラの強化版	Stronger version of Bufula.
+9	敵全体にブフの効果	Bufu effect on all foes.
+10	マハーブフの強化版	Stronger version of Mabufu.
+11	マハブフーラの強化版	Stronger version of Mabufula.
+12	雷を落として敵１体を  ＳＨＯＣＫ状態にする	Strikes 1 foe with lightning; inflicts SHOCK.
+13	ジオの強化版	Stronger version of Zio.
+14	ジオンガの強化版	Stronger version of Zionga.
+15	敵全体にジオの効果	Zio effect on all foes.
+16	マハジオの強化版	Stronger version of Mazio.
+17	マハジオンガの強化版	Stronger version of Mazionga.
+18	敵１体に衝撃波をぶつける	Strikes 1 foe with a shockwave.
+19	ザンの強化版	Stronger version of Zan.
+20	ザンマの強化版	Stronger version of Zanma.
+21	敵全体にザンの効果	Zan effect on all foes.
+22	マハザンの強化版	Stronger version of Mazan.
+23	マハザンマの強化版	Stronger version of Mazanma.
+24	敵全体に無属性の    ダメージを与える	Deals non-elemental damage to all foes.
+25	メギドの強化版	Stronger version of Megido.
+26	メギドラの強化版	Stronger version of Megidola.
+27	敵数体を        ＳＬＥＥＰ状態にする	Inflicts SLEEP on several foes.
+28	敵数体を        ＢＩＮＤ状態にする	Inflicts BIND on several foes.
+29	敵数体を        ＰＡＮＩＣ状態にする	Inflicts PANIC on several foes.
+30	敵数体を        ＨＡＰＰＹ状態にする	Inflicts HAPPY on several foes.
+31	敵１体を        ＣＨＡＲＭ状態にする	Inflicts CHARM on 1 foe.
+32	敵数体を        ＣＬＯＳＥ状態にする	Inflicts CLOSE on several foes.
+33	敵２体を呪い殺す	Curses 2 foes to instant death.
+34	敵数体を呪い殺す	Curses several foes to instant death.
+35	敵全体を呪い殺す	Curses all foes to instant death.
+36	敵２体を破魔の力で   昇天させる	Banishes 2 foes with light power.
+37	敵数体を破魔の力で   昇天させる	Banishes several foes with light power.
+38	敵全体にハンマの効果	Hama effect on all foes.
+39	敵の攻撃力を下げる	Lowers foe Attack.
+40	敵の防御力を下げる	Lowers foe Defense.
+41	敵の命中率を下げる	Lowers foe Hit rate.
+42	全てのカジャ系の効果を 失わせる	Cancels all -kaja buff effects.
+43	戦闘中に下げられた能力を回復する	Restores stats lowered during battle.
+44	味方全員の攻撃力を上げる	Raises all allies' Attack.
+45	味方全員の防御力を上げる	Raises all allies' Defense.
+46	味方全員の命中率を上げる	Raises all allies' Hit rate.
+47	味方全員の魔法威力を  上げる	Raises all allies' Magic power.
+48	味方全員をエナジードレイン・破魔・呪殺から防ぐ	Shields party from Energy Drain, Hama & Mudo.
+49	敵の魔法攻撃を     １ターンの間はね返す	Reflects enemy magic attacks for 1 turn.
+50	敵の物理攻撃を     １ターンの間はね返す	Reflects enemy physical attacks for 1 turn.
+51	味方１人のＨＰを    少し回復する	Slightly restores 1 ally's HP.
+52	味方１人のＨＰを回復	Restores 1 ally's HP.
+53	味方１人のＨＰを    ＭＡＸまで回復する	Restores 1 ally's HP to MAX.
+54	味方全員のＨＰを    少し回復する	Slightly restores all allies' HP.
+55	味方全員のＨＰを回復	Restores all allies' HP.
+56	味方全員のＨＰを    ＭＡＸまで回復する	Restores all allies' HP to MAX.
+57	味方１人の軽いステータス異常を回復する	Cures minor status ailments on 1 ally.
+58	味方全員の軽いステータス異常を回復する	Cures minor status ailments on all allies.
+59	味方１人のＰＯＩＳＯＮ 状態を回復する	Cures POISON on 1 ally.
+60	味方１人のＰＡＬＹＺＥ 状態を回復する	Cures PALYZE on 1 ally.
+61	味方１人のＳＴＯＮＥ  状態を回復する	Cures STONE on 1 ally.
+62	味方１人のＣＨＡＲＭ  状態を回復する	Cures CHARM on 1 ally.
+63	味方１人のＤＥＡＤ   ＤＹＩＮＧを回復する	Revives 1 ally from DEAD or DYING.
+64	味方全員のＨＰをＭＡＸまで回復するが使用者は死亡	Restores party HP to MAX, but caster dies.
+65	パーティ周辺のマップを 表示する	Displays the map around the party.
+66	戦闘から脱出できる   ボスとの戦闘時は効果なし	Escape from battle. No effect on bosses.
+67	自分よりレベルの低い敵の出現をおさえる	Suppresses encounters with weaker foes.
+68	￡を使わずにＣＯＭＰの 仲魔を１体召喚できる	Summons 1 COMP demon without using MAG.
+69	ＤＥＡＤ状態の仲魔を  戦闘に参加させる	Brings a DEAD demon into battle.
+70	ダメージゾーンで    ダメージを受けない	Prevents damage from damage zones.
+71	敵１体をＰＡＬＹＺＥ  状態にする	Inflicts PALYZE on 1 foe.
+72	敵１体をＳＴＯＮＥ   状態にする	Inflicts STONE on 1 foe.
+73	敵１体をＤＥＡＤ    状態にする	Inflicts DEAD on 1 foe.
+74	敵１体をＦＬＹ状態にする	Inflicts FLY on 1 foe.
+75	敵数体をＣＨＡＲＭ   状態にする	Inflicts CHARM on several foes.
+76	敵全体をＨＡＰＰＹ   状態にする	Inflicts HAPPY on all foes.
+77	敵全体をＳＬＥＥＰ   状態にする	Inflicts SLEEP on all foes.
+78	敵全体をＰＡＮＩＣ   状態にする	Inflicts PANIC on all foes.
+79	敵全体をＢＩＮＤ    状態にする	Inflicts BIND on all foes.
+80	敵１体をＢＡＴ状態にする	Inflicts BAT on 1 foe.
+81	敵数体に火炎系攻撃	Fire attack on several foes.
+82	敵数体に氷結系攻撃	Ice attack on several foes.
+83	敵数体を攻撃し     ＰＯＩＳＯＮ状態にする	Attacks several foes and inflicts POISON.
+84	敵数体に電撃系攻撃	Electric attack on several foes.
+85	敵全体をＣＬＯＳＥ   状態にする	Inflicts CLOSE on all foes.
+86	敵全体をＣＨＡＲＭ   状態にする	Inflicts CHARM on all foes.
+87	エナジードレイン攻撃  女のレベルを１下げる	Energy Drain: lowers a female's level by 1.
+88	エナジードレイン攻撃  人間のレベルを１下げる	Energy Drain: lowers a human's level by 1.
+89	敵全体の命中率を    １／２に下げる	Halves all foes' Hit rate.
+90	味方全体の攻撃力と   命中率を上昇させる	Raises all allies' Attack and Hit rate.
+91	味方全体の防御力と   魔法威力を上昇させる	Raises all allies' Defense and Magic power.
+92	火炎系魔法を無効にする シールドを張る	Raises a shield that nullifies Fire magic.
+93	氷結系魔法を無効にする シールドを張る	Raises a shield that nullifies Ice magic.
+94	術者と違う属性の敵にＨＰの１／８のダメージ	Deals 1/8 HP dmg to foes of different align.
+95	敵のＨＰを吸収して   自分のＨＰにする	Drains enemy HP to restore your own.
+96	エナジードレイン攻撃  男のレベルを１下げる	Energy Drain: lowers a male's level by 1.
+97	タルンダ＋ラクンダ   ＋スクンダの効果	Tarunda + Rakunda + Sukunda effect.
+98	速さが低いキャラを   ＰＡＬＹＺＥにする	Inflicts PALYZE on low-Agility targets.
+99	魔力が低いキャラを   ＤＥＡＤにする	Inflicts DEAD on low-Magic targets.
+100	敵１体に噛みつく	Bites 1 foe.
+101	敵１体に噛みつき    ＰＯＩＳＯＮ状態にする	Bites 1 foe and inflicts POISON.
+102	敵１体に噛みつき    ＰＡＬＹＺＥ状態にする	Bites 1 foe and inflicts PALYZE.
+103	敵１体に噛みつき    ＳＴＯＮＥ状態にする	Bites 1 foe and inflicts STONE.
+104	敵１体に噛みつき    ＣＨＡＲＭ状態にする	Bites 1 foe and inflicts CHARM.
+105	敵２体を引っかく	Scratches 2 foes.
+106	敵２体を引っかき    ＰＯＩＳＯＮ状態にする	Scratches 2 foes and inflicts POISON.
+107	敵２体を引っかき    ＰＡＬＹＺＥ状態にする	Scratches 2 foes and inflicts PALYZE.
+108	敵１体に毒針を放って  ＰＯＩＳＯＮ状態にする	Fires a venom needle; inflicts POISON on 1.
+109	敵数体に麻痺針を放って ＰＡＬＹＺＥ状態にする	Fires stun needles; inflicts PALYZE on foes.
+110	敵１体に巻きつき    ＢＩＮＤ状態にする	Coils around 1 foe and inflicts BIND.
+111	敵全体を攻撃し     ＦＲＥＥＺＥ状態にする	Attacks all foes and inflicts FREEZE.
+112	敵全体を攻撃し     ＳＨＯＣＫの状態にする	Attacks all foes and inflicts SHOCK.
+113	敵全体にダメージを与える	Deals damage to all foes.
+114	敵数体にダメージを与える	Deals damage to several foes.
+115	敵に突進して      ダメージを与える	Charges into a foe to deal damage.
+116	敵数体を押しつぶす	Crushes several foes.
+117	敵１体を攻撃し     ＰＯＩＳＯＮ状態にする	Attacks 1 foe and inflicts POISON.
+118	敵１体を殴りダメージを 与える	Punches 1 foe to deal damage.
+119	敵１体を殴りダメージを 与える殴るの強化版	Punches 1 foe. Stronger version of Punch.
+120	敵数体を殴りダメージを 与える	Punches several foes to deal damage.
+121	敵全体を拳で攻撃する	Strikes all foes with fists.
+122	敵１体を蹴りダメージを 与える	Kicks 1 foe to deal damage.
+123	敵１体を蹴りダメージを 与える蹴りの強化版	Kicks 1 foe. Stronger version of Kick.
+124	敵数体を蹴りダメージを 与える	Kicks several foes to deal damage.
+125	敵１体を銃で攻撃する	Attacks 1 foe with a gun.
+126	敵数体を銃で攻撃する	Attacks several foes with a gun.
+127	敵全体を銃で攻撃する	Attacks all foes with a gun.
+128	敵１体の足下をすくう様に斬りつける	Low sweeping slash beneath 1 foe's feet.
+129	敵数体を空間と共に   切り裂く	Cleaves several foes along with space itself.
+130	敵数体を回転しながら  斬りつけなぎ払う	Spins and slashes through several foes.
+131	敵１体を両手で挟むように殴りつける	Claps and strikes 1 foe with both hands.
+132	敵数体に拳を振り下ろす ように殴りつけて攻撃	Slams fists down upon several foes.
+133	敵２体を稲妻のごとく  直上より蹴りつける	Dives like lightning to kick 2 foes.
+134	敵数体を水平方向より回転しながら蹴りぬく攻撃	Spinning horizontal kick through several foes.
+135	敵数体を剣技で攻撃する	Attacks several foes with a sword technique.
+136	敵数体を剣圧の衝撃波に より攻撃する	Attacks several foes with a blade shockwave.
+137	敵１体を攻撃その剣圧で 剣が獣の如く轟き叫ぶ	Strikes 1 foe; the sword roars like a beast.
+138	敵数体の急所一点を貫く 剣技最強攻撃	Ultimate sword skill piercing foes' vitals.
+139	敵全体を攻撃し     ＢＩＮＤ状態にする	Attacks all foes and inflicts BIND.
+140	敵全体を攻撃し     ＰＯＩＳＯＮ状態にする	Attacks all foes and inflicts POISON.
+141	突風でダメージを与え  ＰＡＬＹＺＥにする	Gust that deals damage and inflicts PALYZE.

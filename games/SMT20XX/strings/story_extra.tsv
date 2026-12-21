@@ -1,0 +1,123 @@
+# Shin Megami Tensei 20XX missed story & Cathedral of Shadows fusion lines: ID<TAB>JP<TAB>EN
+0	しかし　悪魔の種類や種族	However, by demon type, race,
+1	属性の違いによりこの法則は多岐	and alignment, these rules
+2	に渡り変化に富んだものとなって	branch out and vary greatly
+3	いる	in practice.
+4	すべての合体パターンを記憶する	Memorizing every fusion
+5	のは至難の業だが　ある程度まで	pattern is no easy task, but
+6	法則を覚えることでより強い悪魔	learning the basics makes it
+7	を作り出しやすくなるだろう	easier to fuse stronger demons.
+8	剣合体とは剣を他のものと	Sword fusion combines a sword
+9	合体させて強力な剣を作り出す	with something else to forge
+10	ものだ	a stronger blade.
+11	ただし　どんな剣でも合体できる	However, not just any sword
+12	わけではない　素材となる剣は	can be fused; the base swords
+13	ある程度決められている	are fixed to some extent.
+14	剣合体には　剣×剣　剣×悪魔の	There are two types: Sword x
+15	２パターンがある	Sword and Sword x Demon.
+16	また　剣×剣の場合でも合体させる	With Sword x Sword, the order
+17	剣を選ぶ順番によって	in which you select the blades
+18	合体結果は変わることがある	can change the result.
+19	剣Ａ×剣Ｂと剣Ｂ×剣Ａでは	Sword A x B and Sword B x A
+20	違う結果になることもあるのだ	may yield different swords.
+21	剣合体も複雑な法則に従って	Sword fusion follows complex
+22	いるのでいろいろと試してみるのも	rules too, so try experimenting
+23	よかろう	with various combinations.
+24	合体を行うために悪魔を選択	When you pick a demon to fuse,
+25	すると表示されるのが合体表	the Fusion Chart appears.
+26	閧さぎちゃん：	Bunny Girl:
+27	ダム：	Madam:
+28	１０００００を	100,000
+29	１００００を	10,000
+30	１０００を	1,000
+31	ようになります　毎ターン一定の	will take effect. Each turn,
+32	ただいま転送中！	Now teleporting!
+33	転送先が登録されていません	No destination registered.
+34	若い男：	Young Man:
+35	ＴＯＫＹＯミレニアムには	Tokyo Millennium is divided
+36	いくつかのエリアがあるさ	into several areas.
+37	全エリアを支配しているのが	What rules over all of them
+38	センター”だ	is the Center.
+39	ガイア教の連中ってさ	Those Gaean folks, I hear
+40	なんか色々な実験してるらしい	they run all kinds of tests.
+41	町の人間が入れない実験室とか	A lab townsfolk can't enter
+42	どこかにあるらしいし	is supposedly out there.
+43	実験室でさ	At that lab,
+44	何かの人体実験を　していたらしい	they did human experiments.
+45	人体実験だって　恐い話だな	Human experiments? Scary stuff.
+46	何かセンターの方が騒がしい	Sounds noisy over at the Center.
+47	誰か何かやったのかな？	Did someone start something?
+48	誰だっ！！	Who's there?!
+49	ふっ	Heh.
+50	悪魔じゃない……か	Not a demon... huh?
+51	この騒ぎがどうなってるか判るか？	Know what this commotion is?
+52	やつらトンでもねぇ暴れ方を	They're tearing the place up
+53	してやがるぜ	like crazy!
+54	どこから現れやがったんだ？	Where did they come from?
+55	お前も気をつけろよ	You watch yourself too.
+56	の声：	Voice:
+57	艪男：	Old Man:
+58	お主が　意を決し　行動する時	When you resolve to act,
+59	それが　我らの目指す　力の解放に	if it serves the unleashing
+60	適うものであったなら	of power that we seek,
+61	お主を　強くすることだろう	it shall grant you strength.
+62	さあ　その指に　着けるがよい	Come, slip it on your finger.
+63	{ITEM}　を手に入れた	Obtained {ITEM}.
+64	＞{HERO}が	>{HERO}
+65	{ITEM}　に　指を通すと	slipped {ITEM} on a finger.
+66	それは　きつく締まり	It tightened around the skin
+67	抜けなくなった	and would not come off.
+68	では　先ほど言ったジムを	Now, let me introduce the gym
+69	紹介しよう	I mentioned earlier.
+70	今後は　ジムで体を鍛えて	From now on, train your body
+71	くれたまえ	there at the gym.
+72	そうすれば　お主は　より強く	Do so, and you shall become
+73	より強くなれるであろう	stronger still.
+74	これでしばらくお別れだな	Guess this is bye for a bit.
+75	ジムに行ったら本格的な	Once you hit the gym, serious
+76	トレーニングが待ってるだろうし	training's waiting for you,
+77	しっかりやれよ	so give it your all.
+78	じゃあな！！	See ya!
+79	{ITEM}を入れて下さい	Please insert {ITEM}.
+80	＞扉は固く閉ざされている	>The door is tightly shut.
+81	{ITEM}が必要のようだ	It seems to need {ITEM}.
+82	助けてくれて　ありがとう	Thank you for saving me.
+83	私の名前は	My name is
+84	私の名前は　{ALLY}	My name is {ALLY}.
+85	私には　以前の記憶がありません	I have no memory of my past.
+86	きっと　お役に立ちますよ	I'm sure I can be of help.
+87	今こそヤツらの野望を	Now is the time to crush
+88	叩きのめすのだ！！	their ambitions!
+89	＞{DEMON}は	>{DEMON}
+90	もういない	is gone.
+91	白衣の男：	Man in Lab Coat:
+92	なっ　なんだね？　キミたちはっ！	Wh-what do you want?!
+93	ふむ　見たところ	Hmm, from the looks of you...
+94	なるほど	I see.
+95	では　私から司教様に	Then I shall arrange for you
+96	謁見出来るように手配しよう	an audience with the Bishop.
+97	司教様がお待ちだ　通りたまえ	The Bishop awaits. Go ahead.
+98	今は　摘発したプロジェクトの	I'm busy analyzing a project
+99	解析中で忙しいんだ	we just cracked down on.
+100	用がないなら帰って貰おう	If you have no business, leave.
+101	実験用として手に入れた献体を	I just finished fusing that
+102	合体させたばかりなのに	test subject I obtained,
+103	ブツブツブツ	Mutter, mutter...
+104	あんな不完全体を　無理矢理実戦に	forcing an incomplete form
+105	投入するなんて無茶な話だ	into real combat is absurd.
+106	何だまだいたのか？	What, still here?
+107	さっさと	Hurry up and
+108	な　なんだね　その武器は	Wh-what is that weapon?!
+109	うわっ　ぼ　暴力反対！！	Gah! N-no violence!
+110	＞白衣の男は逃げ出した	>The man in a lab coat fled.
+111	ラーメドさんは	Lamed went through
+112	わたしと同じ目にあったのね	the same thing I did...
+113	みんな人を何だと思ってるの	What do they think people are?
+114	かしら	I wonder...
+115	いきましょう！	Let's go!
+116	謔うと決まれば　早く行きましょ	Then let's get going!
+117	＞{HERO}は　そのまま	>{HERO} simply
+118	立ち去った	walked away.
+119	舩sTusvt"wt浬qtＬＥＶＥＬ１　は　￡{NUM}	LEVEL 1 is {NUM} Macca.
+120	レーナー：	Trainer:
+121	あり　またどうぞ	Thanks! Come again.
