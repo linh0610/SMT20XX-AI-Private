@@ -1,0 +1,261 @@
+# Last Bible: New Testament 3 18.dat (129 skill names) & 19.dat (129 skill descriptions): ID<TAB>JP<TAB>EN
+# Skill/magic names
+0	アギ	Agi
+1	アギラ	Agira
+2	アギラオン	Agiraon
+3	アギラマ	Agirama
+4	アギダイン	Agidyne
+5	ブフ	Bufu
+6	ブフラ	Bufura
+7	ブフラオン	Bufuraon
+8	ブフラマ	Bufurama
+9	ブフダイン	Bufudyne
+10	ジオ	Zio
+11	ジオラ	Ziora
+12	ジオラオン	Zioraon
+13	ジオラマ	Ziorama
+14	ジオダイン	Ziodyne
+15	ザン	Zan
+16	ザンマオン	Zanmaon
+17	ザンダイン	Zandyne
+18	フォース	Force
+19	ムド	Mudo
+20	ムドオン	Mudoon
+21	ハマ	Hama
+22	ハマオン	Hamaon
+23	ビルラ	Virula
+24	ドルミン	Dormin
+25	ドルミナール	Dorminar
+26	プリンパ	Pulinpa
+27	マリンカリン	Marin Karin
+28	テンタラフ	Tentarafoo
+29	タルカジャ	Tarukaja
+30	ラクカジャ	Rakukaja
+31	イントジャ	Intkaja
+32	マカカジャ	Makakaja
+33	ストラジャ	Strkaja
+34	スピドジャ	Spdkaja
+35	デ・カジャ	Dekaja
+36	ラクンダ	Rakunda
+37	ラクンダック	Rakundak
+38	ランカ	Ranka
+39	ランカム	Rankam
+40	ランカイン	Rankain
+41	マカランダ	Makaran
+42	マカジャミン	Makajamin
+43	ディ	Di
+44	ディアマ	Diama
+45	ディアマハン	Diamahan
+46	メディ	Medi
+47	メディア	Media
+48	メディアハン	Mediahan
+49	ポイズディ	Posumudi
+50	パララディ	Paraladi
+51	リカーム	Recarm
+52	サマリカーム	Samarecarm
+53	パトラ	Patra
+54	ペンパトラ	Penpatra
+55	コンバック	Combine
+56	トランパ	Trampa
+57	リエンズ	Liens
+58	エンロール	Enroll
+59	魔法魔法魔法魔法	Dummy Magic
+60	魔法魔法魔法魔法	Dummy Magic
+61	魔法魔法魔法魔法	Dummy Magic
+62	魔法魔法魔法魔法	Dummy Magic
+63	魔法魔法魔法魔法	Dummy Magic
+64	魔法魔法魔法魔法	Dummy Magic
+65	魔法魔法魔法魔法	Dummy Magic
+66	魔法魔法魔法魔法	Dummy Magic
+67	魔法魔法魔法魔法	Dummy Magic
+68	魔法魔法魔法魔法	Dummy Magic
+69	ガイアスラッシュ	Gaia Slash
+70	無双の太刀	Peerless Blade
+71	フォースブレイク	Force Break
+72	なぎ払い	Wide Sweep
+73	漢立ち	Iron Stand
+74	スタースクライド	Star Scride
+75	神撃三段	Triple Godstrike
+76	内臓殺し	Gutbuster
+77	小悪魔の魅惑	Impish Charm
+78	ぶん回し	Wild Swing
+79	丹田呼吸法	Core Breathing
+80	袋叩き	Gang-Up Beatdown
+81	流麗の舞	Graceful Dance
+82	波動正拳突き	Wave Straight
+83	天武の舞	War Dance
+84	脳天砕き	Skull Crusher
+85	煉獄掌・無幻	Purgatory Palm
+86	アギブレス	Agi Breath
+87	アギストーム	Agi Storm
+88	ブフブレス	Bufu Breath
+89	ブフストーム	Bufu Storm
+90	ドルミンブレス	Dormin Breath
+91	ドルミンストーム	Dormin Storm
+92	ヒュプノブレス	Hypno Breath
+93	ヒュプノストーム	Hypno Storm
+94	ポイズンストーム	Poison Storm
+95	パラライブレス	Paralyze Breath
+96	手をかざす	Lay Hands
+97	助っ人を呼ぶ	Call Helper
+98	魔導障壁	Arcane Barrier
+99	魔導結界	Arcane Ward
+100	ガイアクラッシュ	Gaia Crush
+101	エビルポイズン	Evil Poison
+102	ガイアミスト	Gaia Mist
+103	ガイアストーム	Gaia Storm
+104	スピードスター	Speed Star
+105	ガイアブースト	Gaia Boost
+106	トトレジャ	Totreja
+107	ラツクジャ	Luckkaja
+108	ガイアイレイズ	Gaia Erase
+109	ヒートアタック	Heat Attack
+110	ヒートストーム	Heat Storm
+111	エンジェルダスト	Angel Dust
+112	イタダキサマ	Dig In
+113	クビキリ	Behead
+114	闘神壁破斬	Wallbreaker
+115	大圧殺	Mega Crush
+116	魔導砲	Arcane Cannon
+117	ミハイルソード	Michael Sword
+118	マルカジリ	Swallow Whole
+119	ディナータイム	Dinnertime
+120	ゲップ	Burp
+121	腐の霧	Mist of Rot
+122	内部破壊	Internal Ruin
+123	空間爆破	Space Blast
+124	ミジンギリ	Dice & Slice
+125	狂乱絶叫	Frenzied Shriek
+126	ヘルズホーン	Hell's Horn
+127	デッドメモリー	Dead Memory
+128	光の杖	Staff of Light
+# Skill/magic descriptions
+d0	敵単体に火球をぶつける	Hurls a fireball at 1 foe.
+d1	敵グループに火渦をぶつける	Hurls fire vortex at a group.
+d2	敵全体を火渦で包み込む	Engulfs all foes in fire.
+d3	敵グループを炎の渦で包み込む	Engulfs a foe group in flames.
+d4	敵全体を地獄の業火で焼き尽くす	Burns all foes with hellfire.
+d5	敵単体に氷の玉をぶつける	Hurls an ice orb at 1 foe.
+d6	敵グループに氷柱を叩きつける	Slams icicles into a group.
+d7	敵全体を吹雪で凍てつかす	Freezes all foes in a blizzard.
+d8	敵グループを氷塊で叩き潰す	Crushes a group with ice blocks.
+d9	敵全体を絶対零度の冷気で包み込む	Engulfs all foes in absolute zero.
+d10	敵単体に雷を落とす	Drops lightning on 1 foe.
+d11	敵グループに稲妻を落とす	Drops lightning on a group.
+d12	敵全体に裁きのいかずちを落とす	Judgment lightning on all foes.
+d13	敵グループを雷火で焼き尽くす	Scorches a group with thunderfire.
+d14	敵全体へ星々からの天雷が降り注ぐ	Rains starlight bolts on all foes.
+d15	敵単体に衝撃波をぶつける	Blasts 1 foe with shockwave.
+d16	敵グループを衝撃波で包み込む	Blasts a group with shockwaves.
+d17	敵全体に真空波と衝撃波の複合攻撃	Vacuum + shockwave on all foes.
+d18	選ばれし者だけが使える光のガイア	Light Gaia for the Chosen One.
+d19	敵単体を呪い殺す	Curses 1 foe to instant death.
+d20	複数に呪殺の言霊を投げかける	Curses a group to instant death.
+d21	破魔の力で敵グループを死に至らしめる	Smites a foe group with holy power.
+d22	破魔の力で敵全体を死に至らしめる	Smites all foes with holy power.
+d23	敵グループに毒を引き起こす	Poisons a group of foes.
+d24	敵グループを眠らせる	Puts a group of foes to sleep.
+d25	敵全体を眠らせる	Puts all foes to sleep.
+d26	敵グループを混乱させる	Confuses a group of foes.
+d27	敵全体を混乱させる	Confuses all foes.
+d28	敵グループを混乱＋眠り	Confuses & sleeps a group.
+d29	味方全員の攻撃力アップ	Raises party Attack.
+d30	味方全員の防御力アップ	Raises party Defense.
+d31	味方一人の知力アップ	Raises 1 ally's Int.
+d32	味方全体の知力アップ	Raises party Int.
+d33	味方一人の攻撃力アップ	Raises 1 ally's Attack.
+d34	味方一人の素早さアップ	Raises 1 ally's Speed.
+d35	敵全体の能力強化解除	Clears all foes' stat buffs.
+d36	敵グループの防御力ダウン	Lowers a foe group's Defense.
+d37	敵全体の防御力ダウン	Lowers all foes' Defense.
+d38	復唱することで莫大な力を解き放つ	Repeat to unleash immense power.
+d39	復唱することで莫大な力を解き放つ	Repeat to unleash immense power.
+d40	復唱することで莫大な力を解き放つ	Repeat to unleash immense power.
+d41	敵一体からＭＰを奪い取る	Drains MP from 1 foe.
+d42	敵全体の魔法・技を封じる	Seals magic & skills on all foes.
+d43	味方一人のＨＰを僅かに回復	Slightly heals 1 ally's HP.
+d44	味方一人のＨＰを回復	Heals 1 ally's HP.
+d45	味方一人のＨＰを全回復	Fully heals 1 ally's HP.
+d46	味方全体のＨＰを僅かに回復	Slightly heals party HP.
+d47	味方全体のＨＰを回復	Heals party HP.
+d48	味方全体のＨＰを大きく回復	Greatly heals party HP.
+d49	味方一人の毒を回復	Cures 1 ally's poison.
+d50	味方一人の麻痺を回復	Cures 1 ally's paralysis.
+d51	味方一人の気絶を回復	Revives 1 fainted ally.
+d52	味方一人の気絶を回復	Revives 1 fainted ally.
+d53	味方一人の全状態異常を回復	Cures all ailments on 1 ally.
+d54	味方全員の全状態異常を回復	Cures all ailments on party.
+d55	二体の魔獣を合体し　新魔獣作成	Fuses 2 beasts into a new one.
+d56	各拠点への移動・ダンジョン脱出	Warp to towns / exit dungeons.
+d57	しばらくの間敵が現れにくくなる	Lowers encounter rate briefly.
+d58	魔獣図鑑に魔獣を登録する	Registers a beast in Beastiary.
+d59	魔獣図鑑に登録する	Registers in Beastiary.
+d60	魔獣図鑑に登録する	Registers in Beastiary.
+d61	魔獣図鑑に登録する	Registers in Beastiary.
+d62	魔獣図鑑に登録する	Registers in Beastiary.
+d63	魔獣図鑑に登録する	Registers in Beastiary.
+d64	魔獣図鑑に登録する	Registers in Beastiary.
+d65	魔獣図鑑に登録する	Registers in Beastiary.
+d66	魔獣図鑑に登録する	Registers in Beastiary.
+d67	魔獣図鑑に登録する	Registers in Beastiary.
+d68	魔獣図鑑に登録する	Registers in Beastiary.
+d69	剣にガイアを込めて一閃する	Channels Gaia into a sword slash.
+d70	特殊な構えから一気に敵を切り刻む	Shreds foes from a special stance.
+d71	剣にフォースを込めての一閃	Channels Force into a sword slash.
+d72	槍にガイアを込めて一閃する	Channels Gaia into a spear slash.
+d73	仲間の為に身を呈しされど倒れぬ漢立ち	Shields allies and refuses to fall.
+d74	スターボルトの乱れ撃ち	Fires a barrage of starbolts.
+d75	突く　殴る　斬るの必殺三段攻撃	Lethal thrust, punch, slash combo.
+d76	食らうと三日はメシが食えない	Leaves you unable to eat for 3 days.
+d77	キワどい世界を魅せて敵を誘惑	Allures foes with a risqué glimpse.
+d78	武器を振り回し敵を薙ぎ倒して行く	Swings weapon wildly to mow foes down.
+d79	丹田式の呼吸法によりＨＰを回復	Recovers HP with deep core breathing.
+d80	目の前の敵を構わず袋叩きにする	Relentlessly pummels the foe ahead.
+d81	可憐な舞で風を纏い素早さを上げる	Graceful wind dance that raises Spd.
+d82	ガイアを撃ち出す正拳突きを放つ	Fires Gaia with a straight punch.
+d83	士気を高め攻撃力を上げる	Boosts morale to raise Attack.
+d84	渾身の一撃で頭蓋骨を叩き割る	Full-force blow that cracks skulls.
+d85	敵グループへ強烈な一撃を叩き込む	Slams a fierce strike into a group.
+d86	燃え盛るブレスで敵グループを攻撃	Burns a foe group with fiery breath.
+d87	炎の渦を敵全体に放つ	Unleashes a fire vortex on all foes.
+d88	凍てつくブレスで敵グループを攻撃	Freezes a group with icy breath.
+d89	凍結を起こす吹雪を敵全体に放つ	Unleashes a freezing blizzard on all.
+d90	眠りの息を敵グループに吹きつける	Breathes sleep gas on a foe group.
+d91	激しい眠りの息を敵全体に吹きつける	Breathes heavy sleep gas on all foes.
+d92	混乱の息を敵グループに吹きつける	Breathes confusing gas on a group.
+d93	激しい混乱の息を敵全体に吹きつける	Breathes heavy confusion gas on all.
+d94	激しい毒の息を敵全体に吹きつける	Breathes heavy poison gas on all.
+d95	激しい麻痺の息を敵全体に吹きつける	Breathes heavy paralyze gas on all.
+d96	高く手を掲げ相手の魔力を奪う	Raises hands high to drain MP.
+d97	助っ人を呼ぶ	Calls a helper into battle.
+d98	打撃から身を守る障壁を作り出す	Creates a barrier vs physical hits.
+d99	魔法から身を守る結界を作り出す	Creates a ward vs magic attacks.
+d100	ガイアで筋力強化をしての一撃	Gaia-empowered heavy muscle strike.
+d101	魔獣の猛毒を生成しての一撃	Strike laced with deadly beast venom.
+d102	魔法の霧を生み戦闘から脱出	Summons magic mist to flee battle.
+d103	破壊のエネルギー渦をぶつける	Hurls a destructive energy vortex.
+d104	誰よりも速く動けるようになる	Lets you move faster than anyone.
+d105	味方一人の全能力値をアップ	Raises all stats for 1 ally.
+d106	アイテム入手確率が倍になる	Doubles item drop rate.
+d107	味方一人の運をアップ	Raises 1 ally's Luck.
+d108	気配を断ち敵から見つからなくなる	Erases presence to avoid foes.
+d109	ガイアを体内に巡らせ速度を上げ連撃	Speeds up with Gaia for multi-hits.
+d110	ガイアを体内に巡らせ速度を上げ３連撃	Speeds up with Gaia for 3 hits.
+d111	羽からガイアを放ち衝撃波と化す	Fires a Gaia shockwave from wings.
+d112	食べた後は無言で済む	No words needed after eating.
+d113	急所を狙い一撃で戦闘不能にする	Strikes vitals for an instant KO.
+d114	城壁を破壊するほどの衝撃波を放つ	Shockwave strong enough to fell walls.
+d115	巨体で圧し掛かり押しつぶす	Crushes foes under immense bulk.
+d116	ガイアによるレーザー砲撃	Fires a Gaia laser blast.
+d117	天使長の剣にガイアを込めた一撃	Gaia-charged strike of an archangel.
+d118	オデサマオマエ	"Me eat you!"
+d119	目の前の有機物全てを食らい尽くす	Devours all organic matter ahead.
+d120	全異常を引き起こす最悪のゲップ	Foul burp inflicting all ailments.
+d121	精神を崩壊させる腐の霧を発生させる	Spreads rot mist that breaks minds.
+d122	魔の力で相手の心臓を潰す	Crushes the foe's heart with magic.
+d123	敵付近の空間を爆発させる	Detonates the space near foes.
+d124	巨大な真空波で微塵切りにする	Shreds foes with a huge vacuum wave.
+d125	奇声を上げた際の空気振動で攻撃する	Attacks with shrieking air waves.
+d126	体当たりの際に角で突き刺す	Gores foes with horns while charging.
+d127	音速の速さで切り裂く	Slices foes at the speed of sound.
+d128	う	...

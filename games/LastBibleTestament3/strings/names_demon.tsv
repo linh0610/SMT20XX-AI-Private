@@ -1,0 +1,159 @@
+# Last Bible: New Testament III 5.dat monsters: ID<TAB>JP<TAB>EN
+0	ツチグモ	Tsuchigumo
+1	スライム	Slime
+2	ゴブリン	Goblin
+3	リッチ	Lich
+4	ヘケット	Heqet
+5	ゴースト	Ghost
+6	ラルン	Larun
+7	バク	Baku
+8	ハーピー	Harpy
+9	ブロブ	Blob
+10	デスリンク	Deathlink
+11	タムズ	Tammuz
+12	レブナント	Revenant
+13	コボルト	Kobold
+14	タンキ	Tanki
+15	サンキ	Sanki
+16	チョンチョン	Chonchon
+17	キマリス	Kimaris
+18	コカクチョウ	Kokakucho
+19	キラービー	Killer Bee
+20	ストーンカ	Stoneka
+21	サイクロプス	Cyclops
+22	ラールン	Lahun
+23	ハンババ	Humbaba
+24	ケルピー	Kelpie
+25	ティアマット	Tiamat
+26	マンティコア	Manticore
+27	バンシー	Banshee
+28	アルラウネ	Alraune
+29	ゴズキ	Gozuki
+30	メズキ	Mezuki
+31	グリフォン	Griffin
+32	コカトライス	Cockatrice
+33	アルケニー	Arachne
+34	ピクシー	Pixie
+35	アトラス	Atlas
+36	スケルトン	Skeleton
+37	猪八戒	Zhu Bajie
+38	イクスオウル	Ix Owl
+39	ヤタガラス	Yatagarasu
+40	ヘルダイバー	Helldiver
+41	ヴェパル	Vepar
+42	キャンサー	Cancer
+43	ニクシー	Nixie
+44	ゴーレム	Golem
+45	レムルース	Remulus
+46	アイリス	Iris
+47	クリーチャー	Creature
+48	ドリアド	Dryad
+49	リリム	Lilim
+50	ガルム	Garm
+51	ユニコーン	Unicorn
+52	ラクシュミ	Lakshmi
+53	クーフーリン	Cu Chulainn
+54	スプラッシュ	Splash
+55	ネメシス	Nemesis
+56	キマイラ	Chimera
+57	ラフレシア	Rafflesia
+58	トレント	Treant
+59	フェンリル	Fenrir
+60	レグバ	Legba
+61	ガルーダ	Garuda
+62	ラドン	Ladon
+63	メデューサ	Medusa
+64	ヌエ	Nue
+65	パピルサグ	Pabilsag
+66	スフィンクス	Sphinx
+67	エキドナ	Echidna
+68	ケルベロス	Cerberus
+69	オルトロス	Orthrus
+70	ニンフ	Nymph
+71	ティフォン	Typhon
+72	サスカッチ	Sasquatch
+73	フリズベルク	Hraesvelgr
+74	ケツアルカトル	Quetzalcoatl
+75	フレディ	Freddy
+76	シヴァ	Shiva
+77	ゼノン	Zenon
+78	ペガサス	Pegasus
+79	サラマンダー	Salamander
+80	ナイトメア	Nightmare
+81	ラミア	Lamia
+82	ガルキマセラ	Garchimacera
+83	マンイーター	Man-Eater
+84	バラム	Balam
+85	スコルピオン	Scorpion
+86	ゴモラ	Gomorrah
+87	イフリート	Ifrit
+88	ワイバーン	Wyvern
+89	ジン	Djinn
+90	スゥ	Sue
+91	フウジン	Fujin
+92	ライジン	Raijin
+93	ディーバ	Diva
+94	ニケー	Nike
+95	アヌビス	Anubis
+96	フルーレティ	Fleurety
+97	ワイアーム	Wyrm
+98	ドラゴンゾンビ	Dragon Zombie
+99	キリンゾンビ	Kirin Zombie
+100	デーモンゾンビ	Demon Zombie
+101	クロノス	Chronos
+102	ナーラーギリ	Nalagiri
+103	デュラハン	Dullahan
+104	ヴィシュヌ	Vishnu
+105	スザク	Suzaku
+106	ラクシャーサ	Rakshasa
+107	サリエル	Sariel
+108	アグニ	Agni
+109	ドラゴン	Dragon
+110	キリン	Kirin
+111	デーモン	Demon
+112	ソルレオン	Sol Leon
+113	ゴルドチョン	Gold Chon
+114	メタルチョン	Metal Chon
+115	パズス	Pazuzu
+116	アシュラ	Asura
+117	ロキ	Loki
+118	オーディン	Odin
+119	アモン	Amon
+120	カクタン	Kakutan
+121	リントヴルム	Lindworm
+122	テング	Tengu
+123	ファフニール	Fafnir
+124	スレイプニル	Sleipnir
+125	バルキリー	Valkyrie
+126	ブラフマー	Brahma
+127	アスタロト	Astaroth
+128	ガギソン	Gagison
+129	ガーゴイル	Gargoyle
+130	ミノタウロス	Minotaur
+131	ツウォーク兵	Zwork Soldier
+132	ベリアル	Belial
+133	ジェイル	Jail
+134	バアル	Baal
+135	オベロン	Oberon
+136	レヴィヤタン	Leviathan
+137	メフィスト	Mephisto
+138	サルガタナス	Sargatanas
+139	ジェイル	Jail
+140	メフィストゾンビ	Mephisto Zombie
+141	メフィスト	Mephisto
+142	ベリアル	Belial
+143	バアル	Baal
+144	ガブリエル	Gabriel
+145	ウリエル	Uriel
+146	ラファエル	Raphael
+147	サタン	Satan
+148	もう一人の自分	Another Self
+149	ジェイル	Jail
+150	ミカエル	Michael
+151	滅び願いしもの	One Wishing Ruin
+152	ツァトゥグァ	Tsathoggua
+153	ツァたん	Tsa-tan
+154	ギズグス	Gizgus
+155	ズスティ	Zusti
+156	アトラクナーチャ	Atlach-Nacha
+157	エイボン	Eibon

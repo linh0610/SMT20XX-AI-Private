@@ -1,0 +1,379 @@
+# Last Bible: New Testament III 13.dat/14.dat items & descriptions: ID<TAB>JP<TAB>EN
+0	ショートソード	Short Sword
+1	ロングソード	Long Sword
+2	ブロードソード	Broad Sword
+3	フランベルジュ	Flamberge
+4	クラウ・ソラス	Claiomh Solais
+5	クレイモア	Claymore
+6	村正	Muramasa
+7	アロンダイト	Arondight
+8	九字兼定	Kuji Kanesada
+9	ドラゴンスレイヤ	Dragon Slayer
+10	フラガラッハ	Fragarach
+11	ヘルスティンガー	Hell Stinger
+12	天叢雲剣	Ame-no-Murakumo
+13	ナイトメアハデス	Nightmare Hades
+14	フォースの剣	Force Sword
+15	スライサー	Slicer
+16	シルバーランス	Silver Lance
+17	コルセスカ	Corseca
+18	トライデント	Trident
+19	ブリューナク	Brionac
+20	ゲオルギルス	Georgios
+21	宝蔵院十文字	Hozoin Jumonji
+22	ゲイ・ボルグ	Gae Bolg
+23	アルファランス	Alpha Lance
+24	ロンデミアント	Londemiant
+25	ビルラワンド	Virula Wand
+26	アメミットワンド	Ammit Wand
+27	プリエステス	Priestess
+28	キャットザベリー	Cat the Berry
+29	親方の金棒	Master's Club
+30	キリングシェイド	Killing Shade
+31	ヘッドスパイク	Head Spike
+32	デスローラー	Death Roller
+33	バスターチェイン	Buster Chain
+34	オメガインパクト	Omega Impact
+35	皮の鎧	Leather Armor
+36	銅の鎧	Copper Armor
+37	鉄の鎧	Iron Armor
+38	アギメイル	Agi Mail
+39	ジオメイル	Zio Mail
+40	ブフメイル	Bufu Mail
+41	チタンメイル	Titan Mail
+42	ジルコンメイル	Zircon Mail
+43	ガンマメイル	Gamma Mail
+44	クロスアーマー	Cross Armor
+45	ミスリルアーマー	Mithril Armor
+46	ギガスアーマー	Gigas Armor
+47	マギアーマー	Magi Armor
+48	フォースの鎧	Force Armor
+49	アイアンプレート	Iron Plate
+50	ミスリルプレート	Mithril Plate
+51	オーラプレート	Aura Plate
+52	マギプレート	Magi Plate
+53	アルファプレート	Alpha Plate
+54	ラフな服	Casual Clothes
+55	チェインベスト	Chain Vest
+56	ホーリーベスト	Holy Vest
+57	アルテナの水着	Althena Swimsuit
+58	ダークベスト	Dark Vest
+59	ガイアベスト	Gaia Vest
+60	ティアーズベスト	Tears Vest
+61	マギベスト	Magi Vest
+62	オメガベスト	Omega Vest
+63	パワーグラブ	Power Glove
+64	豪傑の腕輪	Hero's Bracelet
+65	マサカドリスト	Masakado Wrist
+66	疾風のイヤリング	Gale Earrings
+67	エルフのピアス	Elf Piercing
+68	アルテミスアンク	Artemis Anklet
+69	インテリウィッグ	Intelli Wig
+70	叡智の髪留め	Wisdom Hairpin
+71	アテナスカーフ	Athena Scarf
+72	シルバースター	Silver Star
+73	ゴールドスター	Gold Star
+74	レインボースター	Rainbow Star
+75	ライトワッペン	Light Emblem
+76	英雄の紋章	Hero's Crest
+77	クロスオブゼウス	Cross of Zeus
+78	地の刻印	Earth Seal
+79	大地の刻印	Grand Earth Seal
+80	ソルのシジル	Sigil of Sol
+81	魔術師の刻印	Mage Seal
+82	魔導師の刻印	Sorcerer Seal
+83	イシスのシジル	Sigil of Isis
+84	アトムのシジル	Sigil of Atum
+85	神秘の指輪	Mystic Ring
+86	仁王の指輪	Deva Ring
+87	ニーベルンリング	Nibelung Ring
+88	マスターリング	Master Ring
+89	トラペゾヘドロン	Trapezohedron
+90	騎士の防護石	Knight Ward Stone
+91	騎士長の防護石	Captain Ward Stone
+92	戦乙女の防護石	Valkyrie Ward Stone
+93	鬼神の首飾り	Kishin Necklace
+94	天仙の耳飾り	Sage Earrings
+95	アポロンクロス	Apollo Cross
+96	緋秘色クロス	Hihiiro Cross
+97	オロチの守り	Orochi Charm
+98	ヒュプノスの守り	Hypnos Charm
+99	ニュクスの守り	Nyx Charm
+100	女神の腕輪	Goddess Bracelet
+101	韋駄天ダスキ	Idaten Sash
+102	藍のアミュレット	Indigo Amulet
+103	朱のアミュレット	Crimson Amulet
+104	蒼のアミュレット	Azure Amulet
+105	狂気のペンダント	Madness Pendant
+106	魔除けの護符	Warding Talisman
+107	月のイヤリング	Moon Earrings
+108	星のイヤリング	Star Earrings
+109	服従リング	Obedience Ring
+110	絶対服従リング	Absolute Ring
+111	予備アクセサリ４	Spare Accessory 4
+112	予備アクセサリ５	Spare Accessory 5
+113	癒しの水	Healing Water
+114	治癒の水	Remedy Water
+115	神秘の水	Mystic Water
+116	パナ	Pana
+117	ガイアポット	Gaia Pot
+118	毒消し草	Antidote Herb
+119	ゲマの枝	Gema Branch
+120	反魂の霊薬	Revival Elixir
+121	ニンフの羽	Nymph Feather
+122	魔獣の眼	Beast Eye
+123	マギの笛	Magi Flute
+124	エナジージュエル	Energy Jewel
+125	マジックジュエル	Magic Jewel
+126	パワージュエル	Power Jewel
+127	スピードジュエル	Speed Jewel
+128	ラックジュエル	Luck Jewel
+129	魔除けの聖水	Holy Ward Water
+130	精霊の水	Spirit Water
+131	精霊の守り	Spirit Ward
+132	メノウ	Agate
+133	メノウクリスタル	Agate Crystal
+134	封魔の鈴	Repulse Bell
+135	新生龍	Reborn Wyrm
+136	転生龍	Transmuted Wyrm
+137	光竜の角	Light Dragon Horn
+138	光竜の鱗	Light Dragon Scale
+139	光竜の目玉	Light Dragon Eye
+140	聖獣の髭	Holy Beast Whisker
+141	聖獣の涙	Holy Beast Tear
+142	聖獣の蹄	Holy Beast Hoof
+143	公爵の爪	Duke's Claw
+144	公爵の瞳	Duke's Eye
+145	公爵の尻尾	Duke's Tail
+146	マグネタイト	Magnetite
+147	新化する石	Evolving Stone
+148	フォースの剣の柄	Force Sword Hilt
+149	汚れた魔道書	Soiled Grimoire
+150	パパンステッキ	Papa's Wand
+151	ステキなエプロン	Lovely Apron
+152	なりきりグッズ	Cosplay Kit
+153	やぶけたグッズ	Torn Kit
+154	牢屋のカギ	Jail Key
+155	朱ノ鏡	Crimson Mirror
+156	蒼ノ鏡	Azure Mirror
+157	魔王ノ彫像	Demon Lord Statue
+158	コットン	Cotton
+159	テラギガメタル	Teragiga Metal
+160	時空転移装置	Space-Time Device
+161	マグネタイト	Magnetite
+162	予備枠1	Spare Slot 1
+163	予備枠2	Spare Slot 2
+d0	初心者にも扱いやすい短剣	Easy-to-handle short sword.
+d1	刀身の長い細みの片手剣	Long, slender one-hand sword.
+d2	剣身が厚く断ち切ることに適した剣	Thick blade built to cleave.
+d3	火炎を模した刀身を持つ華美な剣	Ornate flame-shaped sword.
+d4	神の王が用いた白銀色に燃える剣	Silver-burning sword of a god-king.
+d5	叩き斬るための小ぶりな両手剣	Compact two-hand greatsword.
+d6	時の権力者が忌み嫌った量産刀	Mass-made blade feared by rulers.
+d7	位の高い騎士が扱う大剣	Greatsword of a high-ranking knight.
+d8	臨める兵闘う者皆陣烈れて前に在り	Nine-character mantra-blessed blade.
+d9	ドラゴンすら殺せると言われる大剣	Greatsword said to slay dragons.
+d10	見るものを魅惑する美しい大剣	Beautiful greatsword that bewitches.
+d11	最新鋭技術で造られた機械剣	Blade forged with cutting-edge tech.
+d12	八岐大蛇の尾から出来た神剣	Divine blade from Orochi's tail.
+d13	神への憎悪が込められた魔剣	Demon blade filled with hate for God.
+d14	適格者だけが扱える光を束ねた剣	Blade of light for the qualified.
+d15	切り裂くことに特化した斬槍	Halberd spear built for slashing.
+d16	長い柄を持つポールウェポン	Long-shafted pole weapon.
+d17	三日月の刃を持った槍	Spear with a crescent blade.
+d18	フォークの様な形状をした三又の槍	Three-pronged fork-like spear.
+d19	貫く者を意味する穂が五本ある槍	Five-tipped spear meaning 'piercer.'
+d20	聖なる儀式にも用いられた聖槍	Sacred spear used in holy rites.
+d21	高僧が愛用した由緒正しい槍	Storied spear of a high monk.
+d22	海獣の骨を使用した魔法の槍	Magic spear made of sea-beast bone.
+d23	適格者の仲間の元へ形を変え現れる	Morphs and appears for an ally.
+d24	穂先から血を滴らせた白い槍	White spear dripping blood.
+d25	毒の力が封じ込められた杖	Staff sealed with poison power.
+d26	死者への裁きを行なう際に使われた杖	Staff used to judge the dead.
+d27	持つ者は光の加護で守られるとされる杖	Staff said to guard with light.
+d28	ネコの肉球があしらわれた可愛らしい杖	Cute staff adorned with cat paws.
+d29	親方が魔獣退治で使おうとした金棒	Master's club for slaying beasts.
+d30	地獄に吹く風を具現化し造られた杖	Staff shaped from hell's wind.
+d31	鉄の棒に鋭い棘が無数に付いた杖	Iron rod lined with sharp spikes.
+d32	これで殴られ死んだ者は地獄に堕ちる	Sends those it slays to hell.
+d33	持つ者に永遠の勝利を齎すとされる棍棒	Club said to bring eternal victory.
+d34	適格者の仲間の下へ形を変え現れる	Morphs and appears for an ally.
+d35	皮をなめして作った鎧	Armor made of tanned leather.
+d36	銅で作られた赤茶色の重い鎧	Heavy reddish-brown copper armor.
+d37	鉄で作られた軽く丈夫な鎧	Light, sturdy iron armor.
+d38	アギの魔法を込めて作った鎧	Armor imbued with Agi magic.
+d39	ジオの魔法を込めて作った鎧	Mail imbued with Zio magic.
+d40	ブフの魔法を込めて作った鎧	Mail imbued with Bufu magic.
+d41	高い強度を備えた白い光沢を放つ鎧	Strong armor with a white sheen.
+d42	魔力を帯びた金属で作られた鎧	Armor forged from magic metal.
+d43	光子を編み込んである異世界の鎧	Otherworldly photon-woven armor.
+d44	頑丈で重い鉄製の鎧	Heavy, sturdy armor of iron.
+d45	合金で作られた重い鎧	Heavy armor forged of alloy.
+d46	伝説上の巨人の名を冠する大鎧	Great armor named after a giant.
+d47	魔術師達のガイアが込められた鎧	Armor holding mages' Gaia.
+d48	適格者のいる時代に現れる輝く鎧	Radiant armor for the qualified.
+d49	安価で取引される鉄で作られた軽い鎧	Light, cheap iron plate armor.
+d50	合金でできた薄く丈夫な軽鎧	Thin, sturdy alloy light armor.
+d51	名匠のオーラが込められた軽鎧	Light armor with a master's aura.
+d52	魔術師達のガイアが込められた軽鎧	Light armor holding mages' Gaia.
+d53	適格者の仲間の元へ形を変え現れる鎧	Morphs and appears for an ally.
+d54	動きやすいカジュアルな服	Easy-to-move casual clothes.
+d55	鉄をメッシュ加工した丈夫なかたびら	Sturdy iron chainmail vest.
+d56	女神が放つ聖なる光で編まれたベスト	Vest woven of goddess's holy light.
+d57	見た目からは想像できない位頑丈な水着	Surprisingly tough swimsuit.
+d58	闇の力が宿る糸で編まれたベスト	Vest woven with threads of dark.
+d59	淡く七色に発光しているベスト	Vest glowing in seven soft colors.
+d60	女神が流す涙を紡いで出来たベスト	Vest spun from goddess's tears.
+d61	魔術師達のガイアが込められたベスト	Vest holding mages' Gaia.
+d62	適格者の仲間の元へ形を変え現れる鎧	Morphs and appears for an ally.
+d63	力が漲って来るグラブ	Gloves brimming with raw power.
+d64	荒くれどもの覇気が込められた腕輪	Bracelet filled with brute spirit.
+d65	英霊の力が宿った腕輪	Bracelet holding a hero's power.
+d66	追い風を呼ぶイヤリング	Earrings that summon a tailwind.
+d67	体の重みを感じなくなるピアス	Piercings that ease body weight.
+d68	狩猟の神の力が宿った装身具	Trinket with hunt-god power.
+d69	知性的に見える付け毛	Hairpiece that looks scholarly.
+d70	魔力の宿った髪留め	Hairpin imbued with magic power.
+d71	女神の英知が宿ったスカーフ	Scarf holding goddess's wisdom.
+d72	銀色をした星型のアクセサリ	Silver star-shaped accessory.
+d73	金色をした星型のアクセサリ	Gold star-shaped accessory.
+d74	七色をした星型のアクセサリ	Seven-color star accessory.
+d75	淡い光りを放つワッペン	Emblem emitting a soft glow.
+d76	英雄の証である紋章	Crest serving as proof of a hero.
+d77	天空神の力を宿した十字	Cross holding sky-god power.
+d78	地脈の力が流れ込んでくる刻印	Seal drawing in ley-line power.
+d79	大地の力が流れ込んでくる刻印	Seal drawing in earth's power.
+d80	太陽神の力が流れ込んでくる刻印	Seal drawing in sun-god power.
+d81	魔術師のガイアが込められた刻印	Seal holding a mage's Gaia.
+d82	魔導師のガイアが込められた刻印	Seal holding a sorcerer's Gaia.
+d83	魔術の神の力が流れ込んでくる刻印	Seal drawing in magic-god power.
+d84	九柱筆頭神のガイアが込められた刻印	Seal holding chief-god's Gaia.
+d85	神秘的な強い光を帯びた指輪	Ring shining with mystic light.
+d86	金剛の力が流れ込んでくる指輪	Ring drawing in vajra power.
+d87	絶大な力を秘めた魔法の指輪	Magic ring hiding vast power.
+d88	武具に精通した武道家が残した指輪	Ring left by a weapons master.
+d89	眩い漆黒に光り輝く偏四角多面体	Shining jet-black polyhedron.
+d90	騎士の念が持つ者を光のベールで護る	Knight's will guards in light.
+d91	騎士長の念が持つ者を光のベールで護る	Captain's will guards in light.
+d92	戦乙女の念が持つ者を光のベールで護る	Valkyrie's will guards in light.
+d93	欠けた角に鬼の魂を封じ込めた首飾り	Horn necklace sealing an oni soul.
+d94	仙人が流した血を固め耳飾りにしたもの	Earrings cast from a sage's blood.
+d95	光明神の力を宿した特殊な首飾り	Necklace holding light-god power.
+d96	紙より軽い金属だが頑丈に出来た首飾り	Feather-light yet sturdy necklace.
+d97	蛇の神の加護が宿ったお守り	Charm blessed by a snake god.
+d98	眠りの神の加護が宿ったお守り	Charm blessed by the sleep god.
+d99	夜の神の加護が宿ったお守り	Charm blessed by the night god.
+d100	女神の加護が宿った腕輪	Bracelet blessed by the Goddess.
+d101	誰よりも俊敏に動けるようになるタスキ	Sash granting unmatched agility.
+d102	深淵の藍をした宝具	Treasure of abyssal indigo.
+d103	紅蓮の朱をした宝具	Treasure of blazing crimson.
+d104	深海の蒼をした宝具	Treasure of deep-sea azure.
+d105	憎悪のガイアが込められたペンダント	Pendant holding Gaia of hatred.
+d106	魔を払う効力のある護符	Talisman that wards off evil.
+d107	月の魔力が込められたイヤリング	Earrings imbued with moon magic.
+d108	星の魔力が込められたイヤリング	Earrings imbued with star magic.
+d109	魔獣を従えることのできる指輪	Ring able to tame magic beasts.
+d110	高確率で魔獣を従えることのできる指輪	Ring likely to tame magic beasts.
+d111	魔を払う効力のある護符	Talisman that wards off evil.
+d112	アインがくれた口元だけ見える仮面	Half-mask gifted by Ein.
+d113	味方一人のＨＰを僅かに回復	Slightly restores 1 ally's HP.
+d114	味方一人のＨＰを回復	Restores 1 ally's HP.
+d115	味方一人のＨＰを全回復	Fully restores 1 ally's HP.
+d116	味方一人のＭＰを僅かに回復	Slightly restores 1 ally's MP.
+d117	味方一人のＭＰを回復	Restores 1 ally's MP.
+d118	味方一人の毒を治す	Cures 1 ally's poison.
+d119	味方一人の麻痺を治す	Cures 1 ally's paralysis.
+d120	味方一人の気絶を治す	Revives 1 fainted ally.
+d121	各拠点への移動・ダンジョン脱出	Warp to towns / exit dungeons.
+d122	ボス以外から確実に戦闘脱出	Flee any non-boss battle.
+d123	敵を呼ぶ	Attracts enemy encounters.
+d124	味方一人の体力を２アップ	Raises 1 ally's Vitality by 2.
+d125	味方一人の知力を２アップ	Raises 1 ally's Int by 2.
+d126	味方一人の力を２アップ	Raises 1 ally's Strength by 2.
+d127	味方一人の素早さを２アップ	Raises 1 ally's Speed by 2.
+d128	味方一人の運を２アップ	Raises 1 ally's Luck by 2.
+d129	しばらくの間敵の出現率を下げる	Lowers encounter rate briefly.
+d130	味方一人のあらゆる状態異常を治す	Cures all ailments on 1 ally.
+d131	味方全体のあらゆる状態異常を治す	Cures all ailments on party.
+d132	戦闘中に味方一人のＨＰを回復	Heals 1 ally's HP in battle.
+d133	戦闘中に味方全体のＨＰを回復	Heals party HP in battle.
+d134	敵が出なくなる	Prevents enemy encounters.
+d135	自らの尾を食らう蛇を象った模型	Snake-biting-tail figurine.
+d136	自らの尾を食らう龍を象った模型	Dragon-biting-tail figurine.
+d137	朽ち果てたドラゴンの体の一部	Part of a decayed dragon.
+d138	朽ち果てたドラゴンの体の一部	Part of a decayed dragon.
+d139	朽ち果てたドラゴンの体の一部	Part of a decayed dragon.
+d140	朽ち果てたキリンの体の一部	Part of a decayed kirin.
+d141	朽ち果てたキリンの体の一部	Part of a decayed kirin.
+d142	朽ち果てたキリンの体の一部	Part of a decayed kirin.
+d143	朽ち果てたデーモンの体の一部	Part of a decayed demon.
+d144	朽ち果てたデーモンの体の一部	Part of a decayed demon.
+d145	朽ち果てたデーモンの体の一部	Part of a decayed demon.
+d146	魔力が溢れてくる不思議な物質	Mysterious magic-filled stone.
+d147	新陳代謝を行う不思議な石	Stone that undergoes metabolism.
+d148	適格者だけが使用できる剣の柄	Sword hilt for the qualified.
+d149	よだれにまみれの薄汚れた魔道書	Drool-stained dirty grimoire.
+d150	ギズグス愛用の素敵なステッキ	Gizgus's favorite lovely wand.
+d151	ズスティ愛用の少し大きめのエプロン	Zusti's slightly oversized apron.
+d152	最強の魔導師になりきるためのグッズ	Kit to pose as the top sorcerer.
+d153	このままでは大魔導師を呼び覚ませない	Can't wake the archmage like this.
+d154	鉄格子の扉を開ける際に必要な鍵	Key to unlock barred jail doors.
+d155	魔界へ渡る際に必要な魔具の一つ	Magic tool to cross to Makai.
+d156	魔界へ渡る際に必要な魔具の一つ	Magic tool to cross to Makai.
+d157	魔界へ渡る際に必要な魔具の一つ	Magic tool to cross to Makai.
+d158	軽く肌触りが良く強度もしっかりしている	Soft, light, and sturdy fabric.
+d159	魔力を保有する希少価値の高い物質	Rare matter imbued with magic.
+d160	別惑星から方舟を呼ぶワープ装置	Warp device calling the ark.
+d161	魔力が溢れてくる不思議な物質	Mysterious magic-filled stone.
+d162	クルセイダー見習いに支給される鎧	Armor issued to Crusader novices.
+d163	クルセイダー見習いに支給される鎧	Armor issued to Crusader novices.
+d164	力＋１０	STR +10
+d165	力＋３０	STR +30
+d166	力＋５０	STR +50
+d167	速さ＋１０	SPD +10
+d168	速さ＋３０	SPD +30
+d169	速さ＋５０	SPD +50
+d170	知力＋１０	INT +10
+d171	知力＋３０	INT +30
+d172	知力＋５０	INT +50
+d173	運＋１０	LUK +10
+d174	運＋３０	LUK +30
+d175	運＋５０	LUK +50
+d176	全ステータス＋５	All stats +5
+d177	全ステータス＋１５	All stats +15
+d178	全ステータス＋３０	All stats +30
+d179	ＨＰ１０％増加	HP +10%
+d180	ＨＰ２０％増加	HP +20%
+d181	ＨＰ３０％増加	HP +30%
+d182	ＭＰ１０％増加	MP +10%
+d183	ＭＰ２０％増加	MP +20%
+d184	ＭＰ３０％増加	MP +30%
+d185	九柱筆頭神のガイアが込められた刻印	Seal holding chief-god's Gaia.
+d186	全攻撃力１．２５倍	All ATK x1.25
+d187	全攻撃力１．５倍	All ATK x1.5
+d188	全攻撃力２倍	All ATK x2
+d189	攻撃回数が確実に最大に	Always hits max times.
+d190	攻５倍　属性５倍　耐性０	ATK x5, Elem x5, Res 0
+d191	防御力＋２０	DEF +20
+d192	防御力＋４０	DEF +40
+d193	防御力＋８０	DEF +80
+d194	打撃ダメージ２／３	Phys DMG 2/3
+d195	魔法ダメージ２／３	Magic DMG 2/3
+d196	全ダメージ１／２	All DMG 1/2
+d197	全ダメージ１／４	All DMG 1/4
+d198	毒・混乱・魔封　無効	Null Poison/Confuse/Seal
+d199	麻痺・能低・眠り　無効	Null Para/Debuff/Sleep
+d200	気絶　無効	Null Faint
+d201	全状態異常無効	Null all ailments
+d202	確実にターン最初に行動	Always acts first.
+d203	先制攻撃確率２倍	Preemptive chance x2
+d204	装備者の取得経験値３倍	Wearer EXP x3
+d205	取得マッカ２倍	Doubles Macca earned.
+d206	無差別に複数回攻撃を行う	Multi-hit random targets.
+d207	敵が出なくなる	Prevents enemy encounters.
+d208	消費ＭＰが１／２に減少	MP cost reduced to 1/2
+d209	消費ＭＰが１／４に減少	MP cost reduced to 1/4
+d210	倒した魔獣を仲魔にできる	Befriend slain magic beasts.
+d211	倒した魔獣を仲間にできる	Befriend slain magic beasts.
+d212	おう	Oh.
+d213	おう	Oh.
