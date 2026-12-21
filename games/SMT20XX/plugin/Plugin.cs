@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Text;
+using System.Text.RegularExpressions;
 using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
@@ -12,7 +13,7 @@ namespace SMT20XXEN
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "smt20xx.en";
-        public const string Version = "0.1.0";
+        public const string Version = "0.2.0";
 
         internal static ManualLogSource Log;
         internal static string Dir;
@@ -48,7 +49,7 @@ namespace SMT20XXEN
                 }
             }
 
-            Log.LogInfo($"SMT 20XX English {Version}: {TranslationTable.ExactCount} strings loaded; patches {ok} ok, {failed} failed");
+            Log.LogInfo($"SMT 20XX English {Version}: {TranslationTable.ExactCount} exact, {TranslationTable.LineCount} line keys loaded; patches {ok} ok, {failed} failed");
             WatchTables(stringsDir);
         }
 
@@ -75,7 +76,7 @@ namespace SMT20XXEN
             try
             {
                 TranslationTable.Load(Path.Combine(Dir, "strings"));
-                Log.LogInfo($"Hot-reloaded {TranslationTable.ExactCount} strings");
+                Log.LogInfo($"Hot-reloaded {TranslationTable.ExactCount} exact, {TranslationTable.LineCount} line keys");
             }
             catch (Exception e)
             {
@@ -86,22 +87,29 @@ namespace SMT20XXEN
 
     internal static class TranslationTable
     {
+        private static readonly Regex TagRegex = new Regex(@"<(?:FFF[0-9A-F]|FF[0-9A-F]{2}(?::[0-9a-fA-F]+)?|YESNO:0x[0-9a-fA-F]+|END|WEND)>", RegexOptions.Compiled);
+        private static readonly Regex MultiSpaceRegex = new Regex(@"[\s\u3000]+", RegexOptions.Compiled);
+
         private static Dictionary<string, string> exact = new Dictionary<string, string>(StringComparer.Ordinal);
-        private static Dictionary<string, string> trimmed = new Dictionary<string, string>(StringComparer.Ordinal);
+        private static Dictionary<string, string> lines = new Dictionary<string, string>(StringComparer.Ordinal);
+        private static Dictionary<string, string> normalized = new Dictionary<string, string>(StringComparer.Ordinal);
         private static readonly HashSet<string> loggedUntranslated = new HashSet<string>(StringComparer.Ordinal);
         private static readonly object logLock = new object();
 
         public static int ExactCount => exact.Count;
+        public static int LineCount => lines.Count;
 
         public static void Load(string stringsDir)
         {
             var nextExact = new Dictionary<string, string>(StringComparer.Ordinal);
-            var nextTrimmed = new Dictionary<string, string>(StringComparer.Ordinal);
+            var nextLines = new Dictionary<string, string>(StringComparer.Ordinal);
+            var nextNorm = new Dictionary<string, string>(StringComparer.Ordinal);
 
             if (!Directory.Exists(stringsDir))
             {
                 exact = nextExact;
-                trimmed = nextTrimmed;
+                lines = nextLines;
+                normalized = nextNorm;
                 return;
             }
 
@@ -117,49 +125,95 @@ namespace SMT20XXEN
                     var en = Unescape(cols[2]);
                     if (string.IsNullOrEmpty(jp) || string.IsNullOrEmpty(en)) continue;
 
-                    nextExact[jp] = en;
-                    var jpTrim = jp.Trim();
-                    if (!string.IsNullOrEmpty(jpTrim) && !nextTrimmed.ContainsKey(jpTrim))
-                        nextTrimmed[jpTrim] = en;
+                    // Full entry (stripped of script control tags like <FFF4>)
+                    var jpClean = StripTags(jp);
+                    var enClean = StripTags(en);
 
-                    // Also register individual lines so DrawString calls per line match cleanly
-                    var jpLines = jp.Split('\n');
-                    var enLines = en.Split('\n');
-                    if (jpLines.Length == enLines.Length && jpLines.Length > 1)
+                    nextExact[jp] = enClean;
+                    if (!string.IsNullOrEmpty(jpClean))
+                    {
+                        nextExact[jpClean] = enClean;
+                        RegisterNormalized(nextNorm, jpClean, enClean);
+                    }
+
+                    // Per-line registration: match each line even if part of a multi-line/paged block
+                    var jpLines = jpClean.Split('\n');
+                    var enLines = enClean.Split('\n');
+                    if (jpLines.Length == enLines.Length)
                     {
                         for (int i = 0; i < jpLines.Length; i++)
                         {
                             var ljp = jpLines[i].Trim();
-                            var len = enLines[i];
-                            if (!string.IsNullOrEmpty(ljp) && !string.IsNullOrEmpty(len) && !nextTrimmed.ContainsKey(ljp))
-                                nextTrimmed[ljp] = len;
+                            var len = enLines[i].Trim();
+                            if (string.IsNullOrEmpty(ljp) || string.IsNullOrEmpty(len)) continue;
+                            if (!nextLines.ContainsKey(ljp))
+                                nextLines[ljp] = len;
+                            RegisterNormalized(nextNorm, ljp, len);
                         }
+                    }
+                    else
+                    {
+                        // Still register single-block clean mapping for unmatched line counts
+                        var flatJp = jpClean.Trim();
+                        if (!string.IsNullOrEmpty(flatJp) && !nextLines.ContainsKey(flatJp))
+                            nextLines[flatJp] = enClean.Trim();
                     }
                 }
             }
 
             exact = nextExact;
-            trimmed = nextTrimmed;
+            lines = nextLines;
+            normalized = nextNorm;
+        }
+
+        private static void RegisterNormalized(Dictionary<string, string> dict, string jp, string en)
+        {
+            var key = Normalize(jp);
+            if (!string.IsNullOrEmpty(key) && !dict.ContainsKey(key))
+                dict[key] = en;
+        }
+
+        private static string StripTags(string s)
+        {
+            return TagRegex.Replace(s, "");
+        }
+
+        private static string Normalize(string s)
+        {
+            return MultiSpaceRegex.Replace(s.Trim(), " ");
         }
 
         public static string Translate(string input)
         {
             if (string.IsNullOrEmpty(input)) return input;
+
+            // 1. Exact match
             if (exact.TryGetValue(input, out var en)) return en;
 
+            // 2. Trimmed exact / line match (handles fixed-width trailing spaces)
             var t = input.Trim();
-            if (trimmed.TryGetValue(t, out en))
+            if (t.Length > 0)
             {
-                // Preserve leading/trailing whitespace if present
-                var lead = input.Length - input.TrimStart().Length;
-                var trail = input.Length - input.TrimEnd().Length;
-                return input.Substring(0, lead) + en + input.Substring(input.Length - trail);
+                if (exact.TryGetValue(t, out en)) return PreserveTrailing(input, en);
+                if (lines.TryGetValue(t, out en)) return PreserveTrailing(input, en);
+
+                // 3. Space-normalized match (handles full-width vs half-width spaces)
+                var norm = Normalize(t);
+                if (normalized.TryGetValue(norm, out en)) return PreserveTrailing(input, en);
             }
 
             if (ContainsJapanese(input))
                 LogUntranslated(input);
 
             return input;
+        }
+
+        private static string PreserveTrailing(string orig, string en)
+        {
+            // Keep leading whitespace only if original had indentation
+            int lead = 0;
+            while (lead < orig.Length && (orig[lead] == ' ' || orig[lead] == '\u3000')) lead++;
+            return lead > 0 ? new string(' ', lead) + en : en;
         }
 
         private static bool ContainsJapanese(string s)
