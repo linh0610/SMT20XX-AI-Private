@@ -15,7 +15,7 @@ namespace LB1EN
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "lastbible1.en";
-        public const string Version = "0.1.0";
+        public const string Version = "0.3.0";
 
         internal static ManualLogSource Log;
         internal static string Dir;
@@ -36,46 +36,33 @@ namespace LB1EN
 
             var harmony = new Harmony(Guid);
             int ok = 0, failed = 0;
-            var drawStr = DrawStringPatch.TargetMethod();
-            if (drawStr != null)
-            {
-                try { harmony.CreateClassProcessor(typeof(DrawStringPatch)).Patch(); ok++; }
-                catch (Exception e) { failed++; Log.LogError($"Patch DrawStringPatch failed: {e.InnerException?.Message ?? e.Message}"); }
-            }
-            var drawStr2 = DrawString2Patch.TargetMethod();
-            if (drawStr2 != null)
-            {
-                try { harmony.CreateClassProcessor(typeof(DrawString2Patch)).Patch(); ok++; }
-                catch (Exception e) { failed++; Log.LogError($"Patch DrawString2Patch failed: {e.InnerException?.Message ?? e.Message}"); }
-            }
-            // Full-line dialogue / battle / shop / menu funnel BEFORE 1-char splitting!
-            var gtWndText = GtWndTextPatch.TargetMethod();
-            if (gtWndText != null)
-            {
-                try { harmony.CreateClassProcessor(typeof(GtWndTextPatch)).Patch(); ok++; }
-                catch (Exception e) { failed++; Log.LogError($"Patch GtWndTextPatch failed: {e.InnerException?.Message ?? e.Message}"); }
-            }
-            var gtWndSelect = GtWndSelectPatch.TargetMethod();
-            if (gtWndSelect != null)
-            {
-                try { harmony.CreateClassProcessor(typeof(GtWndSelectPatch)).Patch(); ok++; }
-                catch (Exception e) { failed++; Log.LogError($"Patch GtWndSelectPatch failed: {e.InnerException?.Message ?? e.Message}"); }
-            }
-            var mapGetStr = Map2DGetStringPatch.TargetMethod();
-            if (mapGetStr != null)
-            {
-                try { harmony.CreateClassProcessor(typeof(Map2DGetStringPatch)).Patch(); ok++; }
-                catch (Exception e) { failed++; Log.LogError($"Patch Map2DGetStringPatch failed: {e.InnerException?.Message ?? e.Message}"); }
-            }
-            try { harmony.CreateClassProcessor(typeof(XInputDpadAxisPatch)).Patch(); ok++; }
-            catch (Exception e) { failed++; Log.LogError($"Patch XInputDpadAxisPatch failed: {e.InnerException?.Message ?? e.Message}"); }
-            try { harmony.CreateClassProcessor(typeof(XInputDpadKeyPatch)).Patch(); ok++; }
-            catch (Exception e) { failed++; Log.LogError($"Patch XInputDpadKeyPatch failed: {e.InnerException?.Message ?? e.Message}"); }
-            try { harmony.CreateClassProcessor(typeof(XInputDpadKeyDownPatch)).Patch(); ok++; }
-            catch (Exception e) { failed++; Log.LogError($"Patch XInputDpadKeyDownPatch failed: {e.InnerException?.Message ?? e.Message}"); }
+
+            TryPatch(harmony, typeof(DrawStringPatch), DrawStringPatch.TargetMethod(), ref ok, ref failed);
+            TryPatch(harmony, typeof(GtWndTextPatch), GtWndTextPatch.TargetMethod(), ref ok, ref failed);
+            TryPatch(harmony, typeof(GtWndSelectPatch), GtWndSelectPatch.TargetMethod(), ref ok, ref failed);
+            TryPatch(harmony, typeof(Map2DGetStringPatch), Map2DGetStringPatch.TargetMethod(), ref ok, ref failed);
+            TryPatch(harmony, typeof(XInputDpadAxisPatch), null, ref ok, ref failed);
+            TryPatch(harmony, typeof(XInputDpadKeyPatch), null, ref ok, ref failed);
+            TryPatch(harmony, typeof(XInputDpadKeyDownPatch), null, ref ok, ref failed);
 
             Log.LogInfo($"Last Bible: New Testament English {Version}: {TranslationTable.ExactCount} exact, {TranslationTable.LineCount} line, {TranslationTable.NormCount} norm keys loaded; patches {ok} ok, {failed} failed");
             WatchTables(stringsDir);
+        }
+
+        private static void TryPatch(Harmony harmony, Type patchType, System.Reflection.MethodBase explicitTarget, ref int ok, ref int failed)
+        {
+            if (explicitTarget == null && patchType.GetCustomAttributes(typeof(HarmonyPatch), false).Length == 0)
+                return;
+            try
+            {
+                harmony.CreateClassProcessor(patchType).Patch();
+                ok++;
+            }
+            catch (Exception e)
+            {
+                failed++;
+                Log.LogError($"Patch {patchType.Name} failed: {e.InnerException?.Message ?? e.Message}");
+            }
         }
 
         private void WatchTables(string dir)
@@ -94,9 +81,10 @@ namespace LB1EN
         private void Update()
         {
             XInputDpad.Poll();
+
             if (!reloadPending) return;
-            if (reloadAt == 0) { reloadAt = UnityEngine.Time.realtimeSinceStartup + 1f; return; }
-            if (UnityEngine.Time.realtimeSinceStartup < reloadAt) return;
+            if (reloadAt == 0) { reloadAt = Time.realtimeSinceStartup + 1f; return; }
+            if (Time.realtimeSinceStartup < reloadAt) return;
             reloadPending = false;
             reloadAt = 0;
             try
@@ -113,16 +101,22 @@ namespace LB1EN
 
     internal static class TranslationTable
     {
+        // Safe character width inside the 240x240 G-MODE window without clipping left/right borders
+        private const int WrapWidth = 26;
+        private const int MaxCacheEntries = 4096;
+
         private static readonly Regex TagRegex = new Regex(@"\[(?:n|m|%000|\*name\d+|#\d+)\]", RegexOptions.Compiled);
         private static readonly Regex MultiSpaceRegex = new Regex(@"[\s\u3000]+", RegexOptions.Compiled);
 
         private static Dictionary<string, string> exact = new Dictionary<string, string>(StringComparer.Ordinal);
         private static Dictionary<string, string> lines = new Dictionary<string, string>(StringComparer.Ordinal);
         private static Dictionary<string, string> normalized = new Dictionary<string, string>(StringComparer.Ordinal);
-        private static List<KeyValuePair<string, string>> prefixList = new List<KeyValuePair<string, string>>();
-        private static readonly Dictionary<string, string> prefixCache = new Dictionary<string, string>(StringComparer.Ordinal);
+
+        // O(1) runtime caches to eliminate repeated regex/wrapping allocations on every frame
+        private static readonly Dictionary<string, string> drawCache = new Dictionary<string, string>(StringComparer.Ordinal);
+        private static readonly Dictionary<string, string> windowCache = new Dictionary<string, string>(StringComparer.Ordinal);
         private static readonly HashSet<string> loggedUntranslated = new HashSet<string>(StringComparer.Ordinal);
-        private static readonly object logLock = new object();
+        private static readonly object cacheLock = new object();
 
         public static int ExactCount => exact.Count;
         public static int LineCount => lines.Count;
@@ -148,20 +142,16 @@ namespace LB1EN
                         var en = Unescape(cols[2]);
                         if (string.IsNullOrEmpty(jp) || string.IsNullOrEmpty(en)) continue;
 
-                        // Skip any row whose JP key becomes empty or a bare 1-char particle after stripping tags
-                        // (e.g. "[*name0]が" MUST NOT become key "が" -> overwrites every "が" in dialogue!)
+                        // Never register 1-char keys created by stripping tags (e.g. "[*name0]が" -> "が")
                         var jpClean = StripTags(jp);
                         var enClean = StripTags(en);
 
                         if (jp.Length >= 2)
                             nextExact[jp] = enClean;
-                        if (jpClean.Length >= 2 && jpClean != jp)
+                        if (jpClean.Length >= 2)
                         {
-                            nextExact[jpClean] = enClean;
-                            RegisterNormalized(nextNorm, jpClean, enClean);
-                        }
-                        else if (jpClean.Length >= 2)
-                        {
+                            if (jpClean != jp)
+                                nextExact[jpClean] = enClean;
                             RegisterNormalized(nextNorm, jpClean, enClean);
                         }
 
@@ -183,16 +173,13 @@ namespace LB1EN
                 }
             }
 
-            var nextPrefix = new List<KeyValuePair<string, string>>(nextNorm);
-            nextPrefix.Sort((a, b) => a.Key.Length.CompareTo(b.Key.Length));
-
             exact = nextExact;
             lines = nextLines;
             normalized = nextNorm;
-            prefixList = nextPrefix;
-            lock (logLock)
+            lock (cacheLock)
             {
-                prefixCache.Clear();
+                drawCache.Clear();
+                windowCache.Clear();
             }
         }
 
@@ -215,37 +202,103 @@ namespace LB1EN
 
         private static string Normalize(string s) => MultiSpaceRegex.Replace(CleanRaw(s), " ");
 
-        public static string TranslateWindowText(string input)
+        // Fast-path translation for Graph2D.DrawString / StGraphics.DrawString
+        public static string Translate(string input)
         {
-            if (string.IsNullOrEmpty(input)) return input;
-            var cleaned = CleanRaw(input);
-            if (cleaned.Length == 0) return input;
+            // Skip null, empty, and 1-char DrawChar calls immediately (zero allocations on hot path!)
+            if (string.IsNullOrEmpty(input) || input.Length < 2) return input;
 
-            // 1. Try whole-block exact match (e.g. messages.tsv with [n] preserved)
-            if (exact.TryGetValue(cleaned, out var en)) return WrapLines(en, cleaned.Contains("[n]") ? "[n]" : "\n", 30);
-            var norm = Normalize(cleaned);
-            if (normalized.TryGetValue(norm, out en)) return WrapLines(en, cleaned.Contains("[n]") ? "[n]" : "\n", 30);
-
-            // 2. Translate line-by-line preserving [n] and \n delimiters!
-            string sep = cleaned.Contains("[n]") ? "[n]" : "\n";
-            var parts = cleaned.Split(new[] { sep }, StringSplitOptions.None);
-            bool anyChanged = false;
-            for (int i = 0; i < parts.Length; i++)
+            lock (cacheLock)
             {
-                var p = parts[i].Trim();
-                if (p.Length == 0) continue;
-                var tr = TranslateExactOrLine(p);
-                if (tr != p)
+                if (drawCache.TryGetValue(input, out var cached)) return cached;
+            }
+
+            var cleaned = CleanRaw(input);
+            string result = input;
+            if (cleaned.Length >= 2)
+            {
+                var tr = TranslateExactOrLine(cleaned);
+                if (tr != cleaned)
+                    result = tr;
+                else if (ContainsJapanese(cleaned))
+                    LogUntranslated(cleaned);
+            }
+
+            lock (cacheLock)
+            {
+                if (drawCache.Count >= MaxCacheEntries) drawCache.Clear();
+                drawCache[input] = result;
+            }
+            return result;
+        }
+
+        // Translates full dialogue/window text (and optionally wraps cleanly to WrapWidth)
+        public static string TranslateWindowText(string input, bool wrap)
+        {
+            if (string.IsNullOrEmpty(input) || input.Length < 2) return input;
+
+            var cacheKey = wrap ? "W:" + input : "N:" + input;
+            lock (cacheLock)
+            {
+                if (windowCache.TryGetValue(cacheKey, out var cached)) return cached;
+            }
+
+            var cleaned = CleanRaw(input);
+            string result = input;
+            if (cleaned.Length >= 2)
+            {
+                string sep = cleaned.Contains("[n]") ? "[n]" : "\n";
+                if (exact.TryGetValue(cleaned, out var en))
                 {
-                    parts[i] = WrapSingleLine(tr, sep, 30);
-                    anyChanged = true;
+                    result = wrap ? WrapLines(en, sep, WrapWidth) : en;
                 }
-                else if (ContainsJapanese(p) && p.Length >= 2)
+                else
                 {
-                    LogUntranslated(p);
+                    var norm = Normalize(cleaned);
+                    if (normalized.TryGetValue(norm, out en))
+                    {
+                        result = wrap ? WrapLines(en, sep, WrapWidth) : en;
+                    }
+                    else
+                    {
+                        var parts = cleaned.Split(new[] { sep }, StringSplitOptions.None);
+                        bool anyChanged = false;
+                        for (int i = 0; i < parts.Length; i++)
+                        {
+                            var p = parts[i].Trim();
+                            if (p.Length < 2) continue;
+                            var tr = TranslateExactOrLine(p);
+                            if (tr != p)
+                            {
+                                parts[i] = wrap ? WrapSingleLine(tr, sep, WrapWidth) : tr;
+                                anyChanged = true;
+                            }
+                            else if (ContainsJapanese(p))
+                            {
+                                LogUntranslated(p);
+                            }
+                        }
+                        if (anyChanged)
+                            result = string.Join(sep, parts);
+                    }
                 }
             }
-            return anyChanged ? string.Join(sep, parts) : input;
+
+            lock (cacheLock)
+            {
+                if (windowCache.Count >= MaxCacheEntries) windowCache.Clear();
+                windowCache[cacheKey] = result;
+            }
+            return result;
+        }
+
+        private static string TranslateExactOrLine(string cleaned)
+        {
+            if (exact.TryGetValue(cleaned, out var en)) return en;
+            if (lines.TryGetValue(cleaned, out en)) return en;
+            var norm = Normalize(cleaned);
+            if (normalized.TryGetValue(norm, out en)) return en;
+            return cleaned;
         }
 
         private static string WrapLines(string text, string sep, int maxLen)
@@ -257,13 +310,12 @@ namespace LB1EN
             return string.Join(sep, parts);
         }
 
-        // Word-wrap long English lines so nothing overflows or clips off the 240x240 frame
         private static string WrapSingleLine(string line, string sep, int maxLen)
         {
             if (string.IsNullOrEmpty(line) || line.Length <= maxLen) return line;
             var words = line.Split(' ');
-            var outLines = new List<string>();
-            var cur = new StringBuilder();
+            var outLines = new List<string>(words.Length / 3 + 1);
+            var cur = new StringBuilder(maxLen);
             foreach (var w in words)
             {
                 if (cur.Length == 0)
@@ -285,64 +337,6 @@ namespace LB1EN
             return string.Join(sep, outLines);
         }
 
-        private static string TranslateExactOrLine(string cleaned)
-        {
-            if (exact.TryGetValue(cleaned, out var en)) return en;
-            if (lines.TryGetValue(cleaned, out en)) return en;
-            var norm = Normalize(cleaned);
-            if (normalized.TryGetValue(norm, out en)) return en;
-            return cleaned;
-        }
-
-        public static string Translate(string input)
-        {
-            if (string.IsNullOrEmpty(input)) return input;
-            var cleaned = CleanRaw(input);
-            if (cleaned.Length == 0) return input;
-
-            if (exact.TryGetValue(cleaned, out var en)) return en;
-            if (lines.TryGetValue(cleaned, out en)) return en;
-
-            var norm = Normalize(cleaned);
-            if (normalized.TryGetValue(norm, out en)) return en;
-
-            if (ContainsJapanese(cleaned) && cleaned.Length >= 2)
-                LogUntranslated(cleaned);
-
-            return input;
-        }
-
-        private static string TryTypewriterPrefix(string norm)
-        {
-            // Never prefix-match 1-2 char strings (breaks kana/kanji menus, name entry, & stat labels!)
-            if (norm.Length < 3 || norm.Length > 40) return null;
-            lock (logLock)
-            {
-                if (prefixCache.TryGetValue(norm, out var cached)) return cached;
-            }
-
-            string result = null;
-            for (int i = 0; i < prefixList.Count; i++)
-            {
-                var kv = prefixList[i];
-                if (kv.Key.Length <= norm.Length || kv.Key.IndexOf('\n') >= 0) continue;
-                if (kv.Key.StartsWith(norm, StringComparison.Ordinal))
-                {
-                    float frac = (float)norm.Length / kv.Key.Length;
-                    int chars = Math.Max(1, Math.Min(kv.Value.Length, (int)Math.Ceiling(kv.Value.Length * frac)));
-                    result = kv.Value.Substring(0, chars);
-                    break;
-                }
-            }
-
-            lock (logLock)
-            {
-                if (prefixCache.Count > 4096) prefixCache.Clear();
-                prefixCache[norm] = result;
-            }
-            return result;
-        }
-
         private static bool ContainsJapanese(string s)
         {
             foreach (char c in s)
@@ -353,7 +347,7 @@ namespace LB1EN
 
         private static void LogUntranslated(string s)
         {
-            lock (logLock)
+            lock (cacheLock)
             {
                 if (!loggedUntranslated.Add(s)) return;
                 try { File.AppendAllText(Plugin.UntranslatedPath, s.Replace("\n", "\\n") + Environment.NewLine, Encoding.UTF8); }
@@ -384,29 +378,7 @@ namespace LB1EN
         static void Prefix(ref string str) => str = TranslationTable.Translate(str);
     }
 
-    [HarmonyPatch]
-    internal static class DrawString2Patch
-    {
-        internal static System.Reflection.MethodBase TargetMethod()
-        {
-            var type = AccessTools.TypeByName("StGraphics");
-            if (type == null) return null;
-            foreach (var m in AccessTools.GetDeclaredMethods(type))
-            {
-                if (m.Name != "DrawString2") continue;
-                var ps = m.GetParameters();
-                if (ps.Length >= 1 && ps[0].ParameterType == typeof(string))
-                    return m;
-            }
-            return null;
-        }
-
-        static void Prefix(ref string str) => str = TranslationTable.Translate(str);
-    }
-
-    // PRIMARY HOOK: GT_Wnd.Text(string textDat, int[] localTbl)
-    // Intercepts ALL dialogue, battle logs, shop/inn text, and menu boxes BEFORE
-    // Expand_text / DrawChar splits them into 1-character StGraphics.DrawString calls!
+    // Primary hook: GT_Wnd.Text(string, int[]) — wraps cleanly ONCE right before rendering
     [HarmonyPatch]
     internal static class GtWndTextPatch
     {
@@ -420,11 +392,10 @@ namespace LB1EN
         static void Prefix(ref string textDat)
         {
             if (!string.IsNullOrEmpty(textDat))
-                textDat = TranslationTable.TranslateWindowText(textDat);
+                textDat = TranslationTable.TranslateWindowText(textDat, wrap: true);
         }
     }
 
-    // Intercepts GT_Wnd.Select choice menus before drawing
     [HarmonyPatch]
     internal static class GtWndSelectPatch
     {
@@ -441,12 +412,12 @@ namespace LB1EN
             for (int i = 0; i < selText.Length; i++)
             {
                 if (!string.IsNullOrEmpty(selText[i]))
-                    selText[i] = TranslationTable.TranslateWindowText(selText[i]);
+                    selText[i] = TranslationTable.TranslateWindowText(selText[i], wrap: false);
             }
         }
     }
 
-    // Intercepts Map2D.Get_string() Shift-JIS script strings right as they're decoded
+    // Decodes Shift-JIS map scripts without double-wrapping (GT_Wnd.Text wraps once to exact width)
     [HarmonyPatch]
     internal static class Map2DGetStringPatch
     {
@@ -460,13 +431,11 @@ namespace LB1EN
         static void Postfix(ref string __result)
         {
             if (!string.IsNullOrEmpty(__result))
-                __result = TranslationTable.TranslateWindowText(__result);
+                __result = TranslationTable.TranslateWindowText(__result, wrap: false);
         }
     }
 
-    // Native XInput D-pad fix: LastBibleTestament's legacy InputManager lacks D-pad axes,
-    // so D-pad down/up/left/right are ignored on XInput controllers. Reading xinput1_4.dll
-    // directly restores clean 4-way D-pad input without affecting keyboard or analog sticks.
+    // Optimized XInput D-pad fix: only re-scans disconnected slots every 2 seconds
     internal static class XInputDpad
     {
         private const ushort DPAD_UP = 0x0001;
@@ -499,19 +468,30 @@ namespace LB1EN
         private static ushort prevButtons;
         private static ushort curButtons;
         private static bool xinputAvailable = true;
+        private static readonly bool[] connected = new bool[4];
+        private static float nextRescanAt;
 
         public static void Poll()
         {
             if (!xinputAvailable) return;
             try
             {
+                bool rescan = Time.realtimeSinceStartup >= nextRescanAt;
+                if (rescan) nextRescanAt = Time.realtimeSinceStartup + 2f;
+
                 prevButtons = curButtons;
                 curButtons = 0;
                 for (uint i = 0; i < 4; i++)
                 {
+                    if (!connected[i] && !rescan) continue;
                     if (XInputGetState(i, out var st) == 0)
                     {
+                        connected[i] = true;
                         curButtons |= st.Gamepad.wButtons;
+                    }
+                    else
+                    {
+                        connected[i] = false;
                     }
                 }
             }
@@ -524,19 +504,8 @@ namespace LB1EN
         public static bool Held(ushort mask) => (curButtons & mask) != 0;
         public static bool Down(ushort mask) => (curButtons & mask) != 0 && (prevButtons & mask) == 0;
 
-        public static float VerticalOverride()
-        {
-            if (Held(DPAD_UP)) return 1f;
-            if (Held(DPAD_DOWN)) return -1f;
-            return 0f;
-        }
-
-        public static float HorizontalOverride()
-        {
-            if (Held(DPAD_RIGHT)) return 1f;
-            if (Held(DPAD_LEFT)) return -1f;
-            return 0f;
-        }
+        public static float VerticalOverride() => Held(DPAD_UP) ? 1f : Held(DPAD_DOWN) ? -1f : 0f;
+        public static float HorizontalOverride() => Held(DPAD_RIGHT) ? 1f : Held(DPAD_LEFT) ? -1f : 0f;
 
         public static bool KeyHeld(KeyCode key)
         {
