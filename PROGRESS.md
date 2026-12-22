@@ -4,7 +4,7 @@
 - **Patch Architecture:** Direct **Mono.Cecil** `Assembly-CSharp.dll` patch (`LBEN_Direct.dll` / `SMT20XXEN_Direct.dll`, **zero BepInEx / zero `winhttp.dll` needed** — runs in GameNative/Winlator without `WINEDLLOVERRIDES=winhttp=n,b`!). Original DLLs backed up in `backup/orig_dlls/`. BepInEx plugin source kept in `games/*/plugin/`.
 - **Email Notification on Game Completion:** Pending (Gmail plugin not yet installed; install `antigravity-plugins-official/plugin/gmail` to enable)
 - **GitHub Remote:** Connected (`https://github.com/linh0610/SMT20XX-AI-Private.git`) — pushing every step!
-- **Private Repo `game_files/` Upload:** Enabled in `.gitignore` per user request (largest file is 31.8 MB; total ~616 MB)
+- **Android Native APKs:** All 4 games decompiled via AssetRipper 2.0.0 and recompiled in **Unity `6000.7.1f1`** with embedded-TSV runtime DLLs → `decompiled/APKs/{LastBible1_EN,LastBible2_EN,LastBible3_EN,SMT20XX_EN}.apk`!
 
 ## Queue Status
 

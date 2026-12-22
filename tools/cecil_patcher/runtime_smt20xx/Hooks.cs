@@ -58,47 +58,21 @@ namespace SMT20XXEN
             {
                 foreach (var file in Directory.GetFiles(stringsDir, "*.tsv"))
                 {
-                    foreach (var rawLine in File.ReadAllLines(file, Encoding.UTF8))
-                    {
-                        if (string.IsNullOrEmpty(rawLine) || rawLine[0] == '#') continue;
-                        var cols = rawLine.Split('\t');
-                        if (cols.Length < 3) continue;
-
-                        var jp = Unescape(cols[1]);
-                        var en = Unescape(cols[2]);
-                        if (string.IsNullOrEmpty(jp) || string.IsNullOrEmpty(en)) continue;
-
-                        var jpClean = StripTags(jp);
-                        var enClean = StripTags(en);
-
-                        nextExact[jp] = enClean;
-                        if (!string.IsNullOrEmpty(jpClean))
-                        {
-                            nextExact[jpClean] = enClean;
-                            RegisterNormalized(nextNorm, jpClean, enClean);
-                        }
-
-                        var jpLines = jpClean.Split('\n');
-                        var enLines = enClean.Split('\n');
-                        if (jpLines.Length == enLines.Length)
-                        {
-                            for (int i = 0; i < jpLines.Length; i++)
-                            {
-                                var ljp = CleanRaw(jpLines[i]);
-                                var len = CleanRaw(enLines[i]);
-                                if (string.IsNullOrEmpty(ljp) || string.IsNullOrEmpty(len)) continue;
-                                if (!nextLines.ContainsKey(ljp))
-                                    nextLines[ljp] = len;
-                                RegisterNormalized(nextNorm, ljp, len);
-                            }
-                        }
-                        else
-                        {
-                            var flatJp = CleanRaw(jpClean);
-                            if (!string.IsNullOrEmpty(flatJp) && !nextLines.ContainsKey(flatJp))
-                                nextLines[flatJp] = CleanRaw(enClean);
-                        }
-                    }
+                    LoadLines(File.ReadAllLines(file, Encoding.UTF8), nextExact, nextLines, nextNorm);
+                }
+            }
+            else
+            {
+                // Android / APK fallback: load TSVs embedded directly in the assembly
+                var asm = Assembly.GetExecutingAssembly();
+                foreach (var resName in asm.GetManifestResourceNames())
+                {
+                    if (!resName.EndsWith(".tsv", StringComparison.OrdinalIgnoreCase)) continue;
+                    using var stream = asm.GetManifestResourceStream(resName);
+                    if (stream == null) continue;
+                    using var reader = new StreamReader(stream, Encoding.UTF8);
+                    var content = reader.ReadToEnd();
+                    LoadLines(content.Split(new[] { "\r\n", "\n" }, StringSplitOptions.None), nextExact, nextLines, nextNorm);
                 }
             }
 
@@ -109,6 +83,51 @@ namespace SMT20XXEN
             lines = nextLines;
             normalized = nextNorm;
             prefixList = nextPrefix;
+        }
+
+        private static void LoadLines(string[] rawLines, Dictionary<string, string> nextExact, Dictionary<string, string> nextLines, Dictionary<string, string> nextNorm)
+        {
+            foreach (var rawLine in rawLines)
+            {
+                if (string.IsNullOrEmpty(rawLine) || rawLine[0] == '#') continue;
+                var cols = rawLine.Split('\t');
+                if (cols.Length < 3) continue;
+
+                var jp = Unescape(cols[1]);
+                var en = Unescape(cols[2]);
+                if (string.IsNullOrEmpty(jp) || string.IsNullOrEmpty(en)) continue;
+
+                var jpClean = StripTags(jp);
+                var enClean = StripTags(en);
+
+                nextExact[jp] = enClean;
+                if (!string.IsNullOrEmpty(jpClean))
+                {
+                    nextExact[jpClean] = enClean;
+                    RegisterNormalized(nextNorm, jpClean, enClean);
+                }
+
+                var jpLines = jpClean.Split('\n');
+                var enLines = enClean.Split('\n');
+                if (jpLines.Length == enLines.Length)
+                {
+                    for (int i = 0; i < jpLines.Length; i++)
+                    {
+                        var ljp = CleanRaw(jpLines[i]);
+                        var len = CleanRaw(enLines[i]);
+                        if (string.IsNullOrEmpty(ljp) || string.IsNullOrEmpty(len)) continue;
+                        if (!nextLines.ContainsKey(ljp))
+                            nextLines[ljp] = len;
+                        RegisterNormalized(nextNorm, ljp, len);
+                    }
+                }
+                else
+                {
+                    var flatJp = CleanRaw(jpClean);
+                    if (!string.IsNullOrEmpty(flatJp) && !nextLines.ContainsKey(flatJp))
+                        nextLines[flatJp] = CleanRaw(enClean);
+                }
+            }
         }
 
         public static string TranslateDrawString(string input)
